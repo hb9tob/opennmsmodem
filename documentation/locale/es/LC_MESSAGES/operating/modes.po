@@ -1,0 +1,224 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 19:11-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "HF and FM modes explained"
+msgstr "Los modos HF y FM explicados"
+
+msgid "HF (VARA HF compatible)"
+msgstr "HF (compatible con VARA HF)"
+
+msgid "Item"
+msgstr "Elemento"
+
+msgid "Value"
+msgstr "Valor"
+
+msgid "Bandwidths"
+msgstr "Anchos de banda"
+
+msgid "500 Hz, 2300 Hz, 2750 Hz (``--hf``)"
+msgstr ""
+
+msgid "Records per bandwidth table"
+msgstr "Registros por tabla de ancho de banda"
+
+msgid ""
+"17 (the number of *adaptive* levels is 13, 16 or 17 depending on bandwidth)"
+msgstr ""
+"17 (el número de niveles *adaptativos* es 13, 16 o 17 según el ancho de "
+"banda)"
+
+msgid "Baseband"
+msgstr "Banda base"
+
+msgid "48 kHz audio → 3 kHz complex baseband centred on 1500 Hz"
+msgstr "Audio de 48 kHz → banda base compleja de 3 kHz centrada en 1500 Hz"
+
+msgid "Modulation families"
+msgstr "Familias de modulación"
+
+msgid ""
+"M-FSK (slowest, most robust), multi-carrier differential PSK, differential "
+"PSK / coherent QAM OFDM"
+msgstr ""
+"M-FSK (la más lenta y robusta), PSK diferencial multiportadora, OFDM con PSK"
+" diferencial / QAM coherente"
+
+msgid "Constellations"
+msgstr "Constelaciones"
+
+msgid "BPSK … 32-QAM"
+msgstr "BPSK … 32-QAM"
+
+msgid "OFDM"
+msgstr "OFDM"
+
+msgid ""
+"1024-point IFFT at 48 kHz, 128-sample cyclic prefix, 32-sample raised-cosine"
+" overlap"
+msgstr ""
+"IFFT de 1024 puntos a 48 kHz, prefijo cíclico de 128 muestras, solapamiento "
+"de coseno alzado de 32 muestras"
+
+msgid "Coding"
+msgstr "Codificación"
+
+msgid "Rate-1/3 punctured turbo code + CRC-16"
+msgstr "Código turbo perforado de tasa 1/3 + CRC-16"
+
+msgid "Adaptation"
+msgstr "Adaptación"
+
+msgid ""
+"Automatic level up/down from measured SNR; each level has an SNR threshold "
+"and a PAPR-based drive back-off"
+msgstr ""
+"Subida y bajada automática de nivel según el SNR medido; cada nivel tiene un"
+" umbral de SNR y una reducción de excitación basada en el PAPR"
+
+msgid "Extras"
+msgstr "Extras"
+
+msgid "Busy detector, CWID after disconnect, AFC"
+msgstr "Detector de ocupado, CWID tras la desconexión, AFC"
+
+msgid ""
+"**Choosing the bandwidth.** Use the widest your radio’s filter and the band "
+"conditions allow:"
+msgstr ""
+"**Elección del ancho de banda.** Use el más ancho que permitan el filtro de "
+"su radio y las condiciones de la banda:"
+
+msgid "Bandwidth"
+msgstr "Ancho de banda"
+
+msgid "Typical use"
+msgstr "Uso típico"
+
+msgid "500 Hz"
+msgstr ""
+
+msgid "Weak signals, narrow CW filter, crowded bands — slowest"
+msgstr "Señales débiles, filtro CW estrecho, bandas saturadas: el más lento"
+
+msgid "2300 Hz"
+msgstr ""
+
+msgid "The standard SSB-filter mode — best all-round choice"
+msgstr "El modo estándar de filtro SSB: la mejor opción general"
+
+msgid "2750 Hz"
+msgstr ""
+
+msgid "Wide, good conditions, a radio with a generous filter — fastest"
+msgstr ""
+"Ancho, buenas condiciones, una radio con filtro generoso: el más rápido"
+
+msgid ""
+"The bandwidth is decided at connect time (see ``BW500`` / ``BW2300`` / "
+"``BW2750`` in :ref:`readme-12-the-host-interface-vara-command-data-and-kiss-"
+"ports`). A 2300 or 2750 Hz station hears the connect requests of every "
+"bandwidth: a 500 Hz caller links with it at 500 Hz, and the station goes "
+"back to its own bandwidth when the link ends; a 2300 Hz and a 2750 Hz "
+"station link at 2300 Hz. A 500 Hz station hears only 500 Hz callers: a 2300 "
+"or 2750 Hz station calling it gets no answer, as with VARA HF."
+msgstr ""
+"El ancho de banda se decide al conectar (véanse ``BW500`` / ``BW2300`` / "
+"``BW2750`` en :ref:`readme-12-the-host-interface-vara-command-data-and-kiss-"
+"ports`). Una estación de 2300 o 2750 Hz oye las solicitudes de conexión de "
+"todos los anchos de banda: un llamante de 500 Hz enlaza con ella a 500 Hz, y"
+" la estación vuelve a su propio ancho de banda cuando termina el enlace; una"
+" estación de 2300 Hz y una de 2750 Hz enlazan a 2300 Hz. Una estación de 500"
+" Hz solo oye a llamantes de 500 Hz: una estación de 2300 o 2750 Hz que la "
+"llame no recibe respuesta, como con VARA HF."
+
+msgid "FM (VARA FM compatible)"
+msgstr "FM (compatible con VARA FM)"
+
+msgid "Modes"
+msgstr "Modos"
+
+msgid "``narrow`` (11 data levels), ``wide`` (13 data levels)"
+msgstr "``narrow`` (11 niveles de datos), ``wide`` (13 niveles de datos)"
+
+msgid "Records"
+msgstr "Registros"
+
+msgid ""
+"``0`` connect · ``1``–``13`` data levels · ``14`` short · ``15`` start · "
+"``16`` broadcast (unproto)"
+msgstr ""
+"``0`` conexión · ``1``–``13`` niveles de datos · ``14`` corto · ``15`` "
+"inicio · ``16`` difusión (unproto)"
+
+msgid "48 kHz audio → 6 kHz complex baseband"
+msgstr "Audio de 48 kHz → banda base compleja de 6 kHz"
+
+msgid "Modulation"
+msgstr "Modulación"
+
+msgid "OFDM with pilots, up to 256-QAM"
+msgstr "OFDM con pilotos, hasta 256-QAM"
+
+msgid "Digipeating"
+msgstr "Digipeating"
+
+msgid "One or two hops (``CONNECT … VIA d1 [d2]``)"
+msgstr "Uno o dos saltos (``CONNECT … VIA d1 [d2]``)"
+
+msgid ""
+"Keyed pilot phasors derived from the link hash, adaptive lead-in length"
+msgstr ""
+"Fasores piloto con clave derivados del hash del enlace, longitud de "
+"preámbulo adaptativa"
+
+msgid "Speed levels and adaptation"
+msgstr "Niveles de velocidad y adaptación"
+
+msgid ""
+"Each level (“record”) defines carriers, bits per symbol, code rate, symbols "
+"per frame, the SNR it needs, and its peak-to-average power ratio. The ARQ "
+"session:"
+msgstr ""
+"Cada nivel («registro») define portadoras, bits por símbolo, tasa de código,"
+" símbolos por trama, el SNR que necesita y su relación entre potencia de "
+"pico y media. La sesión ARQ:"
+
+msgid ""
+"**Starts** conservatively (an *HF start level cap* depends on bandwidth, "
+"compression and whether a header was sent)."
+msgstr ""
+"**Arranca** con prudencia (un *tope del nivel de arranque en HF* depende del"
+" ancho de banda, de la compresión y de si se envió una cabecera)."
+
+msgid ""
+"**Climbs** when the receiver reports good SNR and frames decode first time."
+msgstr ""
+"**Sube** cuando el receptor informa un buen SNR y las tramas se decodifican "
+"a la primera."
+
+msgid "**Steps down** when frames fail or SNR drops."
+msgstr "**Baja** cuando las tramas fallan o el SNR cae."
+
+msgid ""
+"Reports the result to the host as ``SN``, ``BITRATE`` lines (see "
+":ref:`readme-125-status-lines-sent-by-opennmsmodem`)."
+msgstr ""
+"Informa del resultado al host como líneas ``SN`` y ``BITRATE`` (véase "
+":ref:`readme-125-status-lines-sent-by-opennmsmodem`)."

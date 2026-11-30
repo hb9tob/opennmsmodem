@@ -1,0 +1,720 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 19:11-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Full test plan: opennmsmodem against the original VARA HF and VARA FM"
+msgstr ""
+"Plan de pruebas completo: opennmsmodem frente al VARA HF y el VARA FM "
+"originales"
+
+msgid ""
+"This plan runs every case of the interoperability bench on every "
+"configuration that changes what goes over the air or the host ports. "
+"Everything runs on your machine with your licensed VARA HF and VARA FM under"
+" Wine; nothing needs a radio until section 5."
+msgstr ""
+"Este plan ejecuta todos los casos del banco de interoperabilidad en toda "
+"configuración que cambie lo que va por el aire o por los puertos de host. "
+"Todo corre en su máquina con sus VARA HF y VARA FM con licencia bajo Wine; "
+"nada necesita una radio hasta la sección 5."
+
+msgid "1. One command"
+msgstr "1. Un solo comando"
+
+msgid ""
+"``complete`` runs, in order: ``deps build unit self full unreg stress "
+"latency drive enc``. It takes a day or more; every stage can also run on its"
+" own (``run_all_tests.sh stress latency``), and a stage that failed can be "
+"run again alone. Results go to ``~/opennmsmodem_tests/<date-time>/`` "
+"(``OUT=`` to change it): one folder per bench run with ``summary.txt``, "
+"``report.json``, ``junit.xml`` and ``logs/``, and ``summary.txt`` for the "
+"whole run."
+msgstr ""
+"``complete`` ejecuta, en orden: ``deps build unit self full unreg stress "
+"latency drive enc``. Lleva un día o más; cada etapa también puede ejecutarse"
+" por separado (``run_all_tests.sh stress latency``), y una etapa que falló "
+"puede ejecutarse de nuevo sola. Los resultados van a "
+"``~/opennmsmodem_tests/<date-time>/`` (``OUT=`` para cambiarlo): una carpeta"
+" por ejecución del banco con ``summary.txt``, ``report.json``, ``junit.xml``"
+" y ``logs/``, y ``summary.txt`` de toda la ejecución."
+
+msgid ""
+"Settings that matter for this plan (environment, defaults in brackets):"
+msgstr ""
+"Ajustes que importan para este plan (entorno, valores por defecto entre "
+"corchetes):"
+
+msgid "Variable"
+msgstr "Variable"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "``VARA_REGISTERED`` [``yes``]"
+msgstr ""
+
+msgid ""
+"VARA is licensed for ``VARA_CALL``; the FM ``VIA`` tests from VARA then must"
+" pass"
+msgstr ""
+"VARA tiene licencia para ``VARA_CALL``; las pruebas FM ``VIA`` con VARA "
+"deben pasar entonces"
+
+msgid "``GUI`` [``on``]"
+msgstr ""
+
+msgid ""
+"every opennmsmodem station of every stage runs in its real GUI window, "
+"checked after each case (``off``: no windows); ``GUI_SHOTS`` [``all``] "
+"chooses the screenshots (``all``, ``fail``, ``none``); ``GUI_DISPLAY`` "
+"[``auto``] picks the X display of the windows (``auto``: ``$DISPLAY``, the "
+"screen you watch, else a private Xvfb; ``xvfb``; ``current``); needs python3"
+" tkinter"
+msgstr ""
+"cada estación opennmsmodem de cada etapa corre en su ventana GUI real, "
+"comprobada tras cada caso (``off``: sin ventanas); ``GUI_SHOTS`` [``all``] "
+"elige las capturas (``all``, ``fail``, ``none``); ``GUI_DISPLAY`` [``auto``]"
+" elige la pantalla X de las ventanas (``auto``: ``$DISPLAY``, la pantalla "
+"que usted mira, o si no un Xvfb privado; ``xvfb``; ``current``); necesita "
+"python3 tkinter"
+
+msgid "``OPENNMSMODEM_REGISTERED`` [= ``VARA_REGISTERED``]"
+msgstr ""
+
+msgid ""
+"build opennmsmodem with the registered speeds for the main stages (``unreg``"
+" always builds without)"
+msgstr ""
+"compila opennmsmodem con las velocidades registradas para las etapas "
+"principales (``unreg`` siempre compila sin ellas)"
+
+msgid "``HF_BWS``, ``FM_MODES`` [``2300``, ``narrow``]"
+msgstr ""
+
+msgid "bandwidths of the quick stages (``latency``, ``drive``)"
+msgstr "anchos de banda de las etapas rápidas (``latency``, ``drive``)"
+
+msgid ""
+"``FULL_HF_BWS``, ``FULL_FM_MODES`` [``500,2300,2750``, ``narrow,wide``]"
+msgstr ""
+
+msgid "bandwidths of ``unreg`` and ``stress``"
+msgstr ""
+
+msgid "``STRESS_BULK_SCALE`` [``4``], ``STRESS_CYCLES`` [``20``]"
+msgstr ""
+
+msgid "size of the stress stage"
+msgstr "tamaño de la etapa de estrés"
+
+msgid "``LATENCIES`` [``150 300``], ``DRIVES`` [``-20 -1``]"
+msgstr ""
+
+msgid "audio loopback latencies (ms) and drive levels (dB)"
+msgstr "latencias de bucle de audio (ms) y niveles de excitación (dB)"
+
+msgid "``ENC_HF_SETS``, ``ENC_FM_SETS``"
+msgstr ""
+
+msgid "VARA ``.ini`` keys that switch its AES link encryption on"
+msgstr "claves del ``.ini`` de VARA que activan su cifrado de enlace AES"
+
+msgid ""
+"``FM_NARROW_SETS`` [``Setup/FM Mode=1``], ``FM_WIDE_SETS`` [``Setup/FM "
+"Mode=2``]"
+msgstr ""
+
+msgid ""
+"the ``VARAFM.ini`` keys that switch VARA FM to NARROW and WIDE for every "
+"run; the ``FMxxx-PROBE`` case checks that VARA FM links in the mode asked "
+"for (if the WIDE probe fails, set WIDE once in the VARA FM settings and copy"
+" the ``FM Mode`` value it writes)"
+msgstr ""
+"las claves de ``VARAFM.ini`` que ponen a VARA FM en NARROW y WIDE en cada "
+"ejecución; el caso ``FMxxx-PROBE`` comprueba que VARA FM enlaza en el modo "
+"pedido (si la prueba WIDE falla, fije WIDE una vez en los ajustes de VARA FM"
+" y copie el valor de ``FM Mode`` que escribe)"
+
+msgid "``EXTRA_BENCH_ARGS``"
+msgstr ""
+
+msgid ""
+"extra bench options for every run, for example ``--timeout-scale 1.5`` on a "
+"slow machine"
+msgstr ""
+"opciones adicionales del banco para cada ejecución, por ejemplo ``--timeout-"
+"scale 1.5`` en una máquina lenta"
+
+msgid "2. Configurations"
+msgstr "2. Configuraciones"
+
+msgid ""
+"Each row is one bench run (a folder under ``$OUT``) with VARA on the real "
+"clock of the system."
+msgstr ""
+"Cada fila es una ejecución del banco (una carpeta bajo ``$OUT``) con VARA "
+"con el reloj real del sistema."
+
+msgid "Stage"
+msgstr "Etapa"
+
+msgid "Runs"
+msgstr "Ejecuciones"
+
+msgid "opennmsmodem"
+msgstr "opennmsmodem"
+
+msgid "VARA"
+msgstr "VARA"
+
+msgid "HF"
+msgstr ""
+
+msgid "FM"
+msgstr ""
+
+msgid "What it adds"
+msgstr "Qué añade"
+
+msgid "``unit``"
+msgstr ""
+
+msgid "—"
+msgstr ""
+
+msgid "in memory"
+msgstr "en memoria"
+
+msgid "all"
+msgstr "todo"
+
+msgid "protocol logic, SSID spellings, table files"
+msgstr "lógica de protocolo, grafías de SSID, archivos de tablas"
+
+msgid "``self``"
+msgstr ""
+
+msgid "1"
+msgstr ""
+
+msgid "a second opennmsmodem"
+msgstr "un segundo opennmsmodem"
+
+msgid "``HF_BWS``"
+msgstr ""
+
+msgid "``FM_MODES``"
+msgstr ""
+
+msgid "the bench itself, without Wine"
+msgstr "el propio banco, sin Wine"
+
+msgid "``full``"
+msgstr ""
+
+msgid "registered (if ``OPENNMSMODEM_REGISTERED``)"
+msgstr "registrado (si ``OPENNMSMODEM_REGISTERED``)"
+
+msgid "registered"
+msgstr "registrado"
+
+msgid "500, 2300, 2750"
+msgstr ""
+
+msgid "narrow, wide"
+msgstr "narrow, wide"
+
+msgid "every case, ``--full-matrix --long``, digipeater"
+msgstr "todos los casos, ``--full-matrix --long``, digipeater"
+
+msgid "``unreg``"
+msgstr ""
+
+msgid "unregistered build"
+msgstr "compilación no registrada"
+
+msgid ""
+"speed limit (level 4 HF, 2 FM), no compression from the unregistered caller,"
+" FM ``VIA`` refused, ``LINK REGISTERED`` / ``LINK UNREGISTERED``"
+msgstr ""
+"límite de velocidad (nivel 4 en HF, 2 en FM), sin compresión del llamante no"
+" registrado, FM ``VIA`` rechazado, ``LINK REGISTERED`` / ``LINK "
+"UNREGISTERED``"
+
+msgid "``stress``"
+msgstr ""
+
+msgid "as ``full``"
+msgstr ""
+
+msgid ""
+"4× transfers, 20 connect cycles, noise, harsh noise, collisions, idle links"
+msgstr ""
+"transferencias ×4, 20 ciclos de conexión, ruido, ruido severo, colisiones, "
+"enlaces inactivos"
+
+msgid "``latency``"
+msgstr ""
+
+msgid "150 ms and 300 ms audio paths: turn timing, acknowledgement windows"
+msgstr ""
+"rutas de audio de 150 ms y 300 ms: temporización de turnos, ventanas de "
+"confirmación"
+
+msgid "``drive``"
+msgstr ""
+
+msgid "−20 dB and −1 dB"
+msgstr "−20 dB y −1 dB"
+
+msgid "weak and near-clipping transmit levels"
+msgstr "niveles de transmisión débiles y cercanos al recorte"
+
+msgid "``enc``"
+msgstr ""
+
+msgid "AES on"
+msgstr "AES activado"
+
+msgid "2300"
+msgstr ""
+
+msgid "first mode"
+msgstr "primer modo"
+
+msgid "an encrypted VARA never gets a link that carries ciphertext"
+msgstr "un VARA cifrado nunca obtiene un enlace que lleve texto cifrado"
+
+msgid "3. Coverage"
+msgstr "3. Cobertura"
+
+msgid ""
+"Every protocol feature and the bench cases that check it. Prefixes: ``HF-``,"
+" ``HF<bw>-``, ``FMNARROW-``, ``FMWIDE-``. “X” is opennmsmodem, “V” is VARA; "
+"cases with ``-X2V`` / ``-V2X`` or ``-OPENNMSMODEM`` / ``-VARA`` run in both "
+"directions."
+msgstr ""
+"Cada función del protocolo y los casos del banco que la comprueban. "
+"Prefijos: ``HF-``, ``HF<bw>-``, ``FMNARROW-``, ``FMWIDE-``. «X» es "
+"opennmsmodem, «V» es VARA; los casos con ``-X2V`` / ``-V2X`` o "
+"``-OPENNMSMODEM`` / ``-VARA`` se ejecutan en ambos sentidos."
+
+msgid "3.1 Host interface (no audio)"
+msgstr "3.1 Interfaz de host (sin audio)"
+
+msgid "Feature"
+msgstr "Función"
+
+msgid "Cases"
+msgstr "Casos"
+
+msgid "Stages"
+msgstr "Etapas"
+
+msgid "Greeting on attach (``BUSY`` pairs)"
+msgstr "Saludo al conectarse (pares ``BUSY``)"
+
+msgid "``N01``"
+msgstr ""
+
+msgid "full"
+msgstr "full"
+
+msgid "``VERSION``"
+msgstr ""
+
+msgid "``N02``"
+msgstr ""
+
+msgid ""
+"Every command, argument form and malformed variant, call-sign grammar, SSID "
+"spellings, numeric parsing, over-long line"
+msgstr ""
+"Todo comando, forma de argumento y variante mal formada, gramática de "
+"indicativos, grafías de SSID, análisis numérico, línea demasiado larga"
+
+msgid "``N03`` (about 120 lines, answers compared)"
+msgstr "``N03`` (unas 120 líneas, respuestas comparadas)"
+
+msgid "``MYCALL`` and the delayed ``REGISTERED`` / ``ENCRYPTION`` lines"
+msgstr "``MYCALL`` y las líneas diferidas ``REGISTERED`` / ``ENCRYPTION``"
+
+msgid "``N04``"
+msgstr ""
+
+msgid "Line endings, split and batched commands"
+msgstr "Fines de línea, comandos partidos y agrupados"
+
+msgid "``N05``"
+msgstr ""
+
+msgid "Second client on each port"
+msgstr "Segundo cliente en cada puerto"
+
+msgid "``N06``"
+msgstr ""
+
+msgid ""
+"Data without a link, ``BUFFER``, ``CLEANTXBUFFER``, 64 KiB back-pressure"
+msgstr ""
+"Datos sin enlace, ``BUFFER``, ``CLEANTXBUFFER``, contrapresión de 64 KiB"
+
+msgid "``N07``, ``N08``"
+msgstr ""
+
+msgid "Several KISS clients"
+msgstr "Varios clientes KISS"
+
+msgid "``N09``"
+msgstr ""
+
+msgid "Detach and re-attach, settings kept"
+msgstr "Desconexión y reconexión, ajustes conservados"
+
+msgid "``N10``"
+msgstr ""
+
+msgid "``IAMALIVE`` every 60 s"
+msgstr "``IAMALIVE`` cada 60 s"
+
+msgid "``N11`` (``--long``)"
+msgstr ""
+
+msgid "3.2 Links"
+msgstr "3.2 Enlaces"
+
+msgid "Connect, both callers, every bandwidth and mode"
+msgstr "Conexión, ambos llamantes, todo ancho de banda y modo"
+
+msgid "``X2V``/``V2X`` ``CONNECT``, ``REPORTS``"
+msgstr ""
+
+msgid "full, unreg, latency, drive"
+msgstr "full, unreg, latency, drive"
+
+msgid "Small, bulk and binary transfers, both directions"
+msgstr "Transferencias pequeñas, voluminosas y binarias, en ambos sentidos"
+
+msgid "``SMALL-FWD/REV``, ``BULK-FWD/REV``, ``BINARY-FWD/REV``"
+msgstr ""
+
+msgid "full, unreg, stress, latency, drive"
+msgstr "full, unreg, stress, latency, drive"
+
+msgid "Two-way data, turn changes, reconnect"
+msgstr "Datos en ambos sentidos, cambios de turno, reconexión"
+
+msgid "``BIDIR``, ``BIDIR-CHAT``, ``BIDIR-RECONNECT``"
+msgstr ""
+
+msgid "full, stress"
+msgstr "full, stress"
+
+msgid "CHAT and non-CHAT idle links"
+msgstr "Enlaces inactivos con y sin CHAT"
+
+msgid "``CHAT-LINKED``, ``NOCHAT-LINKED``, ``B-IDLE``"
+msgstr ""
+
+msgid "Disconnect by caller / answerer, abort"
+msgstr "Desconexión por el llamante / el respondedor, aborto"
+
+msgid "``DISC-CALLER``, ``DISC-ANSWERER``, ``B-ABORT-*``"
+msgstr ""
+
+msgid "Failed connects (nobody, LISTEN OFF, DISCONNECT / ABORT while calling)"
+msgstr ""
+"Conexiones fallidas (nadie, LISTEN OFF, DISCONNECT / ABORT durante la "
+"llamada)"
+
+msgid "``B-NEGATIVE-*``"
+msgstr ""
+
+msgid "Bandwidth mismatch (500 calls 2300, 2300 calls 500, 2750)"
+msgstr "Ancho de banda discordante (500 llama a 2300, 2300 llama a 500, 2750)"
+
+msgid "``B-BW*``"
+msgstr ""
+
+msgid "Second MYCALL, SSID 15"
+msgstr "Segundo MYCALL, SSID 15"
+
+msgid "``B-ALIAS``, ``B-ALIAS15``"
+msgstr ""
+
+msgid ""
+"SSID spellings ``-0N``, ``-16``, ``-17`` on caller and answerer (``-0N`` "
+"with an SSID that is neither station’s)"
+msgstr ""
+"Grafías de SSID ``-0N``, ``-16``, ``-17`` en llamante y respondedor (``-0N``"
+" con un SSID que no es de ninguna de las estaciones)"
+
+msgid "``B-SSID-*``"
+msgstr ""
+
+msgid ""
+"Commands during a link (CLEANTXBUFFER, MYCALL, LISTEN, CHAT, COMPRESSION, "
+"RETRIES, BW)"
+msgstr ""
+"Comandos durante un enlace (CLEANTXBUFFER, MYCALL, LISTEN, CHAT, "
+"COMPRESSION, RETRIES, BW)"
+
+msgid "``B-DURING1..8``"
+msgstr ""
+
+msgid ""
+"Session types and compression (TEXT, FILES, OFF; registered and unregistered"
+" caller)"
+msgstr ""
+"Tipos de sesión y compresión (TEXT, FILES, OFF; llamante registrado y no "
+"registrado)"
+
+msgid "``B-COMP*``, ``B-<session>``"
+msgstr ""
+
+msgid "full, unreg"
+msgstr "full, unreg"
+
+msgid "Host application crash during a link"
+msgstr "Caída de la aplicación host durante un enlace"
+
+msgid "``B-HOSTDROP-*``"
+msgstr ""
+
+msgid "Connect / disconnect cycles"
+msgstr "Ciclos de conexión / desconexión"
+
+msgid "``B-CYCLES``"
+msgstr ""
+
+msgid "Collision (both call at once)"
+msgstr "Colisión (ambos llaman a la vez)"
+
+msgid "``B-COLLISION``"
+msgstr ""
+
+msgid "Noise, heavy noise (no corrupted data)"
+msgstr "Ruido, ruido intenso (sin datos corruptos)"
+
+msgid "``B-NOISE-*``, ``B-HARSHNOISE-*``"
+msgstr ""
+
+msgid "Registration: speed levels, ``LINK REGISTERED``"
+msgstr "Registro: niveles de velocidad, ``LINK REGISTERED``"
+
+msgid "metrics of every link"
+msgstr "métricas de cada enlace"
+
+msgid "full against unreg"
+msgstr "full frente a unreg"
+
+msgid "Encryption refused"
+msgstr "Cifrado rechazado"
+
+msgid "``ENC-X2V``, ``ENC-V2X``"
+msgstr ""
+
+msgid "enc"
+msgstr "enc"
+
+msgid "3.3 Connectionless"
+msgstr "3.3 Sin conexión"
+
+msgid ""
+"CQ frames, every bandwidth, lines compared; a call with a letter suffix"
+msgstr ""
+"Tramas CQ, todo ancho de banda, líneas comparadas; un indicativo con sufijo "
+"de letra"
+
+msgid "``B-CQ*``, ``B-CQ*-COMPARE``, ``B-CQSFX-*``"
+msgstr ""
+
+msgid ""
+"KISS frames: APRS kinds, paths, PID, 7-character calls, binary, generic data"
+" of every length, burst, control frames"
+msgstr ""
+"Tramas KISS: tipos APRS, rutas, PID, indicativos de 7 caracteres, binario, "
+"datos genéricos de toda longitud, ráfaga, tramas de control"
+
+msgid ""
+"``K-X2V-*``, ``K-V2X-*``, ``K-*-BURST``, ``K-*-CONTROL``, ``K-SYMMETRY``"
+msgstr ""
+
+msgid "Generic data with and without the 0x14 byte in the last fragment"
+msgstr "Datos genéricos con y sin el byte 0x14 en el último fragmento"
+
+msgid "``K-X2V-GENERIC-200-NO14``, ``-280-NO14``, ``-160-WITH14``"
+msgstr ""
+
+msgid "Short generic data before and after a long multi-fragment frame"
+msgstr ""
+"Datos genéricos cortos antes y después de una trama larga de varios "
+"fragmentos"
+
+msgid ""
+"``K-X2V-GENERIC-SHORT-FIRST``, ``-3-TEXT-FIRST``, ``-SHORT``, ``-3-TEXT``"
+msgstr ""
+
+msgid "Channel access (DCD)"
+msgstr "Acceso al canal (DCD)"
+
+msgid "``K-DCD``"
+msgstr ""
+
+msgid "FM digipeater, one and two hops, registered rule"
+msgstr "Digipeater FM, uno y dos saltos, regla de registrado"
+
+msgid "``DIGI-*``"
+msgstr ""
+
+msgid "4. Reading the results"
+msgstr "4. Lectura de los resultados"
+
+msgid ""
+"``summary.txt`` of the whole run: one line per bench run with PASS / FAIL / "
+"NOT-RUN."
+msgstr ""
+"``summary.txt`` de toda la ejecución: una línea por ejecución del banco con "
+"PASS / FAIL / NOT-RUN."
+
+msgid ""
+"``<run>/summary.txt``: every case with its result, then the details of every"
+" FAIL, WARN and SKIP."
+msgstr ""
+"``<run>/summary.txt``: cada caso con su resultado y luego los detalles de "
+"cada FAIL, WARN y SKIP."
+
+msgid ""
+"``<run>/logs/``: the host transcripts of both modems, VARA’s log and, with "
+"``EXTRA_BENCH_ARGS=\"--record-audio\"`` or ``--record-unproto``, the audio."
+msgstr ""
+"``<run>/logs/``: las transcripciones de host de ambos módems, el registro de"
+" VARA y, con ``EXTRA_BENCH_ARGS=\"--record-audio\"`` o ``--record-unproto``,"
+" el audio."
+
+msgid ""
+"A SKIP names its reason (KISS port of VARA closed, a registered caller "
+"needed). Fix the setting and run the stage again rather than reading a SKIP "
+"as a pass."
+msgstr ""
+"Un SKIP indica su motivo (puerto KISS de VARA cerrado, hace falta un "
+"llamante registrado). Corrija el ajuste y ejecute de nuevo la etapa en lugar"
+" de leer un SKIP como un aprobado."
+
+msgid ""
+"A failure with the note ``INCONCLUSIVE: …`` came after the bench found a "
+"modem that no longer answers (VARA hung under Wine): run the stage again."
+msgstr ""
+"Un fallo con la nota ``INCONCLUSIVE: …`` vino después de que el banco "
+"encontrara un módem que ya no responde (VARA colgado bajo Wine): ejecute de "
+"nuevo la etapa."
+
+msgid ""
+"Expected results today: the short generic KISS frames sent to VARA after "
+"``generic-opaque`` (``K-X2V-GENERIC-SHORT``, ``-1/2/3-*``) may fail; "
+"``B-SSID-CALLER0N-VARA`` and ``-CALLER16-VARA`` show whether VARA takes the "
+"answerer’s second spelling; ``B-COMP2-VARA`` with a 150 or 300 ms audio path"
+" may fail. Everything else should pass."
+msgstr ""
+"Resultados esperados hoy: las tramas KISS genéricas cortas enviadas a VARA "
+"tras ``generic-opaque`` (``K-X2V-GENERIC-SHORT``, ``-1/2/3-*``) pueden "
+"fallar; ``B-SSID-CALLER0N-VARA`` y ``-CALLER16-VARA`` muestran si VARA "
+"acepta la segunda grafía del que responde; ``B-COMP2-VARA`` con una ruta de "
+"audio de 150 o 300 ms puede fallar. Todo lo demás debería pasar."
+
+msgid ""
+"``run_all_tests.sh open`` re-runs only these cases (``OPEN_SELF``, "
+"``OPEN_LEGACY``)."
+msgstr ""
+"``run_all_tests.sh open`` vuelve a ejecutar solo estos casos (``OPEN_SELF``,"
+" ``OPEN_LEGACY``)."
+
+msgid ""
+"To report a failure, send ``<run>/summary.txt`` and the files of "
+"``<run>/logs/`` named in its details."
+msgstr ""
+"Para informar un fallo, envíe ``<run>/summary.txt`` y los archivos de "
+"``<run>/logs/`` que nombra en sus detalles."
+
+msgid "5. By hand"
+msgstr "5. A mano"
+
+msgid "The bench cannot drive these; check them once per release."
+msgstr "El banco no puede manejar esto; compruébelo una vez por versión."
+
+msgid "Check"
+msgstr "Comprobación"
+
+msgid "How"
+msgstr "Cómo"
+
+msgid "FM ping and autotune"
+msgstr "Ping y autotune de FM"
+
+msgid ""
+"From the VARA FM window, ping and autotune opennmsmodem (FM narrow and "
+"wide); VARA must show the S/N, VU and the best drive step opennmsmodem "
+"answers"
+msgstr ""
+"Desde la ventana de VARA FM, haga ping y autotune a opennmsmodem (FM narrow "
+"y wide); VARA debe mostrar el S/N, el VU y el mejor paso de excitación que "
+"responde opennmsmodem"
+
+msgid "Host programs"
+msgstr "Programas host"
+
+msgid ""
+"Pat (Linux), Winlink Express and VarAC (in the same Wine prefix): point each"
+" at opennmsmodem’s ports, make a connect to the VARA instance, send and "
+"receive a message or a chat, disconnect. Watch for any program that rejects "
+"a line opennmsmodem sends"
+msgstr ""
+"Pat (Linux), Winlink Express y VarAC (en el mismo prefijo de Wine): apunte "
+"cada uno a los puertos de opennmsmodem, conecte con la instancia de VARA, "
+"envíe y reciba un mensaje o un chat, desconecte. Observe si algún programa "
+"rechaza una línea que envía opennmsmodem"
+
+msgid "Real radios"
+msgstr "Radios reales"
+
+msgid ""
+"One HF pair and one FM pair, opennmsmodem on one station and VARA on the "
+"other: a connect at each bandwidth, a Winlink message, a KISS APRS beacon, "
+"the CW ID after a disconnect"
+msgstr ""
+"Un par HF y un par FM, opennmsmodem en una estación y VARA en la otra: una "
+"conexión en cada ancho de banda, un mensaje Winlink, una baliza KISS APRS, "
+"la identificación CW tras una desconexión"
+
+msgid "Older VARA versions"
+msgstr "Versiones antiguas de VARA"
+
+msgid ""
+"If you have VARA HF before 4.9.0 or VARA FM before 4.4.0, run ``legacy`` "
+"with ``VARA_HF_DIR`` / ``VARA_FM_DIR`` pointing at them"
+msgstr ""
+"Si tiene VARA HF anterior a 4.9.0 o VARA FM anterior a 4.4.0, ejecute "
+"``legacy`` con ``VARA_HF_DIR`` / ``VARA_FM_DIR`` apuntando a ellos"
+
+msgid ""
+"Not covered, because opennmsmodem does not implement them yet: AES link "
+"encryption (only the refusal is tested) and the VARA FM scan port."
+msgstr ""
+"No cubierto, porque opennmsmodem todavía no lo implementa: el cifrado de "
+"enlace AES (solo se prueba el rechazo) y el puerto de exploración de VARA "
+"FM."

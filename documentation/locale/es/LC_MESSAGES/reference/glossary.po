@@ -1,0 +1,274 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Glossary"
+msgstr "Glosario"
+
+msgid "ABORT"
+msgstr "ABORT"
+
+msgid ""
+"Host command that drops the link at once without a disconnect exchange."
+msgstr ""
+"Comando de host que corta el enlace de inmediato sin un intercambio de "
+"desconexión."
+
+msgid "AFC"
+msgstr "AFC"
+
+msgid ""
+"Automatic frequency control: the receiver's tracking of the offset between "
+"the two stations' frequencies. Shown on the GUI's AFC meter."
+msgstr ""
+"Control automático de frecuencia: el seguimiento por el receptor del desvío "
+"entre las frecuencias de las dos estaciones. Se muestra en el medidor AFC de"
+" la GUI."
+
+msgid "ARQ"
+msgstr "ARQ"
+
+msgid ""
+"Automatic repeat request: the link protocol that acknowledges good frames "
+"and repeats lost ones (:doc:`/protocol/arq`)."
+msgstr ""
+"Solicitud de repetición automática: el protocolo de enlace que confirma las "
+"tramas buenas y repite las perdidas (:doc:`/protocol/arq`)."
+
+msgid "Bandwidth"
+msgstr "Ancho de banda"
+
+msgid ""
+"HF: the occupied bandwidth of the link — 500, 2300 or 2750 Hz. FM: *narrow* "
+"or *wide*."
+msgstr ""
+"HF: el ancho de banda ocupado del enlace: 500, 2300 o 2750 Hz. FM: *narrow* "
+"o *wide*."
+
+msgid "BUSY"
+msgstr "BUSY"
+
+msgid ""
+"State of the busy-channel detector; reported to the host as ``BUSY ON`` / "
+"``BUSY OFF``."
+msgstr ""
+"Estado del detector de canal ocupado; se informa al host como ``BUSY ON`` / "
+"``BUSY OFF``."
+
+msgid "Command port"
+msgstr "Puerto de comandos"
+
+msgid ""
+"TCP port 8300 (default) on which the host sends commands and receives status"
+" lines."
+msgstr ""
+"Puerto TCP 8300 (por defecto) por el que el host envía comandos y recibe "
+"líneas de estado."
+
+msgid "Constellation"
+msgstr "Constelación"
+
+msgid ""
+"The set of points, in the I/Q plane, of a modulation (BPSK, QPSK, 16-QAM …)."
+" The GUI draws the received or sent symbols of a frame."
+msgstr ""
+"El conjunto de puntos, en el plano I/Q, de una modulación (BPSK, QPSK, "
+"16-QAM …). La GUI dibuja los símbolos recibidos o enviados de una trama."
+
+msgid "CWID"
+msgstr "CWID"
+
+msgid ""
+"CW identification: the call sign sent in Morse after a disconnect (HF only)."
+msgstr ""
+"Identificación CW: el indicativo enviado en Morse tras una desconexión (solo"
+" HF)."
+
+msgid "Data port"
+msgstr "Puerto de datos"
+
+msgid ""
+"TCP port 8301 (command port + 1): the payload of the link, raw bytes both "
+"ways."
+msgstr ""
+"Puerto TCP 8301 (puerto de comandos + 1): la carga útil del enlace, bytes en"
+" bruto en ambos sentidos."
+
+msgid "DCD"
+msgstr "DCD"
+
+msgid ""
+"Data carrier detect: the channel-busy test that unproto (KISS) frames wait "
+"for."
+msgstr ""
+"Detección de portadora de datos: la prueba de canal ocupado que esperan las "
+"tramas unproto (KISS)."
+
+msgid "Drive level"
+msgstr "Nivel de excitación"
+
+msgid "Transmit audio level, −30 to 0 dB (``DRIVELEVEL``, ``--drive-db``)."
+msgstr ""
+"Nivel del audio de transmisión, de −30 a 0 dB (``DRIVELEVEL``, ``--drive-"
+"db``)."
+
+msgid "FEC"
+msgstr "FEC"
+
+msgid "Forward error correction: here the rate-1/3 punctured turbo code."
+msgstr ""
+"Corrección de errores hacia adelante: aquí, el código turbo perforado de "
+"tasa 1/3."
+
+msgid "KISS"
+msgstr "KISS"
+
+msgid ""
+"Framing protocol for AX.25 frames over a serial or TCP link; port 8100 by "
+"default."
+msgstr ""
+"Protocolo de entramado de tramas AX.25 sobre un enlace serie o TCP; puerto "
+"8100 por defecto."
+
+msgid "Level / record"
+msgstr "Nivel / registro"
+
+msgid ""
+"One transmission format of the speed ladder (:doc:`/protocol/speed-levels`)."
+msgstr ""
+"Un formato de transmisión de la escalera de velocidades "
+"(:doc:`/protocol/speed-levels`)."
+
+msgid "LLR"
+msgstr "LLR"
+
+msgid ""
+"Log-likelihood ratio: the soft decision of the demapper handed to the turbo "
+"decoder."
+msgstr ""
+"Razón de log-verosimilitud: la decisión blanda del demapeador que se entrega"
+" al decodificador turbo."
+
+msgid "OFDM"
+msgstr "OFDM"
+
+msgid ""
+"Orthogonal frequency-division multiplexing: many carriers in one symbol, "
+"used by the higher HF records and by all FM records."
+msgstr ""
+"Multiplexación por división de frecuencia ortogonal: muchas portadoras en un"
+" símbolo, usada por los registros HF más altos y por todos los registros FM."
+
+msgid "PAPR"
+msgstr "PAPR"
+
+msgid ""
+"Peak-to-average power ratio of a waveform; it decides the drive back-off of "
+"a record."
+msgstr ""
+"Relación entre potencia de pico y media de una forma de onda; decide la "
+"reducción de excitación de un registro."
+
+msgid "Peer check"
+msgstr "Comprobación del par"
+
+msgid ""
+"The GUI's ``VERSION`` exchange that verifies that the other end speaks the "
+"VARA host protocol."
+msgstr ""
+"El intercambio ``VERSION`` de la GUI que verifica que el otro extremo habla "
+"el protocolo de host VARA."
+
+msgid "Port (software)"
+msgstr "Puerto (de software)"
+
+msgid ""
+"A directory that implements the audio, network or system contract for one "
+"platform (:doc:`/internals/ports/audio`)."
+msgstr ""
+"Un directorio que implementa el contrato de audio, de red o de sistema para "
+"una plataforma (:doc:`/internals/ports/audio`)."
+
+msgid "PTT"
+msgstr "PTT"
+
+msgid "Push to talk: the line (or VOX) that keys the transmitter."
+msgstr "Pulsar para hablar: la línea (o VOX) que activa el transmisor."
+
+msgid "Radio interface"
+msgstr "Interfaz de radio"
+
+msgid ""
+"The path between the modem and the radio, selected with ``--iface`` "
+"(:doc:`/internals/radio-interfaces`)."
+msgstr ""
+"El camino entre el módem y la radio, que se elige con ``--iface`` "
+"(:doc:`/internals/radio-interfaces`)."
+
+msgid "Registered speeds"
+msgstr "Velocidades registradas"
+
+msgid ""
+"The higher speed levels that VARA reserves for registered stations "
+"(:doc:`/protocol/registered-speeds`)."
+msgstr ""
+"Los niveles de velocidad más altos que VARA reserva para estaciones "
+"registradas (:doc:`/protocol/registered-speeds`)."
+
+msgid "SNR / S/N"
+msgstr "SNR / S/N"
+
+msgid "Signal-to-noise ratio, here as reported by the peer during a link."
+msgstr ""
+"Relación señal/ruido, aquí tal como la informa el par durante un enlace."
+
+msgid "Turbo code"
+msgstr "Código turbo"
+
+msgid ""
+"The channel code of the data frames, decoded iteratively (max-log-MAP) with "
+"early stop on CRC."
+msgstr ""
+"El código de canal de las tramas de datos, decodificado de forma iterativa "
+"(max-log-MAP) con parada anticipada por CRC."
+
+msgid "Unproto"
+msgstr "Unproto"
+
+msgid ""
+"Connectionless (\"unnumbered\") frames: CQ and KISS/APRS traffic "
+"(:doc:`/protocol/unproto`)."
+msgstr ""
+"Tramas sin conexión («sin numerar»): tráfico CQ y KISS/APRS "
+"(:doc:`/protocol/unproto`)."
+
+msgid "VOX"
+msgstr "VOX"
+
+msgid ""
+"Voice-operated transmit: the radio keys itself from the audio it receives."
+msgstr ""
+"Transmisión activada por voz: la radio se activa sola con el audio que "
+"recibe."
+
+msgid "MIT License"
+msgstr "Licencia MIT"
+
+msgid "The licence of opennmsmodem; the full text is in ``LICENSE.md``."
+msgstr ""
+"La licencia de opennmsmodem; el texto completo está en ``LICENSE.md``."

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" role="img" aria-labelledby="t d">
+  <title id="t">opennmsmodem architecture</title>
+  <desc id="d">The radio connects through the audio port and the PTT port to the station, which holds the HF and FM modem and the ARQ session. The TNC and the host interface expose the command, data and KISS TCP ports to client programs.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#37474f"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; fill: #1f2933; }
+      .t { font-size: 17px; font-weight: 700; text-anchor: middle; }
+      .s { font-size: 13px; text-anchor: middle; fill: #3e4c59; }
+      .l { font-size: 12px; text-anchor: middle; fill: #52606d; font-style: italic; }
+      .h { font-size: 20px; font-weight: 700; fill: #0b4f6c; }
+      .ln { stroke: #37474f; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+  <rect width="1100" height="560" rx="14" fill="#ffffff"/>
+
+  <!-- container -->
+  <rect x="200" y="30" width="580" height="500" rx="14" fill="#f1f7fb" stroke="#0b4f6c" stroke-width="2.5"/>
+  <text class="h" x="222" y="62">opennmsmodem</text>
+
+  <!-- radio -->
+  <rect x="20" y="90" width="110" height="70" rx="10" fill="#fff4e0" stroke="#b26a00" stroke-width="2"/>
+  <text class="t" x="75" y="120">Radio</text>
+  <text class="s" x="75" y="142">sound card</text>
+
+  <!-- audio port -->
+  <rect x="225" y="90" width="140" height="70" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text class="t" x="295" y="118">Audio port</text>
+  <text class="s" x="295" y="140">ALSA · Pulse · null</text>
+
+  <!-- station -->
+  <rect x="405" y="90" width="150" height="70" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text class="t" x="480" y="118">Station</text>
+  <text class="s" x="480" y="140">ARQ · scheduler · busy</text>
+
+  <!-- modem -->
+  <rect x="595" y="90" width="160" height="70" rx="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="2"/>
+  <text class="t" x="675" y="118">HF / FM modem</text>
+  <text class="s" x="675" y="140">FSK · PSK · OFDM</text>
+
+  <!-- PTT port -->
+  <rect x="225" y="240" width="140" height="70" rx="10" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+  <text class="t" x="295" y="268">PTT port</text>
+  <text class="s" x="295" y="290">VOX · serial · CM108</text>
+
+  <!-- TNC -->
+  <rect x="405" y="240" width="150" height="70" rx="10" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+  <text class="t" x="480" y="268">TNC</text>
+  <text class="s" x="480" y="290">station ↔ host glue</text>
+
+  <!-- host interface -->
+  <rect x="405" y="380" width="150" height="110" rx="10" fill="#fff8e1" stroke="#f9a825" stroke-width="2"/>
+  <text class="t" x="480" y="412">Host interface</text>
+  <text class="s" x="480" y="436">command server</text>
+  <text class="s" x="480" y="454">data server</text>
+  <text class="s" x="480" y="472">KISS server</text>
+
+  <!-- clients -->
+  <rect x="900" y="360" width="170" height="150" rx="10" fill="#fce4ec" stroke="#c2185b" stroke-width="2"/>
+  <text class="t" x="985" y="396">Client programs</text>
+  <text class="s" x="985" y="424">Winlink client</text>
+  <text class="s" x="985" y="444">packet program</text>
+  <text class="s" x="985" y="464">chat · APRS</text>
+  <text class="s" x="985" y="484">operator GUI</text>
+
+  <!-- arrows -->
+  <path class="ln" d="M130 125 H225" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text class="l" x="165" y="116">audio</text>
+  <path class="ln" d="M365 125 H405" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path class="ln" d="M555 125 H595" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path class="ln" d="M440 160 V200 H295 V240" marker-end="url(#a)"/>
+  <path class="ln" d="M295 310 V340 H75 V160" marker-end="url(#a)"/>
+  <text class="l" x="100" y="250">PTT</text>
+  <path class="ln" d="M480 160 V240" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path class="ln" d="M480 310 V380" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path class="ln" d="M555 445 H900" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text class="l" x="840" y="412">TCP</text>
+  <text class="l" x="840" y="428">8300 · 8301 · 8100</text>
+</svg>

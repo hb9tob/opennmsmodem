@@ -1,0 +1,237 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "ARQ and session state machines"
+msgstr "ARQ y máquinas de estados de sesión"
+
+msgid ""
+"The HF and FM sessions are **pure state machines**: they take events (time "
+"in 48 kHz samples, received frames, commands from the host) and return "
+"decisions. They own no audio, sockets or threads, which is what makes the "
+"in-memory tests possible (two stations cross-wired without any audio device;"
+" see :doc:`/testing/unit-tests`)."
+msgstr ""
+"Las sesiones HF y FM son **máquinas de estados puras**: reciben eventos "
+"(tiempo en muestras de 48 kHz, tramas recibidas, comandos del host) y "
+"devuelven decisiones. No poseen audio, sockets ni hilos, lo que hace "
+"posibles las pruebas en memoria (dos estaciones conectadas entre sí sin "
+"ningún dispositivo de audio; véase :doc:`/testing/unit-tests`)."
+
+msgid "Time"
+msgstr "Tiempo"
+
+msgid ""
+"All time is counted in **samples at 48 kHz** (``opennmsmodem_time``), never "
+"in wall-clock time. A timeout of 10 s is 480 000 samples. The audio loop "
+"advances time by the blocks it processes."
+msgstr ""
+"Todo el tiempo se cuenta en **muestras a 48 kHz** (``opennmsmodem_time``), "
+"nunca en tiempo de reloj. Un tiempo límite de 10 s son 480 000 muestras. El "
+"bucle de audio hace avanzar el tiempo con los bloques que procesa."
+
+msgid "HF session states"
+msgstr "Estados de la sesión HF"
+
+msgid "State"
+msgstr "Estado"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "``Listen``"
+msgstr ""
+
+msgid "Waiting for a call (also the idle state of a station with LISTEN on)."
+msgstr ""
+"Esperando una llamada (también el estado inactivo de una estación con LISTEN"
+" activado)."
+
+msgid "``Answering``"
+msgstr ""
+
+msgid ""
+"A connect request for one of the station's calls was heard and answered."
+msgstr ""
+"Se oyó y se respondió una solicitud de conexión para uno de los indicativos "
+"de la estación."
+
+msgid "``Calling``"
+msgstr ""
+
+msgid "Sending connect requests (up to ``RETRIES``)."
+msgstr "Enviando solicitudes de conexión (hasta ``RETRIES``)."
+
+msgid "``HeaderSent``"
+msgstr ""
+
+msgid "The session header frame was sent; waiting for its reply."
+msgstr "Se envió la trama de cabecera de sesión; se espera su respuesta."
+
+msgid "``Receiving``"
+msgstr ""
+
+msgid "Receiving the peer's turn."
+msgstr "Recibiendo el turno del par."
+
+msgid "``Break``"
+msgstr ""
+
+msgid "Requesting the turn (the listener has data to send)."
+msgstr "Solicitando el turno (el que escucha tiene datos que enviar)."
+
+msgid "``Sending``"
+msgstr ""
+
+msgid "Sending data frames of its own turn."
+msgstr "Enviando tramas de datos de su propio turno."
+
+msgid "``Qrt``"
+msgstr ""
+
+msgid "Disconnect sent."
+msgstr "Desconexión enviada."
+
+msgid "``Closing``"
+msgstr ""
+
+msgid "CW identification being sent."
+msgstr "Se está enviando la identificación CW."
+
+msgid "``IdleSent``"
+msgstr ""
+
+msgid "An idle poll was sent."
+msgstr "Se envió un sondeo de reposo."
+
+msgid "``Idle``"
+msgstr ""
+
+msgid "Link idle (no data to send on either side)."
+msgstr "Enlace inactivo (sin datos que enviar en ningún sentido)."
+
+msgid "``FqWait``"
+msgstr ""
+
+msgid "Waiting after the B2F quit (``FQ``) of a Winlink session."
+msgstr "Esperando tras el cierre B2F (``FQ``) de una sesión Winlink."
+
+msgid ""
+"These names are exactly what the GUI shows in the engine log and what the "
+"modem reports in ``METER … STATE`` lines."
+msgstr ""
+"Estos nombres son exactamente los que la GUI muestra en el registro del "
+"motor y los que el módem informa en las líneas ``METER … STATE``."
+
+msgid "FM session states"
+msgstr "Estados de la sesión FM"
+
+msgid ""
+"``Listen`` · ``Receiving`` · ``AwaitGo`` (waiting for the turn) · "
+"``Calling`` · ``Sending`` · ``Qrt`` (disconnecting) · ``IdleSent`` · "
+"``Idle`` · ``FqWait``."
+msgstr ""
+"``Listen`` · ``Receiving`` · ``AwaitGo`` (esperando el turno) · ``Calling`` "
+"· ``Sending`` · ``Qrt`` (desconectando) · ``IdleSent`` · ``Idle`` · "
+"``FqWait``."
+
+msgid "Turn taking"
+msgstr "Reparto de turnos"
+
+msgid ""
+"Both modems are half-duplex ARQ links: one side *sends* its turn, the other "
+"*receives* and answers, and the turn can be taken over with a ``Break``. "
+"Good frames are acknowledged and lost ones are asked for again. Every data "
+"frame carries a 3-bit *queue hint* (how much the sender still has queued)."
+msgstr ""
+"Ambos módems son enlaces ARQ semidúplex: un lado *envía* su turno, el otro "
+"*recibe* y responde, y el turno puede tomarse con un ``Break``. Las tramas "
+"buenas se confirman y las perdidas se piden de nuevo. Cada trama de datos "
+"lleva una *pista de cola* de 3 bits (cuánto le queda todavía en cola al "
+"emisor)."
+
+msgid "Rate adaptation"
+msgstr "Adaptación de velocidad"
+
+msgid ""
+"See :doc:`speed-levels`. HF keeps an adaptation state (SNR margin, decay per"
+" good frame, run of good frames, failed climbs, last good level); FM keeps "
+"the highest level received well and a decision structure with margins. An "
+"unregistered station never climbs above level 4 (HF) or 2 (FM)."
+msgstr ""
+"Véase :doc:`speed-levels`. HF mantiene un estado de adaptación (margen de "
+"SNR, decaimiento por trama buena, racha de tramas buenas, subidas fallidas, "
+"último nivel bueno); FM mantiene el nivel más alto recibido bien y una "
+"estructura de decisión con márgenes. Una estación no registrada nunca sube "
+"por encima del nivel 4 (HF) o 2 (FM)."
+
+msgid "Receive re-ordering"
+msgstr "Reordenación en recepción"
+
+msgid ""
+"Frames may arrive out of order after retransmissions. The receiver keeps a "
+"**bounded reordering buffer of 64 KiB**; frames that do not fit are not "
+"acknowledged, so the sender repeats them. Delivered data is handed to the "
+"TNC in order."
+msgstr ""
+"Las tramas pueden llegar desordenadas tras las retransmisiones. El receptor "
+"mantiene un **búfer de reordenación acotado de 64 KiB**; las tramas que no "
+"caben no se confirman, de modo que el emisor las repite. Los datos "
+"entregados se pasan al TNC en orden."
+
+msgid "Digipeating (FM)"
+msgstr "Digipeating (FM)"
+
+msgid ""
+"A digipeater station (``--digi CALL``) relays connect requests and data "
+"between two stations. The link carries an extra *chain SNR* byte per frame "
+"and a connect request is relayed only from a **registered** caller. See "
+":doc:`/operating/digipeater`."
+msgstr ""
+"Una estación digipeater (``--digi CALL``) retransmite solicitudes de "
+"conexión y datos entre dos estaciones. El enlace lleva un byte adicional de "
+"*SNR de cadena* por trama y una solicitud de conexión solo se retransmite "
+"desde un llamante **registrado**. Véase :doc:`/operating/digipeater`."
+
+msgid "Unproto and CQ"
+msgstr "Unproto y CQ"
+
+msgid ""
+"Connectionless transmissions (CQ frames and KISS/APRS) do not use the ARQ at"
+" all; they are a *broadcast plan* with events ``Pending``, ``Send``, "
+"``Expect``, ``SN``, ``KISS``, ``CQ`` (``hf_arq.h``, ``fm_arq.h``). See "
+":doc:`unproto`."
+msgstr ""
+"Las transmisiones sin conexión (tramas CQ y KISS/APRS) no usan el ARQ en "
+"absoluto; son un *plan de difusión* con los eventos ``Pending``, ``Send``, "
+"``Expect``, ``SN``, ``KISS``, ``CQ`` (``hf_arq.h``, ``fm_arq.h``). Véase "
+":doc:`unproto`."
+
+msgid ""
+"HF sends two data frames in one turn after more than five consecutive ``ACK "
+"STAY`` answers, and only while the peer's SNR exceeds the threshold of the "
+"current level by 30 dB. Below that margin the second frame is the first to "
+"be lost and the peer may stay silent, so the turn carries one frame; the "
+"receiver follows the number of frames that actually arrive."
+msgstr ""
+"HF envía dos tramas de datos en un turno después de más de cinco respuestas "
+"``ACK STAY`` consecutivas, y solo mientras la SNR del par supere en 30 dB el"
+" umbral del nivel actual. Por debajo de ese margen la segunda trama es la "
+"primera en perderse y el par puede quedarse en silencio, así que el turno "
+"lleva una sola trama; el receptor sigue el número de tramas que llegan de "
+"verdad."

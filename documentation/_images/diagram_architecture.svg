@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" role="img" aria-labelledby="t d">
+<title id="t">Architecture of opennmsmodem</title><desc id="d">Audio backends exchange 48 kHz audio with the station (modem, ARQ, scheduler, busy detector), which drives the HF and FM transmitters and receivers and reports to the TNC; the TNC feeds the host servers, which talk to client programs over TCP.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b2a4a"/></marker></defs>
+<rect width="1000" height="610" rx="12" fill="#f7f9fc" stroke="#d5dde8"/>
+<rect x="230" y="20" width="746" height="480" rx="14" fill="#ffffff" stroke="#0b2a4a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="250" y="48" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="start" fill="#0b2a4a">opennmsmodem</text>
+<text x="956" y="48" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="12" font-weight="normal" text-anchor="end" fill="#51657d">mainmodem/  ·  libmodemhf / libmodemfm / libmodemcommon</text>
+<rect x="24" y="105" width="160" height="110" rx="8" fill="#fff3e0" stroke="#d9840b" stroke-width="1.6"/>
+<text x="104" y="142" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0b2a4a">Radio</text>
+<text x="104" y="168" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#12263f">speaker / mic</text>
+<text x="104" y="186" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#12263f">or USB sound card</text>
+<rect x="256" y="100" width="160" height="120" rx="8" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="336.0" y="136.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2a4a">Audio backends</text>
+<text x="336.0" y="155.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">ALSA / PulseAudio</text>
+<text x="336.0" y="174.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">/ null</text>
+<text x="336.0" y="193.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">iface: audio…</text>
+<rect x="520" y="100" width="190" height="120" rx="8" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="615.0" y="136.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2a4a">STATION</text>
+<text x="615.0" y="155.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">modem + ARQ</text>
+<text x="615.0" y="174.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">+ scheduler</text>
+<text x="615.0" y="193.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">+ busy detect</text>
+<rect x="796" y="100" width="164" height="120" rx="8" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="878.0" y="127.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2a4a">HF / FM</text>
+<text x="878.0" y="146.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">transmitters</text>
+<text x="878.0" y="165.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">and receivers</text>
+<text x="878.0" y="184.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">FSK / PSK / OFDM,</text>
+<text x="878.0" y="203.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#12263f">turbo, CRC</text>
+<rect x="520" y="280" width="190" height="64" rx="8" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="615.0" y="307.5" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2a4a">TNC</text>
+<text x="615.0" y="326.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">mainmodem/tnc.c</text>
+<rect x="520" y="390" width="190" height="92" rx="8" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="615.0" y="422.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2a4a">HOST</text>
+<text x="615.0" y="441.0" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="10.467980295566502" font-weight="normal" text-anchor="middle" fill="#12263f">command · data · KISS servers</text>
+<text x="615.0" y="460.0" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">libmodemnetwork</text>
+<rect x="430" y="540" width="480" height="48" rx="8" fill="#fff3e0" stroke="#d9840b" stroke-width="1.6"/>
+<text x="670" y="570" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#0b2a4a">Winlink client · packet program · chat · APRS</text>
+<polyline points="184,160 256,160" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="416,134 520,134" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="468" y="124" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#51657d">48 kHz audio</text>
+<polyline points="520,196 416,196" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="468" y="215" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#51657d">playback</text>
+<polyline points="710,134 796,134" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="710,196 796,196" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="615,220 615,280" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="625" y="255" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#51657d">reports / commands</text>
+<polyline points="615,344 615,390" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<polyline points="615,482 615,540" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="625" y="522" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="12" font-weight="normal" text-anchor="start" fill="#51657d">TCP 8300 / 8301 / 8100</text>
+<polyline points="336,220 336,566 104,566 104,215" fill="none" stroke="#d9840b" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="220" y="558" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#d9840b">PTT / VOX</text>
+</svg>

@@ -1,0 +1,82 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Linux network port"
+msgstr "Puerto de red de Linux"
+
+msgid ""
+"The network of the host servers on Linux, written against the contract in "
+"``port/network/opennmsmodem_port_network.h``."
+msgstr ""
+"La red de los servidores de host en Linux, escrita contra el contrato de "
+"``port/network/opennmsmodem_port_network.h``."
+
+msgid "File"
+msgstr "Archivo"
+
+msgid "Contents"
+msgstr "Contenido"
+
+msgid "``port_network_linux.c``"
+msgstr ""
+
+msgid ""
+"Listeners and connections on non-blocking BSD sockets (``accept4``, "
+"``MSG_NOSIGNAL``, ``TCP_NODELAY``), the account check, ``CLOCK_MONOTONIC``"
+msgstr ""
+"Listeners y conexiones sobre sockets BSD no bloqueantes (``accept4``, "
+"``MSG_NOSIGNAL``, ``TCP_NODELAY``), la comprobación de cuenta, "
+"``CLOCK_MONOTONIC``"
+
+msgid "``peer_linux.c``"
+msgstr ""
+
+msgid ""
+"Address resolution (IPv4 first) and the owner of a client socket: one exact "
+"``sock_diag`` query, or ``/proc/net/tcp`` and ``/proc/net/tcp6`` when that "
+"is not possible"
+msgstr ""
+"Resolución de direcciones (primero IPv4) y el propietario de un socket "
+"cliente: una consulta ``sock_diag`` exacta, o ``/proc/net/tcp`` y "
+"``/proc/net/tcp6`` cuando eso no es posible"
+
+msgid "``network_linux.h``"
+msgstr ""
+
+msgid "Internal header shared by the files above"
+msgstr "Encabezado interno compartido por los archivos anteriores"
+
+msgid "``CMakeLists.txt``"
+msgstr ""
+
+msgid "Defines ``opennmsmodem_port_network``"
+msgstr "Define ``opennmsmodem_port_network``"
+
+msgid ""
+"Account check (``--host-uid`` of the program): a client on the same host is "
+"served only when its account is root, the account the program runs as, or "
+"the allowed one; a local client whose account cannot be found is refused. "
+"Clients on other hosts are served: the listen address decides whether they "
+"can arrive."
+msgstr ""
+"Comprobación de cuenta (``--host-uid`` del programa): un cliente del mismo "
+"host solo se atiende cuando su cuenta es root, la cuenta con que corre el "
+"programa o la permitida; se rechaza a un cliente local cuya cuenta no se "
+"encuentra. Se atiende a clientes de otros hosts: la dirección de escucha "
+"decide si pueden llegar."

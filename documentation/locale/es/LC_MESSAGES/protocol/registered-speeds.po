@@ -1,0 +1,78 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Registered speeds (optional build feature)"
+msgstr "Velocidades registradas (función de compilación opcional)"
+
+msgid ""
+"By default, opennmsmodem behaves like an **unregistered** station: on HF its"
+" highest speed level is limited (level 4, "
+"``OPENNMSMODEM_HF_UNREGISTERED_MAX_LEVEL``), and on FM the higher data "
+"levels are not available."
+msgstr ""
+"Por defecto, opennmsmodem se comporta como una estación **no registrada**: "
+"en HF su nivel de velocidad más alto está limitado (nivel 4, "
+"``OPENNMSMODEM_HF_UNREGISTERED_MAX_LEVEL``), y en FM los niveles de datos "
+"más altos no están disponibles."
+
+msgid ""
+"If you build with ``-DOPENNMSMODEM_REGISTERED=ON``, two extra options "
+"appear:"
+msgstr ""
+"Si compila con ``-DOPENNMSMODEM_REGISTERED=ON`` aparecen dos opciones "
+"adicionales:"
+
+msgid "Option"
+msgstr "Opción"
+
+msgid "Effect"
+msgstr "Efecto"
+
+msgid "``--registered``"
+msgstr ""
+
+msgid "Allow the registered speed levels (all data levels)"
+msgstr ""
+"Permite los niveles de velocidad registrados (todos los niveles de datos)"
+
+msgid "``--offer-level N``"
+msgstr ""
+
+msgid "Offer HF level N (1–17) instead of the adaptive choice"
+msgstr "Ofrece el nivel HF N (1–17) en lugar de la elección adaptativa"
+
+msgid ""
+"Registered behaviour also matters for **FM digipeated links**: VARA FM "
+"accepts a link through a digipeater only from a registered caller, and "
+"opennmsmodem applies the same rule (see :ref:`readme-16-fm-digipeater-"
+"mode`)."
+msgstr ""
+"El comportamiento registrado también importa en los **enlaces FM con "
+"digipeater**: VARA FM acepta un enlace a través de un digipeater solo de un "
+"llamante registrado, y opennmsmodem aplica la misma regla (véase "
+":ref:`readme-16-fm-digipeater-mode`)."
+
+msgid ""
+"Only enable this in the way the software you interoperate with allows; it is"
+" your responsibility to respect the licensing terms of any software you talk"
+" to."
+msgstr ""
+"Actívelo solo de la manera que permita el software con el que interopera; es"
+" su responsabilidad respetar los términos de licencia de cualquier software "
+"con el que se comunique."

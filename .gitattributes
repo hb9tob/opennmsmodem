@@ -1,0 +1,24 @@
+# Line endings: text files are stored with LF and checked out with LF on every platform, so the shell scripts keep working
+# when the repository is cloned on Windows with core.autocrlf enabled.
+* text=auto eol=lf
+
+*.sh text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.rst text eol=lf
+*.po text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+
+# The license text of the bundled font is kept byte for byte (it has the line endings of the original file).
+gui/fonts/OFL.txt -text
+
+# Binary files.
+*.png binary
+*.ico binary
+*.ttf binary
+*.pdf binary
+*.mo binary

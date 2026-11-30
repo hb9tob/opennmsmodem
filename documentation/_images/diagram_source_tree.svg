@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1008" width="1000" height="1008" role="img" aria-labelledby="t d">
+<title id="t">Source tree of opennmsmodem</title><desc id="d">Directory tree of the project: libraries under src, the program in mainmodem, the network, audio and system ports under port, and the tests.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b2a4a"/></marker></defs>
+<rect width="1000" height="1008" rx="12" fill="#f7f9fc" stroke="#d5dde8"/>
+<path d="M40 16 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="62" y="26" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">opennmsmodem/</text>
+<line x1="48" y1="30" x2="48" y2="48" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="48" x2="62" y2="48" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M66 41 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="86" y="52" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">CMakeLists.txt</text>
+<text x="400" y="52" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Libraries, build flags, the program, tests, opennmsmodem_cli_tests()</text>
+<line x1="48" y1="30" x2="48" y2="74" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="74" x2="62" y2="74" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M66 67 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="86" y="78" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">LICENSE.md</text>
+<text x="400" y="78" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">MIT License text</text>
+<line x1="48" y1="30" x2="48" y2="100" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="100" x2="62" y2="100" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M66 93 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="86" y="104" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">README.md</text>
+<text x="400" y="104" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">The project README</text>
+<line x1="48" y1="30" x2="48" y2="126" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="126" x2="62" y2="126" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M66 119 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="86" y="130" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">.clang-format</text>
+<text x="400" y="130" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Source formatting rules</text>
+<line x1="48" y1="30" x2="48" y2="152" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="152" x2="62" y2="152" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M64 146 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="86" y="156" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">cmake/</text>
+<line x1="72" y1="160" x2="72" y2="178" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="178" x2="86" y2="178" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M90 171 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="110" y="182" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">check_no_alloc.cmake</text>
+<text x="400" y="182" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Test script of libs_no_alloc</text>
+<line x1="48" y1="30" x2="48" y2="204" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="204" x2="62" y2="204" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M64 198 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="86" y="208" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">src/</text>
+<text x="400" y="208" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">The libraries (no dynamic memory, no files, no name resolution)</text>
+<line x1="72" y1="212" x2="72" y2="230" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="230" x2="86" y2="230" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 224 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="234" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">libmodemcommon/</text>
+<text x="400" y="234" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">SHARED CORE: only what both modems use (DSP, FEC, ARQ core, AX.25)</text>
+<line x1="72" y1="212" x2="72" y2="256" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="256" x2="86" y2="256" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 250 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="260" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">libmodemhf/</text>
+<text x="400" y="260" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">VARA HF MODEM: levels, tables, frames, KISS unproto, transmitter, receiver,</text>
+<text x="400" y="277" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">control codes, HF ARQ</text>
+<line x1="72" y1="212" x2="72" y2="299" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="299" x2="86" y2="299" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 293 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="303" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">libmodemfm/</text>
+<text x="400" y="303" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">VARA FM MODEM: levels, tables, frames, transmitter, receiver, frame coding,</text>
+<text x="400" y="320" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">control codes, FM ARQ</text>
+<line x1="72" y1="212" x2="72" y2="342" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="342" x2="86" y2="342" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 336 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="346" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">libmodemnetwork/</text>
+<text x="400" y="346" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">HOST INTERFACE: command parser, command / data / KISS servers on the network port</text>
+<line x1="48" y1="30" x2="48" y2="368" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="368" x2="62" y2="368" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M64 362 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="86" y="372" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">mainmodem/</text>
+<text x="400" y="372" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">PROGRAM that uses the libraries: memory provider, station, TNC, audio selection,</text>
+<text x="400" y="389" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">options, main loop</text>
+<line x1="72" y1="376" x2="72" y2="411" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="411" x2="86" y2="411" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M90 404 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="110" y="415" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">mainmodem_config.h</text>
+<text x="400" y="415" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">USE_MODEM_HF / USE_MODEM_FM: the modems to compile; USE_GUI: the GUI support</text>
+<line x1="48" y1="30" x2="48" y2="437" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="437" x2="62" y2="437" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M64 431 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="86" y="441" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">port/network/</text>
+<text x="400" y="441" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">NETWORK PORTS: the platform side of the host servers</text>
+<line x1="72" y1="445" x2="72" y2="463" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="463" x2="86" y2="463" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M90 456 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="110" y="467" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">opennmsmodem_port_network.h</text>
+<text x="400" y="467" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">The contract (listeners, connections, polling, clock)</text>
+<line x1="72" y1="445" x2="72" y2="489" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="489" x2="86" y2="489" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 483 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="493" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">linux/</text>
+<text x="400" y="493" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">BSD sockets, owner lookup of local clients</text>
+<line x1="72" y1="445" x2="72" y2="515" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="515" x2="86" y2="515" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 509 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="519" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">windows/</text>
+<text x="400" y="519" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Winsock2 sockets, owner lookup of local clients</text>
+<line x1="72" y1="445" x2="72" y2="541" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="541" x2="86" y2="541" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 535 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="545" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">example/</text>
+<text x="400" y="545" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">In-memory network (and its test double) to copy for a new platform</text>
+<line x1="48" y1="30" x2="48" y2="567" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="567" x2="62" y2="567" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M64 561 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="86" y="571" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">port/audio/</text>
+<text x="400" y="571" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">AUDIO PORTS: the platform side of the audio</text>
+<line x1="72" y1="575" x2="72" y2="593" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="593" x2="86" y2="593" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M90 586 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="110" y="597" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">opennmsmodem_port_audio.h</text>
+<text x="400" y="597" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">The contract (sources, sinks, drivers, clock, recorder)</text>
+<line x1="72" y1="575" x2="72" y2="619" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="619" x2="86" y2="619" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 613 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="623" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">common/</text>
+<text x="400" y="623" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">WAV recorder shared by the ports</text>
+<line x1="72" y1="575" x2="72" y2="645" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="645" x2="86" y2="645" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 639 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="649" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">linux/</text>
+<text x="400" y="649" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">ALSA and PulseAudio / PipeWire drivers, clock</text>
+<line x1="72" y1="575" x2="72" y2="671" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="671" x2="86" y2="671" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 665 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="675" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">windows/</text>
+<text x="400" y="675" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">WASAPI driver, clock</text>
+<line x1="72" y1="575" x2="72" y2="697" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="697" x2="86" y2="697" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 691 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="701" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">example/</text>
+<text x="400" y="701" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Hardware-free port (driver loop) to copy for a new platform</text>
+<line x1="48" y1="30" x2="48" y2="723" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="723" x2="62" y2="723" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M64 717 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="86" y="727" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">port/system/</text>
+<text x="400" y="727" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">SYSTEM PORTS: clocks, signals, PID file, scheduling, private files, release helper</text>
+<line x1="72" y1="731" x2="72" y2="749" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="749" x2="86" y2="749" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M90 742 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="110" y="753" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">opennmsmodem_port_system.h</text>
+<text x="400" y="753" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">The contract</text>
+<line x1="72" y1="731" x2="72" y2="775" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="775" x2="86" y2="775" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 769 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="779" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">linux/</text>
+<text x="400" y="779" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">POSIX implementation</text>
+<line x1="72" y1="731" x2="72" y2="801" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="801" x2="86" y2="801" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 795 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="805" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">windows/</text>
+<text x="400" y="805" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Win32 implementation</text>
+<line x1="72" y1="731" x2="72" y2="827" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="827" x2="86" y2="827" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 821 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="831" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">example/</text>
+<text x="400" y="831" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">C11-only port to copy for a new platform</text>
+<line x1="48" y1="30" x2="48" y2="853" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="48" y1="853" x2="62" y2="853" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M64 847 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="86" y="857" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">tests/</text>
+<line x1="72" y1="861" x2="72" y2="879" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="879" x2="86" y2="879" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M90 872 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="110" y="883" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">t_*.c</text>
+<text x="400" y="883" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Unit tests: t_link, t_host, t_release, t_dsp, t_ax25, t_ptt, t_audio,</text>
+<text x="400" y="900" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">t_net_example</text>
+<line x1="72" y1="861" x2="72" y2="922" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="922" x2="86" y2="922" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M90 915 h8 l4 4 v10 h-12 z" fill="#ffffff" stroke="#1e5a8e" stroke-width="1.1"/>
+<text x="110" y="926" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#12263f">host_conformance.py</text>
+<text x="400" y="926" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">The command port against VARA HF's recorded replies</text>
+<line x1="72" y1="861" x2="72" y2="948" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="948" x2="86" y2="948" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 942 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="952" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">vectors/vara_hf_host/</text>
+<text x="400" y="952" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Those replies (from xara, MIT licence: NOTICE.md)</text>
+<line x1="72" y1="861" x2="72" y2="974" stroke="#9fb3c8" stroke-width="1.3"/>
+<line x1="72" y1="974" x2="86" y2="974" stroke="#9fb3c8" stroke-width="1.3"/>
+<path d="M88 968 h6 l2 2 h8 v10 h-16 z" fill="#ffb74d" stroke="#d9840b" stroke-width="1"/>
+<text x="110" y="978" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#0b2a4a">interop/</text>
+<text x="400" y="978" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#51657d">Python interoperability bench + its README</text>
+</svg>

@@ -1,0 +1,61 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Configuration file"
+msgstr "Archivo de configuración"
+
+msgid ""
+"The file contains one ``key = value`` per line. The key is an option name "
+"**without** the leading ``--``."
+msgstr ""
+"El archivo contiene un ``key = value`` por línea. La clave es el nombre de "
+"una opción **sin** el ``--`` inicial."
+
+msgid ""
+"A key alone, or a key with the value ``yes``, ``true`` or ``on``, enables a "
+"switch."
+msgstr ""
+"Una clave sola, o una clave con el valor ``yes``, ``true`` u ``on``, activa "
+"un interruptor."
+
+msgid "``no``, ``false`` or ``off`` leaves it off."
+msgstr "``no``, ``false`` u ``off`` lo deja desactivado."
+
+msgid ""
+"Every value is validated when the file is read, and an error message names "
+"the **file and the line**."
+msgstr ""
+"Cada valor se valida al leer el archivo, y un mensaje de error nombra el "
+"**archivo y la línea**."
+
+msgid ""
+"Default location: ``~/.config/opennmsmodem/opennmsmodem.conf`` (override "
+"with ``--config FILE``). Running as root, the default location is not read, "
+"so root takes its settings only from a file named with ``--config FILE``."
+msgstr ""
+"Ubicación por defecto: ``~/.config/opennmsmodem/opennmsmodem.conf`` (se "
+"cambia con ``--config FILE``). Al ejecutarse como root no se lee la "
+"ubicación por defecto, de modo que root toma sus ajustes solo de un archivo "
+"indicado con ``--config FILE``."
+
+msgid "The command line always wins over the file."
+msgstr "La línea de comandos siempre prevalece sobre el archivo."
+
+msgid "With that file in place, starting the modem is just:"
+msgstr "Con ese archivo en su sitio, iniciar el módem es simplemente:"

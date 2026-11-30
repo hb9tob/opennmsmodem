@@ -1,0 +1,30 @@
+# Read the Docs configuration.
+# The manual lives in documentation/ (Sphinx, Breeze theme) in English and Spanish. The C API pages are generated from
+# the headers while the documentation is built (documentation/tools/gen_api.py, called from documentation/conf.py).
+#
+# One Read the Docs project serves both languages side by side:
+#   /en/  English (source language)
+#   /es/  Español (gettext catalogues in documentation/locale/es/)
+# The post_build job below replaces the single-language HTML that Read the Docs builds with the two builds and a small
+# landing page that lets the reader choose (documentation/_root/index.html).
+
+version: 2
+
+build:
+  os: ubuntu-24.04
+  tools:
+    python: "3.12"
+  jobs:
+    post_build:
+      - rm -rf "$READTHEDOCS_OUTPUT/html"
+      - python -m sphinx -b html documentation "$READTHEDOCS_OUTPUT/html/en"
+      - python -m sphinx -b html -D language=es documentation "$READTHEDOCS_OUTPUT/html/es"
+      - cp documentation/_root/index.html "$READTHEDOCS_OUTPUT/html/index.html"
+
+sphinx:
+  configuration: documentation/conf.py
+  fail_on_warning: false
+
+python:
+  install:
+    - requirements: documentation/requirements.txt

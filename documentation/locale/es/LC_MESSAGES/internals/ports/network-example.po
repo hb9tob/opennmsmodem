@@ -1,0 +1,157 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Example network port"
+msgstr "Puerto de red de ejemplo"
+
+msgid ""
+"A complete port of the contract in "
+"``port/network/opennmsmodem_port_network.h`` that needs no operating system "
+"and no network stack: listeners and connections are entries of static tables"
+" and the bytes of a connection live in two small ring buffers. Nothing is "
+"allocated. It is meant to be copied when starting a port for another "
+"architecture, hardware or operating system, and it is the test double of the"
+" host servers."
+msgstr ""
+"Un puerto completo del contrato de "
+"``port/network/opennmsmodem_port_network.h`` que no necesita sistema "
+"operativo ni pila de red: los listeners y las conexiones son entradas de "
+"tablas estáticas y los bytes de una conexión viven en dos pequeños búferes "
+"circulares. No se reserva nada. Está pensado para copiarlo al empezar un "
+"puerto para otra arquitectura, hardware o sistema operativo, y es el doble "
+"de prueba de los servidores de host."
+
+msgid ""
+"The other end of the network is "
+"``port/network/example/opennmsmodem_example_network.h``: ``connect``, "
+"``write``, ``read``, ``close`` and ``reset`` play the host application. With"
+" this port the program runs, but nothing outside the process can reach it."
+msgstr ""
+"El otro extremo de la red es "
+"``port/network/example/opennmsmodem_example_network.h``: ``connect``, "
+"``write``, ``read``, ``close`` y ``reset`` hacen de aplicación host. Con "
+"este puerto el programa funciona, pero nada fuera del proceso puede "
+"alcanzarlo."
+
+msgid "Part of ``port_network_example.c``"
+msgstr "Parte de ``port_network_example.c``"
+
+msgid "What it shows"
+msgstr "Qué muestra"
+
+msgid "``opennmsmodem_port_net_init()``, ``_clock_ms()``"
+msgstr ""
+
+msgid "Keeping the host table (log) and the clock"
+msgstr "Conservar la tabla del host (registro) y el reloj"
+
+msgid "``opennmsmodem_port_net_listen()`` and the listener functions"
+msgstr "``opennmsmodem_port_net_listen()`` y las funciones del listener"
+
+msgid ""
+"Resolving an address, picking a free port for 0, ``IN_USE`` when taken, the "
+"loopback flag"
+msgstr ""
+"Resolver una dirección, elegir un puerto libre para 0, ``IN_USE`` cuando "
+"está ocupado, el indicador de loopback"
+
+msgid "``opennmsmodem_port_net_accept()``"
+msgstr ""
+
+msgid "Taking a waiting client; where the account check goes"
+msgstr "Tomar un cliente en espera; dónde va la comprobación de cuenta"
+
+msgid "``opennmsmodem_port_net_recv()``, ``_send()``"
+msgstr ""
+
+msgid "Non-blocking transfers, partial writes, the end of the stream (``-1``)"
+msgstr ""
+"Transferencias no bloqueantes, escrituras parciales, el fin del flujo "
+"(``-1``)"
+
+msgid "``opennmsmodem_port_net_close()``, ``_listener_close()``"
+msgstr ""
+
+msgid "Releasing connections; refusing clients that were not accepted"
+msgstr "Liberar conexiones; rechazar clientes que no fueron aceptados"
+
+msgid ""
+"Lines marked ``PORT:`` in the source are the places that talk to a real "
+"stack. Mapping to common stacks:"
+msgstr ""
+"Las líneas marcadas con ``PORT:`` en el código fuente son los lugares que "
+"hablan con una pila real. Correspondencia con pilas comunes:"
+
+msgid "Contract"
+msgstr "Contrato"
+
+msgid "BSD sockets / Winsock"
+msgstr "Sockets BSD / Winsock"
+
+msgid "lwIP (raw or netconn API)"
+msgstr "lwIP (API raw o netconn)"
+
+msgid "``listen``"
+msgstr ""
+
+msgid "``getaddrinfo``, ``socket``, ``bind``, ``listen``, non-blocking mode"
+msgstr "``getaddrinfo``, ``socket``, ``bind``, ``listen``, modo no bloqueante"
+
+msgid "``tcp_new``, ``tcp_bind``, ``tcp_listen``"
+msgstr ""
+
+msgid "``accept``"
+msgstr ""
+
+msgid "``accept`` (``EWOULDBLOCK`` is “none”)"
+msgstr "``accept`` (``EWOULDBLOCK`` significa «ninguno»)"
+
+msgid "the accept callback queues a new ``pcb``; ``accept`` pops the queue"
+msgstr ""
+"la devolución de llamada de aceptación encola un nuevo ``pcb``; ``accept`` "
+"extrae de la cola"
+
+msgid "``recv``"
+msgstr ""
+
+msgid "``recv`` (0 bytes is the end of the stream)"
+msgstr "``recv`` (0 bytes es el fin del flujo)"
+
+msgid "the receive callback fills a ring; ``recv`` drains it, ``tcp_recved``"
+msgstr ""
+"la devolución de llamada de recepción llena un búfer circular; ``recv`` lo "
+"vacía, ``tcp_recved``"
+
+msgid "``send``"
+msgstr ""
+
+msgid "``send`` (``EWOULDBLOCK`` is 0)"
+msgstr ""
+
+msgid "``tcp_write`` up to ``tcp_sndbuf``, then ``tcp_output``"
+msgstr "``tcp_write`` hasta ``tcp_sndbuf``, luego ``tcp_output``"
+
+msgid "``close``"
+msgstr ""
+
+msgid "``closesocket`` / ``close``"
+msgstr ""
+
+msgid "``tcp_close``"
+msgstr ""

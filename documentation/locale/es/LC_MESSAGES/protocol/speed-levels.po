@@ -1,0 +1,1064 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 19:11-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Speed levels (records)"
+msgstr "Niveles de velocidad (registros)"
+
+msgid ""
+"A *record* (also called a *level*) is one complete transmission format: "
+"waveform, number of carriers, bits per symbol, coding rate, symbols per "
+"frame and the SNR it needs. The tables on this page are the real values of "
+"``opennmsmodem`` 0.1.5, printed from the compiled tables (``hf_level.c`` in "
+"``src/libmodemhf`` and ``fm_level.c`` in ``src/libmodemfm``); they are the "
+"numbers behind the ``BITRATE (level) … bps`` lines and behind the "
+"constellation captions in the GUI."
+msgstr ""
+"Un *registro* (también llamado *nivel*) es un formato de transmisión "
+"completo: forma de onda, número de portadoras, bits por símbolo, tasa de "
+"codificación, símbolos por trama y el SNR que necesita. Las tablas de esta "
+"página son los valores reales de ``opennmsmodem`` 0.1.5, impresos a partir "
+"de las tablas compiladas (``hf_level.c`` en ``src/libmodemhf`` y "
+"``fm_level.c`` en ``src/libmodemfm``); son los números que hay detrás de las"
+" líneas ``BITRATE (level) … bps`` y de las leyendas de constelación de la "
+"GUI."
+
+msgid "How to read the columns"
+msgstr "Cómo leer las columnas"
+
+msgid "Column"
+msgstr "Columna"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "**Record**"
+msgstr "**Record**"
+
+msgid ""
+"Index of the record in its table. For HF: 1…17; for FM: 0 connect, 1…13 "
+"data, 14 short, 15 start, 16 broadcast."
+msgstr ""
+"Índice del registro en su tabla. Para HF: 1…17; para FM: 0 conexión, 1…13 "
+"datos, 14 corto, 15 inicio, 16 difusión."
+
+msgid "**Waveform**"
+msgstr "**Waveform**"
+
+msgid ""
+"HF only. *FSK*: frequency-hopped M-FSK (slowest, most robust). *PSK*: multi-"
+"carrier differential PSK with shaped pulses. *OFDM*: differential PSK or, "
+"from 4 bits per cell, coherent QAM OFDM with pilots."
+msgstr ""
+"Solo HF. *FSK*: M-FSK con saltos de frecuencia (la más lenta y robusta). "
+"*PSK*: PSK diferencial multiportadora con pulsos conformados. *OFDM*: PSK "
+"diferencial o, desde 4 bits por celda, OFDM con QAM coherente y pilotos."
+
+msgid "**Carriers**"
+msgstr "**Carriers**"
+
+msgid "Number of PSK carriers or OFDM carriers (cells per symbol)."
+msgstr "Número de portadoras PSK o portadoras OFDM (celdas por símbolo)."
+
+msgid "**Bits/symbol**"
+msgstr "**Bits/symbol**"
+
+msgid ""
+"Bits carried by one data symbol; the constellation has 2^bps points (1 = "
+"BPSK, 2 = four points, up to 5 = 32 points on HF and up to 8 = 256 points on"
+" FM). For FSK records the number is the bits per tone choice."
+msgstr ""
+"Bits que transporta un símbolo de datos; la constelación tiene 2^bps puntos "
+"(1 = BPSK, 2 = cuatro puntos, hasta 5 = 32 puntos en HF y hasta 8 = 256 "
+"puntos en FM). Para los registros FSK el número es el de bits por elección "
+"de tono."
+
+msgid "**Code-rate index**"
+msgstr "**Code-rate index**"
+
+msgid ""
+"Index (2…7) selecting the puncturing of the rate-1/3 turbo code (see the "
+"table below); a higher index sends fewer parity bits per information bit."
+msgstr ""
+"Índice (2…7) que selecciona la perforación del código turbo de tasa 1/3 "
+"(véase la tabla siguiente); un índice mayor envía menos bits de paridad por "
+"bit de información."
+
+msgid "**Symbols/frame**"
+msgstr "**Symbols/frame**"
+
+msgid "Symbols per frame, including the reference/pilot symbol."
+msgstr "Símbolos por trama, incluido el símbolo de referencia/piloto."
+
+msgid "**Info bits/frame**"
+msgstr "**Info bits/frame**"
+
+msgid "Information bits carried by one frame before coding."
+msgstr "Bits de información que lleva una trama antes de la codificación."
+
+msgid "**Payload bytes**"
+msgstr "**Payload bytes**"
+
+msgid ""
+"Net user bytes per HF frame after the frame overhead (see :doc:`framing`)."
+msgstr ""
+"Bytes netos de usuario por trama HF tras la sobrecarga de trama (véase "
+":doc:`framing`)."
+
+msgid "**SNR threshold (dB)**"
+msgstr "**SNR threshold (dB)**"
+
+msgid ""
+"The SNR the rate adaptation expects for the record. The ARQ climbs when the "
+"measured SNR exceeds it with a margin and steps down when frames fail."
+msgstr ""
+"El SNR que la adaptación de velocidad espera para el registro. El ARQ sube "
+"cuando el SNR medido lo supera con un margen y baja cuando las tramas "
+"fallan."
+
+msgid "**PAPR (dB)**"
+msgstr "**PAPR (dB)**"
+
+msgid ""
+"Peak-to-average power ratio used to compute the drive back-off, so that "
+"every record has the same *peak* level."
+msgstr ""
+"Relación entre potencia de pico y media usada para calcular la reducción de "
+"excitación, de modo que todos los registros tengan el mismo nivel de *pico*."
+
+msgid "**Role**"
+msgstr "**Role**"
+
+msgid ""
+"*adaptive*: used by the automatic rate adaptation. *extra*: a record that is"
+" not part of the adaptive ladder."
+msgstr ""
+"*adaptive*: usado por la adaptación automática de velocidad. *extra*: un "
+"registro que no forma parte de la escalera adaptativa."
+
+msgid "Code-rate indices"
+msgstr "Índices de tasa de código"
+
+msgid ""
+"The code-rate index selects the *puncture period* of the turbo encoder "
+"(``opennmsmodem_puncture_period``). The coded length is ``3k + 12`` bits "
+"without puncturing and ``k + ⌈k/p⌉ + p2 + 12`` with period *p* (*p2* is the "
+"same count on the second parity stream), so the code rate approaches 1/(1 + "
+"2/p):"
+msgstr ""
+"El índice de tasa de código selecciona el *período de perforación* del "
+"codificador turbo (``opennmsmodem_puncture_period``). La longitud codificada"
+" es ``3k + 12`` bits sin perforación y ``k + ⌈k/p⌉ + p2 + 12`` con período "
+"*p* (*p2* es el mismo recuento en el segundo flujo de paridad), de modo que "
+"la tasa de código se aproxima a 1/(1 + 2/p):"
+
+msgid "Index"
+msgstr "Índice"
+
+msgid "Puncture period"
+msgstr "Período de perforación"
+
+msgid "Code rate (approx., long frames)"
+msgstr "Tasa de código (aprox., tramas largas)"
+
+msgid "2"
+msgstr ""
+
+msgid "1 (none)"
+msgstr "1 (ninguna)"
+
+msgid "1/3"
+msgstr ""
+
+msgid "3"
+msgstr ""
+
+msgid "1/2"
+msgstr ""
+
+msgid "4"
+msgstr ""
+
+msgid "2/3"
+msgstr ""
+
+msgid "5"
+msgstr ""
+
+msgid "6"
+msgstr ""
+
+msgid "3/4"
+msgstr ""
+
+msgid "8"
+msgstr ""
+
+msgid "4/5"
+msgstr ""
+
+msgid "7"
+msgstr ""
+
+msgid "10"
+msgstr ""
+
+msgid "5/6"
+msgstr ""
+
+msgid "Unregistered and registered builds"
+msgstr "Compilaciones no registradas y registradas"
+
+msgid ""
+"An unregistered build limits HF to **level 4** and FM to **level 2** (see "
+":doc:`registered-speeds`); that is why a link between two unregistered "
+"stations shows ``BITRATE (4) 175 bps`` on HF and ``BITRATE (1) 566 bps`` on "
+"FM narrow in the GUI screenshots (:doc:`/gui/hf-session`, :doc:`/gui/fm-"
+"session`)."
+msgstr ""
+"Una compilación no registrada limita HF al **nivel 4** y FM al **nivel 2** "
+"(véase :doc:`registered-speeds`); por eso un enlace entre dos estaciones no "
+"registradas muestra ``BITRATE (4) 175 bps`` en HF y ``BITRATE (1) 566 bps`` "
+"en FM narrow en las capturas de la GUI (:doc:`/gui/hf-session`, "
+":doc:`/gui/fm-session`)."
+
+msgid "HF records"
+msgstr "Registros HF"
+
+msgid "HF 500 Hz — 13 adaptive levels, 17 records"
+msgstr "HF 500 Hz: 13 niveles adaptativos, 17 registros"
+
+msgid "Record"
+msgstr "Registro"
+
+msgid "Waveform"
+msgstr "Forma de onda"
+
+msgid "Carriers"
+msgstr "Portadoras"
+
+msgid "Bits/symbol"
+msgstr "Bits/símbolo"
+
+msgid "Code-rate index"
+msgstr "Índice de tasa de código"
+
+msgid "Symbols/frame"
+msgstr "Símbolos/trama"
+
+msgid "Info bits/frame"
+msgstr "Bits de información/trama"
+
+msgid "Payload bytes"
+msgstr "Bytes de carga útil"
+
+msgid "SNR threshold (dB)"
+msgstr "Umbral de SNR (dB)"
+
+msgid "PAPR (dB)"
+msgstr "PAPR (dB)"
+
+msgid "Role"
+msgstr "Función"
+
+msgid "1"
+msgstr ""
+
+msgid "FSK"
+msgstr "FSK"
+
+msgid "M-FSK"
+msgstr "M-FSK"
+
+msgid "125"
+msgstr ""
+
+msgid "96"
+msgstr ""
+
+msgid "9"
+msgstr ""
+
+msgid "-13.6"
+msgstr ""
+
+msgid "3.0"
+msgstr ""
+
+msgid "adaptive"
+msgstr "adaptativo"
+
+msgid "229"
+msgstr ""
+
+msgid "200"
+msgstr ""
+
+msgid "22"
+msgstr ""
+
+msgid "-11.2"
+msgstr ""
+
+msgid "227"
+msgstr ""
+
+msgid "297"
+msgstr ""
+
+msgid "34"
+msgstr ""
+
+msgid "-10.4"
+msgstr ""
+
+msgid "PSK"
+msgstr "PSK"
+
+msgid "2 carriers"
+msgstr "2 portadoras"
+
+msgid "394"
+msgstr ""
+
+msgid "368"
+msgstr ""
+
+msgid "43"
+msgstr ""
+
+msgid "-8.4"
+msgstr ""
+
+msgid "4.4"
+msgstr ""
+
+msgid "395"
+msgstr ""
+
+msgid "744"
+msgstr ""
+
+msgid "90"
+msgstr ""
+
+msgid "-5.4"
+msgstr ""
+
+msgid "3 carriers"
+msgstr "3 portadoras"
+
+msgid "376"
+msgstr ""
+
+msgid "1080"
+msgstr ""
+
+msgid "132"
+msgstr ""
+
+msgid "-3.8"
+msgstr ""
+
+msgid "7.2"
+msgstr ""
+
+msgid "OFDM"
+msgstr "OFDM"
+
+msgid "11 carriers"
+msgstr "11 portadoras"
+
+msgid "150"
+msgstr ""
+
+msgid "1578"
+msgstr ""
+
+msgid "194"
+msgstr ""
+
+msgid "-1.2"
+msgstr ""
+
+msgid "8.3"
+msgstr ""
+
+msgid "2104"
+msgstr ""
+
+msgid "260"
+msgstr ""
+
+msgid "0.6"
+msgstr ""
+
+msgid "2524"
+msgstr ""
+
+msgid "312"
+msgstr ""
+
+msgid "2.6"
+msgstr ""
+
+msgid "3160"
+msgstr ""
+
+msgid "392"
+msgstr ""
+
+msgid "5.0"
+msgstr ""
+
+msgid "8.2"
+msgstr ""
+
+msgid "11"
+msgstr ""
+
+msgid "3792"
+msgstr ""
+
+msgid "471"
+msgstr ""
+
+msgid "6.4"
+msgstr ""
+
+msgid "12"
+msgstr ""
+
+msgid "155"
+msgstr ""
+
+msgid "4755"
+msgstr ""
+
+msgid "591"
+msgstr ""
+
+msgid "8.0"
+msgstr ""
+
+msgid "13"
+msgstr ""
+
+msgid "5708"
+msgstr ""
+
+msgid "710"
+msgstr ""
+
+msgid "10.6"
+msgstr ""
+
+msgid "14"
+msgstr ""
+
+msgid "451"
+msgstr ""
+
+msgid "856"
+msgstr ""
+
+msgid "104"
+msgstr ""
+
+msgid "extra (not adaptive)"
+msgstr "extra (no adaptativo)"
+
+msgid "15"
+msgstr ""
+
+msgid "93"
+msgstr ""
+
+msgid "64"
+msgstr ""
+
+msgid "16"
+msgstr ""
+
+msgid "51"
+msgstr ""
+
+msgid "1704"
+msgstr ""
+
+msgid "210"
+msgstr ""
+
+msgid "5.4"
+msgstr ""
+
+msgid "8.7"
+msgstr ""
+
+msgid "17"
+msgstr ""
+
+msgid "HF 2300 Hz — 16 adaptive levels, 17 records"
+msgstr "HF 2300 Hz: 16 niveles adaptativos, 17 registros"
+
+msgid "402"
+msgstr ""
+
+msgid "47"
+msgstr ""
+
+msgid "-9.4"
+msgstr ""
+
+msgid "396"
+msgstr ""
+
+msgid "736"
+msgstr ""
+
+msgid "89"
+msgstr ""
+
+msgid "-6.6"
+msgstr ""
+
+msgid "-3.6"
+msgstr ""
+
+msgid "6.1"
+msgstr ""
+
+msgid "4 carriers"
+msgstr "4 portadoras"
+
+msgid "365"
+msgstr ""
+
+msgid "1410"
+msgstr ""
+
+msgid "173"
+msgstr ""
+
+msgid "-2.4"
+msgstr ""
+
+msgid "7.1"
+msgstr ""
+
+msgid "6 carriers"
+msgstr "6 portadoras"
+
+msgid "355"
+msgstr ""
+
+msgid "2076"
+msgstr ""
+
+msgid "256"
+msgstr ""
+
+msgid "-0.6"
+msgstr ""
+
+msgid "8.5"
+msgstr ""
+
+msgid "8 carriers"
+msgstr "8 portadoras"
+
+msgid "352"
+msgstr ""
+
+msgid "2754"
+msgstr ""
+
+msgid "341"
+msgstr ""
+
+msgid "0.4"
+msgstr ""
+
+msgid "8.6"
+msgstr ""
+
+msgid "10 carriers"
+msgstr "10 portadoras"
+
+msgid "349"
+msgstr ""
+
+msgid "3424"
+msgstr ""
+
+msgid "425"
+msgstr ""
+
+msgid "1.3"
+msgstr ""
+
+msgid "8.9"
+msgstr ""
+
+msgid "49 carriers"
+msgstr "49 portadoras"
+
+msgid "7197"
+msgstr ""
+
+msgid "896"
+msgstr ""
+
+msgid "9.4"
+msgstr ""
+
+msgid "9596"
+msgstr ""
+
+msgid "1196"
+msgstr ""
+
+msgid "11512"
+msgstr ""
+
+msgid "1436"
+msgstr ""
+
+msgid "14398"
+msgstr ""
+
+msgid "1796"
+msgstr ""
+
+msgid "11.2"
+msgstr ""
+
+msgid "17276"
+msgstr ""
+
+msgid "2156"
+msgstr ""
+
+msgid "13.2"
+msgstr ""
+
+msgid "21710"
+msgstr ""
+
+msgid "2710"
+msgstr ""
+
+msgid "14.2"
+msgstr ""
+
+msgid "9.3"
+msgstr ""
+
+msgid "26056"
+msgstr ""
+
+msgid "3254"
+msgstr ""
+
+msgid "17.2"
+msgstr ""
+
+msgid "HF 2750 Hz — 17 adaptive levels, 17 records"
+msgstr "HF 2750 Hz: 17 niveles adaptativos, 17 registros"
+
+msgid "8.4"
+msgstr ""
+
+msgid "8.8"
+msgstr ""
+
+msgid "13 carriers"
+msgstr "13 portadoras"
+
+msgid "4466"
+msgstr ""
+
+msgid "555"
+msgstr ""
+
+msgid "2.3"
+msgstr ""
+
+msgid "59 carriers"
+msgstr "59 portadoras"
+
+msgid "8667"
+msgstr ""
+
+msgid "6.0"
+msgstr ""
+
+msgid "11556"
+msgstr ""
+
+msgid "1441"
+msgstr ""
+
+msgid "13864"
+msgstr ""
+
+msgid "1730"
+msgstr ""
+
+msgid "17338"
+msgstr ""
+
+msgid "2164"
+msgstr ""
+
+msgid "11.8"
+msgstr ""
+
+msgid "9.5"
+msgstr ""
+
+msgid "20804"
+msgstr ""
+
+msgid "2597"
+msgstr ""
+
+msgid "14.0"
+msgstr ""
+
+msgid "26145"
+msgstr ""
+
+msgid "3265"
+msgstr ""
+
+msgid "15.0"
+msgstr ""
+
+msgid "31376"
+msgstr ""
+
+msgid "3919"
+msgstr ""
+
+msgid "18.0"
+msgstr ""
+
+msgid ""
+"The SNR figures are not guarantees: the real threshold depends on fading, "
+"noise type and the radio chain."
+msgstr ""
+"Las cifras de SNR no son garantías: el umbral real depende del "
+"desvanecimiento, del tipo de ruido y de la cadena de radio."
+
+msgid "FM records"
+msgstr "Registros FM"
+
+msgid ""
+"FM records use OFDM with pilots at every level. Record 0 is the connect "
+"frame, records 1…13 are the data levels (11 in *narrow*, 13 in *wide*), 14 "
+"is the short frame, 15 the start-of-turn frame and 16 the broadcast "
+"(unproto) frame used by KISS and CQ."
+msgstr ""
+"Los registros FM usan OFDM con pilotos en todos los niveles. El registro 0 "
+"es la trama de conexión, los registros 1…13 son los niveles de datos (11 en "
+"*narrow*, 13 en *wide*), el 14 es la trama corta, el 15 la trama de inicio "
+"de turno y el 16 la trama de difusión (unproto) usada por KISS y CQ."
+
+msgid "FM narrow — 11 data levels, 17 records"
+msgstr "FM narrow: 11 niveles de datos, 17 registros"
+
+msgid "0"
+msgstr ""
+
+msgid "connect"
+msgstr "conexión"
+
+msgid "29"
+msgstr ""
+
+msgid "316"
+msgstr ""
+
+msgid "-0.4"
+msgstr ""
+
+msgid "data level 1"
+msgstr "nivel de datos 1"
+
+msgid "data level 2"
+msgstr "nivel de datos 2"
+
+msgid "5678"
+msgstr ""
+
+msgid "2.8"
+msgstr ""
+
+msgid "data level 3"
+msgstr "nivel de datos 3"
+
+msgid "58"
+msgstr ""
+
+msgid "11420"
+msgstr ""
+
+msgid "5.6"
+msgstr ""
+
+msgid "10.0"
+msgstr ""
+
+msgid "data level 4"
+msgstr "nivel de datos 4"
+
+msgid "15226"
+msgstr ""
+
+msgid "7.6"
+msgstr ""
+
+msgid "data level 5"
+msgstr "nivel de datos 5"
+
+msgid "201"
+msgstr ""
+
+msgid "20408"
+msgstr ""
+
+msgid "9.8"
+msgstr ""
+
+msgid "9.9"
+msgstr ""
+
+msgid "data level 6"
+msgstr "nivel de datos 6"
+
+msgid "27212"
+msgstr ""
+
+msgid "data level 7"
+msgstr "nivel de datos 7"
+
+msgid "34018"
+msgstr ""
+
+msgid "15.2"
+msgstr ""
+
+msgid "data level 8"
+msgstr "nivel de datos 8"
+
+msgid "40824"
+msgstr ""
+
+msgid "17.4"
+msgstr ""
+
+msgid "data level 9"
+msgstr "nivel de datos 9"
+
+msgid "45927"
+msgstr ""
+
+msgid "19.0"
+msgstr ""
+
+msgid "data level 10"
+msgstr "nivel de datos 10"
+
+msgid "53583"
+msgstr ""
+
+msgid "21.8"
+msgstr ""
+
+msgid "data level 11"
+msgstr "nivel de datos 11"
+
+msgid "192"
+msgstr ""
+
+msgid "58455"
+msgstr ""
+
+msgid "24.0"
+msgstr ""
+
+msgid "not a narrow data level"
+msgstr "no es un nivel de datos de narrow"
+
+msgid "50"
+msgstr ""
+
+msgid "2720"
+msgstr ""
+
+msgid "short"
+msgstr "corto"
+
+msgid "83"
+msgstr ""
+
+msgid "1072"
+msgstr ""
+
+msgid "start"
+msgstr "inicio"
+
+msgid "18"
+msgstr ""
+
+msgid "134"
+msgstr ""
+
+msgid "broadcast (unproto)"
+msgstr "difusión (unproto)"
+
+msgid "69"
+msgstr ""
+
+msgid "876"
+msgstr ""
+
+msgid "FM wide — 13 data levels, 17 records"
+msgstr "FM wide: 13 niveles de datos, 17 registros"
+
+msgid "98"
+msgstr ""
+
+msgid "19300"
+msgstr ""
+
+msgid "7.4"
+msgstr ""
+
+msgid "10.3"
+msgstr ""
+
+msgid "25732"
+msgstr ""
+
+msgid "34488"
+msgstr ""
+
+msgid "12.0"
+msgstr ""
+
+msgid "45986"
+msgstr ""
+
+msgid "10.2"
+msgstr ""
+
+msgid "116"
+msgstr ""
+
+msgid "54434"
+msgstr ""
+
+msgid "10.4"
+msgstr ""
+
+msgid "165"
+msgstr ""
+
+msgid "55672"
+msgstr ""
+
+msgid "18.2"
+msgstr ""
+
+msgid "138"
+msgstr ""
+
+msgid "20.4"
+msgstr ""
+
+msgid "120"
+msgstr ""
+
+msgid "54279"
+msgstr ""
+
+msgid "22.0"
+msgstr ""
+
+msgid "data level 12"
+msgstr "nivel de datos 12"
+
+msgid "102"
+msgstr ""
+
+msgid "24.8"
+msgstr ""
+
+msgid "data level 13"
+msgstr "nivel de datos 13"
+
+msgid "55671"
+msgstr ""
+
+msgid "27.2"
+msgstr ""
+
+msgid "Adaptation"
+msgstr "Adaptación"
+
+msgid "The ARQ session"
+msgstr "La sesión ARQ"
+
+msgid ""
+"**starts** conservatively (an *HF start level cap* depends on the bandwidth,"
+" on compression and on whether a header frame was sent);"
+msgstr ""
+"**arranca** con prudencia (un *tope del nivel de arranque en HF* depende del"
+" ancho de banda, de la compresión y de si se envió una trama de cabecera);"
+
+msgid ""
+"**climbs** when the receiver reports good SNR and frames decode at the first"
+" attempt;"
+msgstr ""
+"**sube** cuando el receptor informa un buen SNR y las tramas se decodifican "
+"al primer intento;"
+
+msgid ""
+"**steps down** when frames fail or the SNR falls, remembering the margin "
+"before the loss;"
+msgstr ""
+"**baja** cuando las tramas fallan o el SNR cae, recordando el margen "
+"anterior a la pérdida;"
+
+msgid ""
+"reports the result to the host as ``SN`` and ``BITRATE`` lines "
+"(:ref:`readme-125-status-lines-sent-by-opennmsmodem`)."
+msgstr ""
+"informa del resultado al host como líneas ``SN`` y ``BITRATE`` "
+"(:ref:`readme-125-status-lines-sent-by-opennmsmodem`)."
+
+msgid ""
+"The adaptation state (margin, decay per good frame, run of good frames, "
+"failed climbs) is documented in the generated API reference "
+"(:doc:`/api/generated/hf`)."
+msgstr ""
+"El estado de adaptación (margen, decaimiento por trama buena, racha de "
+"tramas buenas, subidas fallidas) está documentado en la referencia de API "
+"generada (:doc:`/api/generated/hf`)."

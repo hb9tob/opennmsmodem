@@ -1,0 +1,486 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 19:11-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Source tree walkthrough"
+msgstr "Recorrido del árbol de fuentes"
+
+msgid ""
+"Directory tree of the project with a one-line description of each entry."
+msgstr ""
+"Árbol de directorios del proyecto con una descripción de una línea de cada "
+"entrada."
+
+msgid "The source tree of the project."
+msgstr "El árbol de fuentes del proyecto."
+
+msgid "``src/libmodemcommon/`` — shared core"
+msgstr "``src/libmodemcommon/``: núcleo compartido"
+
+msgid "Files"
+msgstr "Archivos"
+
+msgid "Role"
+msgstr "Función"
+
+msgid "``opennmsmodem_common.[ch]``, ``opennmsmodem_cmplx.h``"
+msgstr ""
+
+msgid ""
+"Common types, the allocation interface (``opennmsmodem_allocator``, "
+"``opennmsmodem_malloc()``, ``opennmsmodem_free()``), growable vectors, "
+"integer helpers, bounded-stack threads, complex arithmetic"
+msgstr ""
+"Tipos comunes, la interfaz de asignación de memoria "
+"(``opennmsmodem_allocator``, ``opennmsmodem_malloc()``, "
+"``opennmsmodem_free()``), vectores ampliables, utilidades enteras, hilos con"
+" pila acotada, aritmética compleja"
+
+msgid "``bandwidth.h``"
+msgstr "``bandwidth.h``"
+
+msgid ""
+"The HF and FM bandwidth settings (``opennmsmodem_bw``, "
+"``opennmsmodem_fmbw``) that link events and the host interface carry"
+msgstr ""
+"Los ajustes de ancho de banda de HF y FM (``opennmsmodem_bw``, "
+"``opennmsmodem_fmbw``) que llevan los eventos de enlace y la interfaz con el"
+" anfitrión"
+
+msgid "``turbo.[ch]``, ``turbo_lanes.h``, ``turbo_engine.inc``"
+msgstr ""
+
+msgid ""
+"Max-log-MAP turbo decoder: double and saturating 16-bit kernels (SSE2 / NEON"
+" / SIMD32 / portable)"
+msgstr ""
+"Decodificador turbo max-log-MAP: núcleos de doble precisión y de 16 bits "
+"saturante (SSE2 / NEON / SIMD32 / portable)"
+
+msgid "``fec.[ch]``"
+msgstr ""
+
+msgid ""
+"Bit expansion, whitening, rate-1/3 punctured turbo encoder, channel "
+"interleaver"
+msgstr ""
+"Expansión de bits, blanqueo, codificador turbo perforado de tasa 1/3, "
+"entrelazador de canal"
+
+msgid "``demap.[ch]``, ``symbol_bits.[ch]``"
+msgstr "``demap.[ch]``, ``symbol_bits.[ch]``"
+
+msgid ""
+"Soft demapper (max-log LLRs), pilot-interpolating equaliser; reading of the "
+"bits of a symbol"
+msgstr ""
+"Demapeador blando (LLR max-log), ecualizador con interpolación de pilotos; "
+"lectura de los bits de un símbolo"
+
+msgid "``ofdm.[ch]``, ``fft.[ch]``"
+msgstr ""
+
+msgid ""
+"OFDM symbol synthesis (1024-point IFFT, 128-sample cyclic prefix, 32-sample "
+"overlap); cached FFT plans"
+msgstr ""
+"Síntesis de símbolos OFDM (IFFT de 1024 puntos, prefijo cíclico de 128 "
+"muestras, solapamiento de 32 muestras); planes FFT en caché"
+
+msgid "``crc.[ch]``, ``call.[ch]``"
+msgstr "``crc.[ch]``, ``call.[ch]``"
+
+msgid "CRC-16/GENIBUS, 24-bit call hash and 6-byte packed call signs"
+msgstr ""
+"CRC-16/GENIBUS, hash de indicativo de 24 bits e indicativos empaquetados en "
+"6 bytes"
+
+msgid "``dat.[ch]``, ``rnd.[ch]``, ``seq.[ch]``"
+msgstr ""
+
+msgid ""
+"The record table type and the generators of permutations and marker layouts,"
+" VB6-compatible 24-bit LCG and the ``opennmsmodem_rand_fn`` callback type, "
+"the whitening sequence"
+msgstr ""
+"El tipo de tabla de registro y los generadores de permutaciones y de "
+"disposiciones de marcadores, LCG de 24 bits compatible con VB6 y el tipo de "
+"devolución de llamada ``opennmsmodem_rand_fn``, la secuencia de blanqueo"
+
+msgid "``modem_features.h``"
+msgstr "``modem_features.h``"
+
+msgid ""
+"The build options as ``OPENNMSMODEM_HAVE_*`` macros (from "
+"``mainmodem_config.h``, with the check that one is built)"
+msgstr ""
+"Las opciones de compilación como macros ``OPENNMSMODEM_HAVE_*`` (desde "
+"``mainmodem_config.h``, con la comprobación de que hay una compilada)"
+
+msgid "``frontend.[ch]``"
+msgstr "``frontend.[ch]``"
+
+msgid ""
+"The 3 kHz receive front end (decimation, band filter; receivers created "
+"together share one front end and decimate each block once), used by the HF "
+"receiver and by the busy-channel detector of the program"
+msgstr ""
+"El front end de recepción de 3 kHz (diezmado, filtro de banda; los "
+"receptores creados juntos comparten un front end y diezman cada bloque una "
+"vez), usado por el receptor HF y por el detector de ocupado del programa"
+
+msgid "``rx_common.[ch]``"
+msgstr ""
+
+msgid ""
+"Receiver pieces shared by HF and FM: transmission assembly, frame records"
+msgstr ""
+"Piezas del receptor compartidas por HF y FM: ensamblado de la transmisión, "
+"registros de trama"
+
+msgid "``cwid.[ch]``"
+msgstr ""
+
+msgid "Morse identification"
+msgstr "Identificación Morse"
+
+msgid "``dsp.[ch]``"
+msgstr ""
+
+msgid ""
+"DSP building blocks: absolutely indexed sample tracks, FFT windows, peak "
+"holds, Kaiser low-pass design, parallel-loop helper"
+msgstr ""
+"Bloques de construcción de DSP: pistas de muestras con índice absoluto, "
+"ventanas FFT, retenedores de picos, diseño de pasabajos Kaiser, ayudante de "
+"bucle paralelo"
+
+msgid "``arq_core.[ch]``"
+msgstr ""
+
+msgid ""
+"Time base, bit strings, PRNG, host events, compression, text compression "
+"(``textcomp_dict.h``), the CQ record and its host line"
+msgstr ""
+"Base de tiempo, cadenas de bits, PRNG, eventos del host, compresión, "
+"compresión de texto (``textcomp_dict.h``), el registro CQ y su línea para el"
+" host"
+
+msgid "``arq_link.[ch]``"
+msgstr ""
+
+msgid "Link state: timers, compression, receive reordering, queue hints"
+msgstr ""
+"Estado del enlace: temporizadores, compresión, reordenación en recepción, "
+"pistas de cola"
+
+msgid "``ax25.[ch]``"
+msgstr ""
+
+msgid ""
+"VARA compact encoding of AX.25 / APRS frames, KISS fragmentation and "
+"reassembly shared by both modems"
+msgstr ""
+"Codificación compacta VARA de tramas AX.25 / APRS, fragmentación y "
+"reensamblado KISS comunes a ambos módems"
+
+msgid "``src/libmodemhf/`` — VARA HF modem"
+msgstr "``src/libmodemhf/``: módem VARA HF"
+
+msgid "``hf_tx.[ch]``"
+msgstr ""
+
+msgid "HF transmitter: frame encoding and the FSK, PSK and OFDM modulators"
+msgstr ""
+"Transmisor HF: codificación de tramas y los moduladores FSK, PSK y OFDM"
+
+msgid "``hf_rx.[ch]``, ``hf_rx_int.h``, ``hf_rx_ctrl.c``, ``hf_rx_engines.c``"
+msgstr ""
+
+msgid ""
+"HF receiver: control-tone detector, frame engines, AFC, transmission "
+"assembly (the 3 kHz front end is in ``libmodemcommon``, shared with the "
+"busy-channel detector)"
+msgstr ""
+"Receptor HF: detector de tonos de control, motores de trama, AFC, ensamblado"
+" de la transmisión (el front end de 3 kHz está en ``libmodemcommon``, "
+"compartido con el detector de ocupado)"
+
+msgid "``hf_ctrl.[ch]``"
+msgstr ""
+
+msgid "Control frames: code numbers, tone formats, codebooks, lead-in grids"
+msgstr ""
+"Tramas de control: números de código, formatos de tonos, libros de códigos, "
+"rejillas de preámbulo"
+
+msgid "``hf_unproto.[ch]``"
+msgstr ""
+
+msgid "Control codes and codebooks of the unproto (KISS) announcements"
+msgstr "Códigos de control y libros de códigos de los anuncios unproto (KISS)"
+
+msgid "``hf_arq.[ch]``"
+msgstr ""
+
+msgid ""
+"HF ARQ: rate adaptation, timing, turn control, session state machine, "
+"unproto broadcast"
+msgstr ""
+"ARQ de HF: adaptación de velocidad, temporización, control de turno, máquina"
+" de estados de sesión, difusión unproto"
+
+msgid "``src/libmodemfm/`` — VARA FM modem"
+msgstr "``src/libmodemfm/``: módem VARA FM"
+
+msgid "``fm_tx.[ch]``"
+msgstr ""
+
+msgid "FM transmitter: frame encoding and the OFDM modulator"
+msgstr "Transmisor FM: codificación de tramas y el modulador OFDM"
+
+msgid "``fm_rx.[ch]``"
+msgstr ""
+
+msgid ""
+"FM receiver: control detector, frame engine, AFC, transmission assembly"
+msgstr ""
+"Receptor FM: detector de control, motor de trama, AFC, ensamblado de la "
+"transmisión"
+
+msgid "``fm_ctrl.[ch]``"
+msgstr ""
+
+msgid "Control frames: code numbers, codebooks, lead-in grids"
+msgstr ""
+"Tramas de control: números de código, libros de códigos, rejillas de "
+"preámbulo"
+
+msgid "``fm_code.[ch]``"
+msgstr ""
+
+msgid "FM frame coding: tables, whitening, keyed pilot phasors"
+msgstr "Codificación de tramas FM: tablas, blanqueo, fasores piloto con clave"
+
+msgid "``fm_arq.[ch]``"
+msgstr ""
+
+msgid "FM ARQ: the same as HF for FM, including digipeated links"
+msgstr "ARQ de FM: igual que HF para FM, incluidos los enlaces con digipeater"
+
+msgid ""
+"The ARQ sessions are **pure state machines**: the station feeds them control"
+" detections, decoded transmissions, host commands, transmit completions and "
+"the current time; they return transmissions, receiver configurations and "
+"host events. That makes them easy to test without audio."
+msgstr ""
+"Las sesiones ARQ son **máquinas de estados puras**: la estación les entrega "
+"detecciones de control, transmisiones decodificadas, comandos del host, "
+"terminaciones de transmisión y la hora actual; ellas devuelven "
+"transmisiones, configuraciones del receptor y eventos del host. Eso las hace"
+" fáciles de probar sin audio."
+
+msgid "``src/libmodemnetwork/`` — host interface"
+msgstr "``src/libmodemnetwork/``: interfaz de host"
+
+msgid "``host.h``"
+msgstr ""
+
+msgid "Public API: command kinds, constants, server functions"
+msgstr "API pública: tipos de comandos, constantes, funciones de servidor"
+
+msgid "``host_cmd.c``"
+msgstr ""
+
+msgid "The VARA command parser, call validation, responses"
+msgstr "El analizador de comandos VARA, validación de indicativos, respuestas"
+
+msgid "``host_net.c``"
+msgstr ""
+
+msgid ""
+"Command / data servers and the KISS server on top of the network port: one "
+"client per port, KISS clients, per-client output queues, back-pressure; no "
+"thread and no socket of its own"
+msgstr ""
+"Servidores de comandos / datos y el servidor KISS sobre el puerto de red: un"
+" cliente por puerto, clientes KISS, colas de salida por cliente, "
+"contrapresión; sin hilo ni socket propios"
+
+msgid "``mainmodem/`` — the program"
+msgstr "``mainmodem/``: el programa"
+
+msgid "``app.c``"
+msgstr ""
+
+msgid ""
+"``opennmsmodem_app_main()``: options, config file, interface selection, and "
+"the main loop; signals, PID file, parent watch and real-time setup go "
+"through the system port"
+msgstr ""
+"``opennmsmodem_app_main()``: opciones, archivo de configuración, selección "
+"de interfaz y el bucle principal; las señales, el archivo PID, la vigilancia"
+" del padre y la configuración de tiempo real pasan por el puerto de sistema"
+
+msgid "``main.c``"
+msgstr ""
+
+msgid "``main()`` of the stand-alone program"
+msgstr "``main()`` del programa independiente"
+
+msgid "``mem.[ch]``"
+msgstr ""
+
+msgid ""
+"Memory provider: the allocator the libraries use, installed by "
+"``mm_mem_install()``"
+msgstr ""
+"Proveedor de memoria: el asignador que usan las bibliotecas, instalado por "
+"``mm_mem_install()``"
+
+msgid "``iface.h``, ``iface_audio.c``"
+msgstr ""
+
+msgid "Radio-interface API and the built-in ``audio`` interface"
+msgstr "API de interfaz de radio y la interfaz ``audio`` incorporada"
+
+msgid "``audio.[ch]``"
+msgstr ""
+
+msgid ""
+"Platform independent audio: driver selection for ``--audio``, device "
+"listing, the null driver. The platform side is the audio port"
+msgstr ""
+"Audio independiente de la plataforma: selección de controlador para "
+"``--audio``, listado de dispositivos, el controlador null. El lado de la "
+"plataforma es el puerto de audio"
+
+msgid "``station.[ch]``"
+msgstr ""
+
+msgid ""
+"Station: modem + ARQ session + transmit scheduler + busy detector + reports"
+msgstr ""
+"Estación: módem + sesión ARQ + planificador de transmisión + detector de "
+"ocupado + informes"
+
+msgid "``tnc.[ch]``"
+msgstr ""
+
+msgid "TNC glue between the station and the host / KISS ports"
+msgstr "Pegamento TNC entre la estación y los puertos de host / KISS"
+
+msgid "``log.[ch]``"
+msgstr ""
+
+msgid "Asynchronous console / file logger"
+msgstr "Registrador asíncrono de consola / archivo"
+
+msgid "``ptt.[ch]``"
+msgstr "``ptt.[ch]``"
+
+msgid ""
+"PTT module: the ``vox`` and ``mock`` drivers, the merge with the drivers of "
+"the PTT port, the parsing of ``--ptt`` and the change detection"
+msgstr ""
+"Módulo PTT: los controladores ``vox`` y ``mock``, la unión con los "
+"controladores del puerto PTT, la interpretación de ``--ptt`` y la detección "
+"de cambios"
+
+msgid "``hf_level.[ch]``"
+msgstr "``hf_level.[ch]``"
+
+msgid ""
+"HF speed-level (“record”) tables: waveform, coding, timing, SNR thresholds"
+msgstr ""
+"Tablas de niveles de velocidad («registros») de HF: forma de onda, "
+"codificación, temporización, umbrales de SNR"
+
+msgid "``hf_dat.[ch]``, ``hf_constellation.[ch]``"
+msgstr "``hf_dat.[ch]``, ``hf_constellation.[ch]``"
+
+msgid ""
+"HF per-record tables, whitening sequence and pilot phase indices; HF "
+"constellations (BPSK–32QAM)"
+msgstr ""
+"Tablas por registro, secuencia de blanqueo e índices de fase de pilotos de "
+"HF; constelaciones de HF (BPSK–32QAM)"
+
+msgid "``hf_frame.[ch]``, ``hf_cq.[ch]``, ``hf_kiss.[ch]``"
+msgstr "``hf_frame.[ch]``, ``hf_cq.[ch]``, ``hf_kiss.[ch]``"
+
+msgid ""
+"HF frame byte layout (control byte, header, terminator), CQ frames, KISS "
+"unproto levels, fragments and reassembly"
+msgstr ""
+"Disposición de bytes de las tramas HF (byte de control, cabecera, "
+"terminador), tramas CQ, niveles KISS unproto, fragmentos y reensamblado"
+
+msgid "``fm_level.[ch]``"
+msgstr "``fm_level.[ch]``"
+
+msgid "FM speed-level (“record”) tables and carrier layouts"
+msgstr ""
+"Tablas de niveles de velocidad («registros») de FM y disposición de "
+"portadoras"
+
+msgid "``fm_dat.[ch]``, ``fm_constellation.[ch]``"
+msgstr "``fm_dat.[ch]``, ``fm_constellation.[ch]``"
+
+msgid ""
+"FM per-record tables and whitening sequence; FM constellations (BPSK–256QAM)"
+msgstr ""
+"Tablas por registro y secuencia de blanqueo de FM; constelaciones de FM "
+"(BPSK–256QAM)"
+
+msgid "``fm_frame.[ch]``, ``fm_kiss.h``"
+msgstr "``fm_frame.[ch]``, ``fm_kiss.h``"
+
+msgid ""
+"FM frame byte layout (data payload, control byte, trailers, record 0: "
+"connect, autotune, ping); KISS unproto limits"
+msgstr ""
+"Disposición de bytes de las tramas FM (carga de datos, byte de control, "
+"colas, registro 0: conexión, autoajuste, ping); límites KISS unproto"
+
+msgid ""
+"Busy-channel detector (tone peaks + PSK signatures, with hang time) on top "
+"of the shared 3 kHz front end"
+msgstr ""
+"Detector de canal ocupado (picos de tono + firmas PSK, con tiempo de "
+"retención) sobre el front end de 3 kHz compartido"
+
+msgid "``features.c``"
+msgstr "``features.c``"
+
+msgid "``opennmsmodem_features()`` and the text of ``--features``"
+msgstr "``opennmsmodem_features()`` y el texto de ``--features``"
+
+msgid "``runtime.[ch]``"
+msgstr "``runtime.[ch]``"
+
+msgid "The 16-bit sample grid of the sound card and the per-run seed"
+msgstr ""
+"La rejilla de muestras de 16 bits de la tarjeta de sonido y la semilla de "
+"cada ejecución"
+
+msgid "``turbo.[ch]``, ``turbo_lanes.h``, ``turbo_engine.h``"
+msgstr ""
+
+msgid "``busy.[ch]``"
+msgstr ""

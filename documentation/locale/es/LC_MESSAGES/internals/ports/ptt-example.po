@@ -1,0 +1,137 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Example PTT port"
+msgstr "Puerto PTT de ejemplo"
+
+msgid ""
+"The whole contract of ``port/ptt/opennmsmodem_port_ptt.h`` written with the "
+"C11 standard library only, with no hardware and no operating system API. It "
+"is the template to copy when starting a port for a new platform, and it "
+"builds and runs as it is."
+msgstr ""
+"Todo el contrato de ``port/ptt/opennmsmodem_port_ptt.h`` escrito solo con la"
+" biblioteca estándar de C11, sin hardware y sin API de ningún sistema "
+"operativo. Es la plantilla para copiar al empezar un puerto de una "
+"plataforma nueva, y compila y funciona tal cual."
+
+msgid ""
+"It offers one driver, ``register``: the transmitter is one bit of an 8-bit "
+"output register, the way a microcontroller keys it with a GPIO port. Here "
+"the register is a variable, so the example runs anywhere and its effect can "
+"be read by a test."
+msgstr ""
+"Ofrece un controlador, ``register``: el transmisor es un bit de un registro "
+"de salida de 8 bits, como lo activa un microcontrolador con un puerto GPIO. "
+"Aquí el registro es una variable, así que el ejemplo funciona en cualquier "
+"sitio y una prueba puede leer su efecto."
+
+msgid "Argument"
+msgstr "Argumento"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "``register:BIT``"
+msgstr "``register:BIT``"
+
+msgid ""
+"Key by setting bit ``BIT`` (0 to 7) of the register; the bit is cleared "
+"while the transmitter is released"
+msgstr ""
+"Activa poniendo a 1 el bit ``BIT`` (0 a 7) del registro; el bit se pone a 0 "
+"mientras el transmisor está liberado"
+
+msgid "``register:BIT:inv``"
+msgstr "``register:BIT:inv``"
+
+msgid ""
+"The line is active low: the bit is cleared while the transmitter is keyed"
+msgstr ""
+"La línea es activa en bajo: el bit está a 0 mientras el transmisor está "
+"activado"
+
+msgid "Part of ``port_ptt_example.c``"
+msgstr "Parte de ``port_ptt_example.c``"
+
+msgid "What it shows"
+msgstr "Qué muestra"
+
+msgid "``output_register``, ``write_pin()``"
+msgstr "``output_register``, ``write_pin()``"
+
+msgid ""
+"The hardware: the only code that touches it. On a microcontroller, one store"
+" to the GPIO register"
+msgstr ""
+"El hardware: el único código que lo toca. En un microcontrolador, una "
+"escritura en el registro GPIO"
+
+msgid "``register_state``"
+msgstr "``register_state``"
+
+msgid ""
+"The state of an opened driver, with everything ``set()`` and ``close()`` "
+"need"
+msgstr ""
+"El estado de un controlador abierto, con todo lo que necesitan ``set()`` y "
+"``close()``"
+
+msgid "``register_open()``"
+msgstr "``register_open()``"
+
+msgid ""
+"Parsing the argument, refusing a wrong one with a clear message, claiming "
+"the hardware, leaving the transmitter released"
+msgstr ""
+"Interpretar el argumento, rechazar uno erróneo con un mensaje claro, tomar "
+"el hardware y dejar el transmisor liberado"
+
+msgid "``register_set()``"
+msgstr "``register_set()``"
+
+msgid ""
+"Keying and releasing; polarity; what to return when the hardware refuses"
+msgstr ""
+"Activar y liberar; polaridad; qué devolver cuando el hardware se niega"
+
+msgid "``register_close()``"
+msgstr "``register_close()``"
+
+msgid "Releasing the line on its own and giving the hardware back"
+msgstr "Liberar la línea por su cuenta y devolver el hardware"
+
+msgid "``drivers[]``"
+msgstr "``drivers[]``"
+
+msgid "The table: name, usage and summary for ``--help``, the three functions"
+msgstr "La tabla: nombre, uso y resumen para ``--help``, las tres funciones"
+
+msgid "``opennmsmodem_port_ptt_drivers()``"
+msgstr "``opennmsmodem_port_ptt_drivers()``"
+
+msgid "The one function the contract asks for"
+msgstr "La única función que pide el contrato"
+
+msgid ""
+"Lines marked ``PORT:`` in the source are the places that talk to the "
+"hardware in a real port."
+msgstr ""
+"Las líneas marcadas con ``PORT:`` en el código fuente son los lugares que "
+"hablan con el hardware en un puerto real."

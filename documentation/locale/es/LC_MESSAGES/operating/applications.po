@@ -1,0 +1,83 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Using opennmsmodem with other programs"
+msgstr "Uso de opennmsmodem con otros programas"
+
+msgid ""
+"Any program that can talk to VARA over TCP can use opennmsmodem. Point it at"
+" the VARA host address and ports:"
+msgstr ""
+"Cualquier programa que pueda hablar VARA por TCP puede usar opennmsmodem. "
+"Apúntelo a la dirección y a los puertos de host de VARA:"
+
+msgid "Setting in the application"
+msgstr "Ajuste en la aplicación"
+
+msgid "Value"
+msgstr "Valor"
+
+msgid "VARA host / address"
+msgstr "Host / dirección de VARA"
+
+msgid "``127.0.0.1`` (or the ``--addr`` you chose)"
+msgstr "``127.0.0.1`` (o el ``--addr`` que haya elegido)"
+
+msgid "Command port"
+msgstr "Puerto de comandos"
+
+msgid "``8300``"
+msgstr ""
+
+msgid "Data port"
+msgstr "Puerto de datos"
+
+msgid "``8301``"
+msgstr ""
+
+msgid "Modem type"
+msgstr "Tipo de módem"
+
+msgid "VARA HF or VARA FM, to match ``--hf`` / ``--fm``"
+msgstr "VARA HF o VARA FM, según ``--hf`` / ``--fm``"
+
+msgid ""
+"Typical clients: Winlink-style email clients, packet / P2P chat programs and"
+" APRS programs (through the KISS port). Each application has its own way of "
+"choosing the TCP ports; consult its documentation. If the application starts"
+" and stops the modem itself, ``--exit-with-parent`` ensures opennmsmodem "
+"(and your transmitter) never outlives it."
+msgstr ""
+"Clientes típicos: clientes de correo al estilo Winlink, programas de chat de"
+" paquetes / P2P y programas APRS (a través del puerto KISS). Cada aplicación"
+" tiene su propia forma de elegir los puertos TCP; consulte su documentación."
+" Si la aplicación inicia y detiene el módem por sí misma, ``--exit-with-"
+"parent`` garantiza que opennmsmodem (y su transmisor) nunca sobreviva a la "
+"aplicación."
+
+msgid ""
+"Applications that “control” VARA through Wine, a Windows executable path, or"
+" the VARA ``.ini`` file are configuring *VARA*, not opennmsmodem. With "
+"opennmsmodem you configure everything on its command line or in its "
+"configuration file."
+msgstr ""
+"Las aplicaciones que «controlan» VARA mediante Wine, la ruta de un "
+"ejecutable de Windows o el archivo ``.ini`` de VARA configuran *VARA*, no "
+"opennmsmodem. Con opennmsmodem todo se configura en su línea de comandos o "
+"en su archivo de configuración."

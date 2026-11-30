@@ -1,0 +1,317 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 19:11-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Feature overview"
+msgstr "Resumen de funcionalidades"
+
+msgid "Protocol and modes"
+msgstr "Protocolo y modos"
+
+msgid "Area"
+msgstr "Área"
+
+msgid "What you get"
+msgstr "Qué obtiene"
+
+msgid "**HF modem**"
+msgstr "**Módem HF**"
+
+msgid ""
+"500 Hz, 2300 Hz and 2750 Hz bandwidth modes, 17-record tables per bandwidth,"
+" adaptive speed levels (13 / 16 / 17 depending on bandwidth)"
+msgstr ""
+"Modos de ancho de banda de 500 Hz, 2300 Hz y 2750 Hz, tablas de 17 registros"
+" por ancho de banda, niveles de velocidad adaptativos (13 / 16 / 17 según el"
+" ancho de banda)"
+
+msgid "**FM modem**"
+msgstr "**Módem FM**"
+
+msgid ""
+"Narrow (11 data levels) and Wide (13 data levels) modes, with connect, "
+"short, start and broadcast records"
+msgstr ""
+"Modos Narrow (11 niveles de datos) y Wide (13 niveles de datos), con "
+"registros de conexión, corto, inicio y difusión"
+
+msgid "**Waveforms**"
+msgstr "**Formas de onda**"
+
+msgid ""
+"Frequency-hopped M-FSK, multi-carrier differential PSK with shaped pulses "
+"(raised cosine / root raised cosine), differential PSK and coherent QAM OFDM"
+msgstr ""
+"M-FSK con saltos de frecuencia, PSK diferencial multiportadora con pulsos "
+"conformados (coseno alzado / coseno alzado raíz), y OFDM con PSK diferencial"
+" y QAM coherente"
+
+msgid "**Constellations**"
+msgstr "**Constelaciones**"
+
+msgid "HF: BPSK up to 32-QAM. FM: BPSK up to 256-QAM"
+msgstr "HF: de BPSK a 32-QAM. FM: de BPSK a 256-QAM"
+
+msgid "**Forward error correction**"
+msgstr "**Corrección de errores (FEC)**"
+
+msgid ""
+"Rate-1/3 punctured turbo code, max-log-MAP decoder with sliding windows, "
+"parallel segments and early stop on CRC"
+msgstr ""
+"Código turbo de tasa 1/3 perforado, decodificador max-log-MAP con ventanas "
+"deslizantes, segmentos paralelos y parada anticipada por CRC"
+
+msgid "**Framing**"
+msgstr "**Tramas**"
+
+msgid ""
+"CRC-16/GENIBUS on every frame, whitening, channel interleavers, 24-bit call-"
+"sign hashing"
+msgstr ""
+"CRC-16/GENIBUS en cada trama, blanqueo, entrelazadores de canal, hash de "
+"indicativo de 24 bits"
+
+msgid "**ARQ**"
+msgstr "**ARQ**"
+
+msgid ""
+"Full HF and FM session state machines, turn control, rate adaptation, "
+"retries, receive re-ordering, link timers"
+msgstr ""
+"Máquinas de estados completas de sesión HF y FM, control de turno, "
+"adaptación de velocidad, reintentos, reordenación en recepción, "
+"temporizadores del enlace"
+
+msgid "**Compression**"
+msgstr "**Compresión**"
+
+msgid ""
+"Link compression (``TEXT``, ``FILES``, ``OFF``) using zlib, plus a built-in "
+"text dictionary"
+msgstr ""
+"Compresión del enlace (``TEXT``, ``FILES``, ``OFF``) con zlib, más un "
+"diccionario de texto integrado"
+
+msgid "**Encryption**"
+msgstr "**Cifrado**"
+
+msgid ""
+"VARA’s AES link encryption is not implemented: a link the peer wants "
+"encrypted is refused, never carried as ciphertext"
+msgstr ""
+"El cifrado de enlace AES de VARA no está implementado: un enlace que el par "
+"quiere cifrado se rechaza, nunca se transporta como texto cifrado"
+
+msgid "**FM ping and autotune**"
+msgstr "**Ping y autotune de FM**"
+
+msgid ""
+"Pings and autotune bursts from VARA FM stations are answered with the reply "
+"VARA FM sends (S/N, VU level, best drive step)"
+msgstr ""
+"Los ping y las ráfagas de autotune de estaciones VARA FM se responden con la"
+" respuesta que envía VARA FM (S/N, nivel VU, mejor paso de excitación)"
+
+msgid "**Unproto (broadcast)**"
+msgstr "**Unproto (difusión)**"
+
+msgid ""
+"KISS frames sent as compact AX.25 / APRS buffers with fragmentation, "
+"p-persistence, DCD-aware sending"
+msgstr ""
+"Tramas KISS enviadas como buffers AX.25 / APRS compactos con fragmentación, "
+"p-persistencia y envío consciente de DCD"
+
+msgid "**CW identification**"
+msgstr "**Identificación CW**"
+
+msgid "Morse ID after a disconnect (HF)"
+msgstr "Identificación en Morse tras una desconexión (HF)"
+
+msgid "**Busy-channel detection**"
+msgstr "**Detección de canal ocupado**"
+
+msgid ""
+"Detects other VARA stations by tone peaks and PSK carrier signatures; "
+"reports ``BUSY`` to the host"
+msgstr ""
+"Detecta otras estaciones VARA por picos de tono y firmas de portadoras PSK; "
+"informa ``BUSY`` al host"
+
+msgid "**FM digipeater**"
+msgstr "**Digipeater FM**"
+
+msgid "``--digi CALL`` turns the FM modem into a digipeater (one or two hops)"
+msgstr ""
+"``--digi CALL`` convierte el módem FM en un digipeater (uno o dos saltos)"
+
+msgid "Host interface"
+msgstr "Interfaz de host"
+
+msgid "Port"
+msgstr "Puerto"
+
+msgid "Default"
+msgstr "Por defecto"
+
+msgid "Purpose"
+msgstr "Finalidad"
+
+msgid "Command"
+msgstr "Comandos"
+
+msgid "``8300``"
+msgstr ""
+
+msgid "VARA text commands and status lines (CR terminated)"
+msgstr "Comandos de texto y líneas de estado de VARA (terminadas en CR)"
+
+msgid "Data"
+msgstr "Datos"
+
+msgid "``8301``"
+msgstr ""
+
+msgid "The payload of the link (raw bytes)"
+msgstr "La carga útil del enlace (bytes en bruto)"
+
+msgid "KISS"
+msgstr "KISS"
+
+msgid "``8100``"
+msgstr ""
+
+msgid ""
+"KISS TCP server, up to ten clients, for APRS / packet / unproto traffic"
+msgstr ""
+"Servidor TCP KISS, hasta diez clientes, para tráfico APRS / packet / unproto"
+
+msgid "Audio and platform"
+msgstr "Audio y plataforma"
+
+msgid "**Audio backends**"
+msgstr "**Backends de audio**"
+
+msgid ""
+"ALSA, PulseAudio, PipeWire (through ``pipewire-pulse``), and a silent *null*"
+" backend for testing"
+msgstr ""
+"ALSA, PulseAudio, PipeWire (mediante ``pipewire-pulse``) y un backend *null*"
+" silencioso para pruebas"
+
+msgid "**Audio format**"
+msgstr "**Formato de audio**"
+
+msgid "16-bit, mono, 48 kHz, processed in 10 ms blocks (480 samples)"
+msgstr "16 bits, mono, 48 kHz, procesado en bloques de 10 ms (480 muestras)"
+
+msgid "**PTT**"
+msgstr "**PTT**"
+
+msgid "**Safety nets**"
+msgstr "**Redes de seguridad**"
+
+msgid ""
+"Transmit time-out (``--ptt-max-s``), watchdog on a stuck shutdown, release-"
+"tool hook on fatal signals, ``--exit-with-parent``"
+msgstr ""
+"Tiempo máximo de transmisión (``--ptt-max-s``), perro guardián ante un "
+"apagado atascado, gancho de liberación en señales fatales, ``--exit-with-"
+"parent``"
+
+msgid "**Real-time**"
+msgstr "**Tiempo real**"
+
+msgid ""
+"``SCHED_FIFO`` (``--rt-priority``), CPU pinning (``--cpu``), ``mlockall``, "
+"bounded thread stacks, a logger thread so the audio loop never blocks on I/O"
+msgstr ""
+"``SCHED_FIFO`` (``--rt-priority``), fijación a CPU (``--cpu``), "
+"``mlockall``, pilas de hilos acotadas, un hilo de registro para que el bucle"
+" de audio nunca se bloquee por E/S"
+
+msgid "**Reproducibility**"
+msgstr "**Reproducibilidad**"
+
+msgid ""
+"Floating-point is evaluated in a fixed order (no fused multiply-add), so "
+"results are identical on every platform"
+msgstr ""
+"El punto flotante se evalúa en orden fijo (sin multiplicación-suma "
+"fusionada), de modo que los resultados son idénticos en todas las "
+"plataformas"
+
+msgid "Engineering"
+msgstr "Ingeniería"
+
+msgid "**Build**"
+msgstr "**Compilación**"
+
+msgid ""
+"CMake ≥ 3.13, optional ALSA / PulseAudio, sanitizers (``address``, "
+"``undefined``, ``thread``, ``leak``)"
+msgstr ""
+"CMake ≥ 3.13, ALSA / PulseAudio opcionales, sanitizadores (``address``, "
+"``undefined``, ``thread``, ``leak``)"
+
+msgid "**Tests**"
+msgstr "**Pruebas**"
+
+msgid ""
+"Unit and integration tests under CTest; a full **interoperability bench** "
+"against the original VARA HF / FM under Wine"
+msgstr ""
+"Pruebas unitarias y de integración con CTest; un **banco de "
+"interoperabilidad** completo contra el VARA HF / FM original bajo Wine"
+
+msgid "**Modular**"
+msgstr "**Modular**"
+
+msgid ""
+"Four allocation-free libraries (``libmodemcommon``, ``libmodemhf``, "
+"``libmodemfm``, ``libmodemnetwork``) and the program that uses them "
+"(``mainmodem``)"
+msgstr ""
+"Cuatro bibliotecas sin asignación de memoria (``libmodemcommon``, "
+"``libmodemhf``, ``libmodemfm``, ``libmodemnetwork``) y el programa que las "
+"usa (``mainmodem``)"
+
+msgid "**Documented**"
+msgstr "**Documentado**"
+
+msgid ""
+"Every source file has a Doxygen header; every public declaration is "
+"documented"
+msgstr ""
+"Cada archivo fuente tiene una cabecera Doxygen; cada declaración pública "
+"está documentada"
+
+msgid ""
+"VOX (sound-card radios), serial RTS / DTR, CM108 USB sound-chip GPIO, GPIO "
+"character device (Linux) and Hamlib ``rigctld``, one PTT port per platform, "
+"and a mock PTT line that records every keying (see :ref:`readme-10-keying-"
+"the-transmitter-ptt`). Lead/tail/limit timers. Stream-keyed interfaces (SDR)"
+" are supported by the interface API"
+msgstr ""
+"VOX (radios con tarjeta de sonido), RTS / DTR serie, GPIO de chips de sonido"
+" USB CM108, dispositivo de caracteres GPIO (Linux) y ``rigctld`` de Hamlib, "
+"un puerto PTT por plataforma, y una línea PTT simulada que registra cada "
+"activación (véase :ref:`readme-10-keying-the-transmitter-ptt`). "
+"Temporizadores de adelanto, cola y límite. La API de interfaces admite "
+"transmisores activados por flujo (SDR)"

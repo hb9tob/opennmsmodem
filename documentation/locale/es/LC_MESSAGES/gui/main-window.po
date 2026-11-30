@@ -1,0 +1,487 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "The main window"
+msgstr "La ventana principal"
+
+msgid ""
+"This page walks through every control of the main window. The numbers match "
+"the numbered markers of the figure."
+msgstr ""
+"Esta página recorre cada control de la ventana principal. Los números "
+"coinciden con los marcadores numerados de la figura."
+
+msgid "The main window with numbered callouts."
+msgstr "La ventana principal con marcadores numerados."
+
+msgid ""
+"The main window (HF mode, link connected). Each number is explained below."
+msgstr ""
+"La ventana principal (modo HF, enlace conectado). Cada número se explica a "
+"continuación."
+
+msgid "Menu bar and top bar"
+msgstr "Barra de menús y barra superior"
+
+msgid "#"
+msgstr ""
+
+msgid "Control"
+msgstr "Control"
+
+msgid "What it does"
+msgstr "Qué hace"
+
+msgid "1"
+msgstr ""
+
+msgid "**Menu bar**"
+msgstr "**Barra de menús**"
+
+msgid ""
+"*File*, *Modem* and *Commands*. See :ref:`gui-menus`. The menu bar belongs "
+"to the operating system's toolkit, so its look follows your desktop."
+msgstr ""
+"*File*, *Modem* y *Commands*. Véase :ref:`gui-menus`. La barra de menús "
+"pertenece al toolkit del sistema operativo, por lo que su aspecto sigue al "
+"de su escritorio."
+
+msgid "2"
+msgstr ""
+
+msgid "**HF / FM** switch"
+msgstr "Selector **HF / FM**"
+
+msgid ""
+"Chooses the modem: VARA HF compatible (500, 2300 or 2750 Hz) or VARA FM "
+"compatible (narrow or wide). Changing the mode while the modem is running "
+"asks *Restart opennmsmodem in the new mode now?*. A link must be closed "
+"first (*Disconnect the link before changing mode*). A mode that the program "
+"was not built with is disabled (see :ref:`gui-build-features`)."
+msgstr ""
+"Elige el módem: compatible con VARA HF (500, 2300 o 2750 Hz) o con VARA FM "
+"(narrow o wide). Cambiar el modo con el módem en marcha pregunta *Restart "
+"opennmsmodem in the new mode now?*. Antes hay que cerrar el enlace "
+"(*Disconnect the link before changing mode*). Un modo con el que el programa"
+" no fue compilado aparece desactivado (véase :ref:`gui-build-features`)."
+
+msgid "3"
+msgstr ""
+
+msgid "**ENGINE / HOST / LINK**"
+msgstr "**ENGINE / HOST / LINK**"
+
+msgid ""
+"Three LEDs. **ENGINE** shows whether the ``opennmsmodem`` process runs "
+"(RUNNING / STOPPED). **HOST** shows whether the GUI is attached to the "
+"command port (it prints the address and port, ``127.0.0.1:8300``); it turns "
+"to SILENT when the modem has sent nothing for 150 seconds. **LINK** shows "
+"DISCONNECTED, PENDING (calling or answering) or CONNECTED."
+msgstr ""
+"Tres LED. **ENGINE** indica si el proceso ``opennmsmodem`` está en marcha "
+"(RUNNING / STOPPED). **HOST** indica si la GUI está conectada al puerto de "
+"comandos (muestra la dirección y el puerto, ``127.0.0.1:8300``); pasa a "
+"SILENT cuando el módem no ha enviado nada en 150 segundos. **LINK** muestra "
+"DISCONNECTED, PENDING (llamando o respondiendo) o CONNECTED."
+
+msgid "4"
+msgstr ""
+
+msgid "**SCALE**"
+msgstr "**SCALE**"
+
+msgid "Window scale, applied at once. See :doc:`scale-language`."
+msgstr ""
+"Escala de la ventana, aplicada al instante. Véase :doc:`scale-language`."
+
+msgid "5"
+msgstr ""
+
+msgid "**LANGUAGE**"
+msgstr "**LANGUAGE**"
+
+msgid "English or Español (more can be added). See :doc:`scale-language`."
+msgstr "Inglés o Español (se pueden añadir más). Véase :doc:`scale-language`."
+
+msgid "Left column: what you set"
+msgstr "Columna izquierda: lo que usted configura"
+
+msgid "**6 · STATION**"
+msgstr "**6 · STATION**"
+
+msgid "Field"
+msgstr "Campo"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "**MY CALL**"
+msgstr "**MY CALL**"
+
+msgid ""
+"Your call sign, optionally with an SSID (``TEST1`` or ``TEST1-7``). It is "
+"sent to the modem with ``MYCALL``. A call that is not valid is refused with "
+"a dialog (*My call sign is not valid*). The program also refuses ``TEST0``."
+msgstr ""
+"Su indicativo, opcionalmente con SSID (``TEST1`` o ``TEST1-7``). Se envía al"
+" módem con ``MYCALL``. Un indicativo no válido se rechaza con un diálogo "
+"(*My call sign is not valid*). El programa también rechaza ``TEST0``."
+
+msgid "**REMOTE CALL**"
+msgstr "**REMOTE CALL**"
+
+msgid "The station you call with CONNECT. Validated like MY CALL."
+msgstr "La estación a la que llama con CONNECT. Se valida igual que MY CALL."
+
+msgid "**VIA (FM digis)**"
+msgstr "**VIA (FM digis)**"
+
+msgid ""
+"One or two digipeater calls for an FM link. Greyed out in HF (*Digipeaters "
+"(VIA) are available in FM mode only*). A digipeated FM call needs a "
+"registered caller (see :doc:`/protocol/registered-speeds`)."
+msgstr ""
+"Uno o dos indicativos de digipeater para un enlace FM. Desactivado en HF "
+"(*Digipeaters (VIA) are available in FM mode only*). Una llamada FM con "
+"digipeater necesita un llamante registrado (véase "
+":doc:`/protocol/registered-speeds`)."
+
+msgid "**BANDWIDTH** (HF) / **MODE** (FM)"
+msgstr "**BANDWIDTH** (HF) / **MODE** (FM)"
+
+msgid ""
+"HF: **500**, **2300** or **2750** Hz, sent as "
+"``BW500``/``BW2300``/``BW2750``. FM: the field is labelled **MODE** and "
+"offers **narrow** or **wide**. The HF bandwidth can only change while the "
+"link is idle (*Bandwidth can only change while the link is idle*); an FM "
+"mode change needs a modem restart (the GUI says so in the monitor)."
+msgstr ""
+"HF: **500**, **2300** o **2750** Hz, enviado como "
+"``BW500``/``BW2300``/``BW2750``. FM: el campo se llama **MODE** y ofrece "
+"**narrow** o **wide**. El ancho de banda HF solo puede cambiar con el enlace"
+" inactivo (*Bandwidth can only change while the link is idle*); un cambio de"
+" modo FM necesita reiniciar el módem (la GUI lo indica en el monitor)."
+
+msgid "**RETRIES**"
+msgstr "**RETRIES**"
+
+msgid ""
+"Number of connection attempts of the call (1–255, default 15), sent as "
+"``RETRIES``."
+msgstr ""
+"Número de intentos de conexión de la llamada (1–255, 15 por defecto), "
+"enviado como ``RETRIES``."
+
+msgid "**COMPRESSION**"
+msgstr "**COMPRESSION**"
+
+msgid ""
+"``TEXT``, ``FILES`` or ``OFF`` — the session type of an outgoing call (see "
+":doc:`/protocol/compression`)."
+msgstr ""
+"``TEXT``, ``FILES`` u ``OFF``: el tipo de sesión de una llamada saliente "
+"(véase :doc:`/protocol/compression`)."
+
+msgid "**7 · OPERATION**"
+msgstr "**7 · OPERATION**"
+
+msgid "Four switches. Each one sends the matching VARA command when changed:"
+msgstr ""
+"Cuatro interruptores. Cada uno envía el comando VARA correspondiente al "
+"cambiarlo:"
+
+msgid "Switch"
+msgstr "Interruptor"
+
+msgid "**Listen for calls (LISTEN)**"
+msgstr "**Listen for calls (LISTEN)**"
+
+msgid ""
+"Answer incoming connection requests addressed to MY CALL. With it off the "
+"station never answers."
+msgstr ""
+"Responde a las solicitudes de conexión entrantes dirigidas a MY CALL. Con él"
+" desactivado la estación nunca responde."
+
+msgid "**Chat mode (CHAT)**"
+msgstr "**Chat mode (CHAT)**"
+
+msgid ""
+"``CHAT ON``: the station takes part in chat (as VARA's chat mode). Switching"
+" it on also enables listening."
+msgstr ""
+"``CHAT ON``: la estación participa en el chat (como el modo chat de VARA). "
+"Activarlo también habilita la escucha."
+
+msgid "**CW identification (CWID, HF)**"
+msgstr "**CW identification (CWID, HF)**"
+
+msgid "Sends your call sign in Morse after a disconnect (HF only)."
+msgstr "Envía su indicativo en Morse tras una desconexión (solo HF)."
+
+msgid "**Ignore KISS DCD (IGNOREKISSDCD)**"
+msgstr "**Ignore KISS DCD (IGNOREKISSDCD)**"
+
+msgid ""
+"Lets KISS frames go out even when the channel looks busy (see "
+":doc:`/operating/host-interface`)."
+msgstr ""
+"Permite que salgan tramas KISS aunque el canal parezca ocupado (véase "
+":doc:`/operating/host-interface`)."
+
+msgid "**8 · TRANSMIT**"
+msgstr "**8 · TRANSMIT**"
+
+msgid "**DRIVE (dB)**"
+msgstr "**DRIVE (dB)**"
+
+msgid ""
+"Transmit audio level from −30 to 0 dB (``DRIVELEVEL``). The screenshots use "
+"−5 dB. See :ref:`gui-tuning`."
+msgstr ""
+"Nivel de audio de transmisión de −30 a 0 dB (``DRIVELEVEL``). Las capturas "
+"usan −5 dB. Véase :ref:`gui-tuning`."
+
+msgid "**TUNE**"
+msgstr "**TUNE**"
+
+msgid ""
+"Starts a steady tuning tone at the DRIVE level (``TUNE drive``) so that you "
+"can set the radio's audio level; the button becomes **STOP TUNE** (``TUNE "
+"OFF``). The tone stops by itself after 60 seconds."
+msgstr ""
+"Inicia un tono de ajuste constante al nivel DRIVE (``TUNE drive``) para que "
+"pueda fijar el nivel de audio de la radio; el botón pasa a **STOP TUNE** "
+"(``TUNE OFF``). El tono se detiene solo a los 60 segundos."
+
+msgid "**CQ frame**"
+msgstr "**CQ frame**"
+
+msgid ""
+"Sends one CQ frame (``CQFRAME mycall bandwidth``) with your call sign; the "
+"bandwidth word is added in HF mode. A CQ is connectionless: it needs no link"
+" and the modem must be idle."
+msgstr ""
+"Envía una trama CQ (``CQFRAME mycall bandwidth``) con su indicativo; en modo"
+" HF se añade la palabra del ancho de banda. Un CQ no tiene conexión: no "
+"necesita enlace y el módem debe estar inactivo."
+
+msgid "Centre: status, buttons, monitor"
+msgstr "Centro: estado, botones y monitor"
+
+msgid "**9 · Status strip** — shown as soon as the host is connected:"
+msgstr ""
+"**9 · Franja de estado**: se muestra en cuanto el host está conectado:"
+
+msgid "**BUSY**"
+msgstr "**BUSY**"
+
+msgid ""
+"The channel busy detector (``BUSY ON`` / ``BUSY OFF``). CLEAR when free; the"
+" amber dot and word BUSY when the modem hears a signal."
+msgstr ""
+"El detector de canal ocupado (``BUSY ON`` / ``BUSY OFF``). CLEAR cuando está"
+" libre; punto ámbar y la palabra BUSY cuando el módem oye una señal."
+
+msgid "**PTT**"
+msgstr "**PTT**"
+
+msgid ""
+"RX or KEYED (red dot). KEYED means the modem has put the transmitter on the "
+"air."
+msgstr ""
+"RX o KEYED (punto rojo). KEYED significa que el módem ha puesto el "
+"transmisor en el aire."
+
+msgid "**BUFFER**"
+msgstr "**BUFFER**"
+
+msgid "Bytes waiting in the transmit buffer (``BUFFER``)."
+msgstr "Bytes que esperan en el buffer de transmisión (``BUFFER``)."
+
+msgid "**SN**"
+msgstr ""
+
+msgid ""
+"Signal-to-noise ratio reported by the peer during an ARQ session. ``--`` "
+"when there is no valid report."
+msgstr ""
+"Relación señal/ruido informada por el par durante una sesión ARQ. ``--`` "
+"cuando no hay un informe válido."
+
+msgid "**BITRATE**"
+msgstr "**BITRATE**"
+
+msgid "The net bit rate and direction of the last frame, e.g. ``175 bps TX``."
+msgstr ""
+"La velocidad neta y la dirección de la última trama, p. ej. ``175 bps TX``."
+
+msgid "**REMOTE**"
+msgstr "**REMOTE**"
+
+msgid "The call sign of the connected station."
+msgstr "El indicativo de la estación conectada."
+
+msgid ""
+"**10 · Activity lamps** — DATA, ACK, IDLE, NACK, BREAK, REQ, QRT. A lamp "
+"lights for 0.8 s after each frame of that kind, sent *or* received (ACK also"
+" covers connect replies; REQ covers acknowledge and connect requests). "
+"Watching them is the quickest way to see an ARQ conversation: DATA/ACK "
+"alternate while data flows, IDLE during a pause, BREAK when the listener "
+"asks for the turn."
+msgstr ""
+"**10 · Indicadores de actividad**: DATA, ACK, IDLE, NACK, BREAK, REQ, QRT. "
+"Un indicador se enciende 0,8 s tras cada trama de ese tipo, enviada *o* "
+"recibida (ACK cubre también las respuestas de conexión; REQ cubre las "
+"solicitudes de confirmación y de conexión). Observarlos es la forma más "
+"rápida de seguir una conversación ARQ: DATA/ACK se alternan mientras fluyen "
+"datos, IDLE durante una pausa, BREAK cuando el que escucha pide el turno."
+
+msgid ""
+"**11 · Meters** — VU (RX level in dBFS), CPU load of the modem process, AFC "
+"(HF frequency correction, a needle that should stay near the centre) and "
+"S/N. See :doc:`displays`."
+msgstr ""
+"**11 · Medidores**: VU (nivel de RX en dBFS), carga de CPU del proceso del "
+"módem, AFC (corrección de frecuencia en HF, una aguja que debe quedar cerca "
+"del centro) y S/N. Véase :doc:`displays`."
+
+msgid "**12 · Buttons**"
+msgstr "**12 · Botones**"
+
+msgid "Button"
+msgstr "Botón"
+
+msgid "Action"
+msgstr "Acción"
+
+msgid "**CONNECT**"
+msgstr "**CONNECT**"
+
+msgid ""
+"Calls REMOTE CALL from MY CALL (``CONNECT mycall remote``). The call is only"
+" sent after the peer check passed."
+msgstr ""
+"Llama a REMOTE CALL desde MY CALL (``CONNECT mycall remote``). La llamada "
+"solo se envía tras superar la comprobación del par."
+
+msgid "**DISCONNECT**"
+msgstr "**DISCONNECT**"
+
+msgid "Ends the link in an orderly way, waiting for the peer."
+msgstr "Termina el enlace de forma ordenada, esperando al par."
+
+msgid "**ABORT**"
+msgstr "**ABORT**"
+
+msgid "Drops the link at once without waiting (``ABORT``)."
+msgstr "Corta el enlace de inmediato sin esperar (``ABORT``)."
+
+msgid "**START MODEM / STOP MODEM**"
+msgstr "**START MODEM / STOP MODEM**"
+
+msgid ""
+"Starts or stops the ``opennmsmodem`` process. STOP sends SIGINT so that the "
+"program releases the transmitter; if it has not exited after 10 seconds it "
+"is killed."
+msgstr ""
+"Inicia o detiene el proceso ``opennmsmodem``. STOP envía SIGINT para que el "
+"programa libere el transmisor; si no ha terminado a los 10 segundos, se lo "
+"mata."
+
+msgid ""
+"**13 · MONITOR** — the conversation. Colours: black text is a modem status "
+"line, **blue** lines starting with ``>`` are commands the GUI sent, **blue**"
+" ``TX`` lines are chat text you sent, **green** lines are link events "
+"(connected), **amber** lines are warnings (busy channel), and red is an "
+"error or a failure of the console itself. Received data is shown as text; "
+"binary data is summarised (``RX binary data, N B (not shown)``)."
+msgstr ""
+"**13 · MONITOR**: la conversación. Colores: el texto negro es una línea de "
+"estado del módem, las líneas **azules** que empiezan por ``>`` son comandos "
+"enviados por la GUI, las líneas **azules** ``TX`` son texto de chat que "
+"usted envió, las líneas **verdes** son eventos del enlace (conectado), las "
+"líneas **ámbar** son advertencias (canal ocupado) y el rojo es un error o un"
+" fallo de la propia consola. Los datos recibidos se muestran como texto; los"
+" datos binarios se resumen (``RX binary data, N B (not shown)``)."
+
+msgid ""
+"**14 · Chat entry** — type text and press SEND (or Enter) to put it on the "
+"data port; CLEAR empties the monitor. The text is queued for transmission "
+"and appears in the monitor as ``TX …`` when the modem accepts it. A chat "
+"message is at most 4096 bytes; a command containing CR, LF or NUL is never "
+"sent."
+msgstr ""
+"**14 · Entrada de chat**: escriba texto y pulse SEND (o Intro) para ponerlo "
+"en el puerto de datos; CLEAR vacía el monitor. El texto se encola para su "
+"transmisión y aparece en el monitor como ``TX …`` cuando el módem lo acepta."
+" Un mensaje de chat tiene como máximo 4096 bytes; un comando que contenga "
+"CR, LF o NUL nunca se envía."
+
+msgid ""
+"**15 · ENGINE LOG** — the raw output of the ``opennmsmodem`` process "
+"(receiver and transmitter trace, PTT lines). This is where start-up errors "
+"are explained."
+msgstr ""
+"**15 · ENGINE LOG**: la salida en bruto del proceso ``opennmsmodem`` (traza "
+"del receptor y del transmisor, líneas de PTT). Aquí se explican los errores "
+"de arranque."
+
+msgid "Right column and footer"
+msgstr "Columna derecha y pie"
+
+msgid ""
+"**16–18 · Live displays**: constellation, spectrum and bit-rate graph (see "
+":doc:`displays`)."
+msgstr ""
+"**16–18 · Visualizaciones en vivo**: constelación, espectro y gráfico de "
+"velocidad (véase :doc:`displays`)."
+
+msgid ""
+"**19 · Footer** — mode and bandwidth, my call, engine and host state, link "
+"state, and the bytes received (RX) and transmitted (TX) since the link was "
+"made."
+msgstr ""
+"**19 · Pie**: modo y ancho de banda, mi indicativo, estado del motor y del "
+"host, estado del enlace y los bytes recibidos (RX) y transmitidos (TX) desde"
+" que se hizo el enlace."
+
+msgid "FM layout"
+msgstr "Disposición en FM"
+
+msgid ""
+"The FM window has the same structure. The differences are the **MODE** field"
+" (narrow/wide) in place of the HF bandwidth, the **VIA** field becoming "
+"active, the CWID switch greyed out, and the title reading ``OPENNMSMODEM "
+"FM``:"
+msgstr ""
+"La ventana FM tiene la misma estructura. Las diferencias son el campo "
+"**MODE** (narrow/wide) en lugar del ancho de banda HF, el campo **VIA** que "
+"pasa a estar activo, el interruptor CWID desactivado y el título "
+"``OPENNMSMODEM FM``:"
+
+msgid "The console in FM mode, modem stopped."
+msgstr "La consola en modo FM, con el módem detenido."
+
+msgid ""
+"FM mode with the modem stopped. VIA is active, the CWID switch is greyed "
+"out, MODE offers narrow and wide."
+msgstr ""
+"Modo FM con el módem detenido. VIA está activo, el interruptor CWID está "
+"desactivado y MODE ofrece narrow y wide."

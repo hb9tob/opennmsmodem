@@ -1,0 +1,132 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Linux audio port"
+msgstr "Puerto de audio de Linux"
+
+msgid ""
+"The audio drivers of the program on Linux, written against the contract in "
+"``port/audio/opennmsmodem_port_audio.h``."
+msgstr ""
+"Los controladores de audio del programa en Linux, escritos contra el "
+"contrato de ``port/audio/opennmsmodem_port_audio.h``."
+
+msgid "File"
+msgstr "Archivo"
+
+msgid "Contents"
+msgstr "Contenido"
+
+msgid "``port_audio_linux.c``"
+msgstr ""
+
+msgid ""
+"Driver table (ALSA first, then PulseAudio), log hook, ``CLOCK_MONOTONIC`` "
+"clock and sleep"
+msgstr ""
+"Tabla de controladores (primero ALSA, luego PulseAudio), gancho de registro,"
+" reloj ``CLOCK_MONOTONIC`` y espera"
+
+msgid "``audio_alsa.c``"
+msgstr ""
+
+msgid "``audio_pulse.c``"
+msgstr ""
+
+msgid ""
+"Driver ``pulse``: PulseAudio and PipeWire (through ``pipewire-pulse``) with "
+"``PA_STREAM_DONT_MOVE``, device listing"
+msgstr ""
+"Controlador ``pulse``: PulseAudio y PipeWire (mediante ``pipewire-pulse``) "
+"con ``PA_STREAM_DONT_MOVE``, listado de dispositivos"
+
+msgid "``../common/recorder_wav.c``"
+msgstr ""
+
+msgid ""
+"``--record``: 3-channel WAV file written by a thread (shared with the other "
+"ports; the file is opened through the system port, which refuses links and "
+"uses mode 0600)"
+msgstr ""
+"``--record``: archivo WAV de 3 canales escrito por un hilo (compartido con "
+"los otros puertos; el archivo se abre a través del puerto de sistema, que "
+"rechaza enlaces y usa modo 0600)"
+
+msgid "``audio_linux.h``"
+msgstr ""
+
+msgid "Internal header shared by the files above"
+msgstr "Encabezado interno compartido por los archivos anteriores"
+
+msgid "``CMakeLists.txt``"
+msgstr ""
+
+msgid ""
+"Defines ``opennmsmodem_port_audio``; options ``OPENNMSMODEM_ALSA`` and "
+"``OPENNMSMODEM_PULSE``"
+msgstr ""
+"Define ``opennmsmodem_port_audio``; opciones ``OPENNMSMODEM_ALSA`` y "
+"``OPENNMSMODEM_PULSE``"
+
+msgid ""
+"Safety rules of the port (transmit audio never reaches a device nobody "
+"named):"
+msgstr ""
+"Reglas de seguridad del puerto (el audio de transmisión nunca llega a un "
+"dispositivo que nadie nombró):"
+
+msgid ""
+"ALSA with ``--radio``: the playback name must be a card reached through ALSA"
+" plugins; ``default``, sound servers (``pulse``, ``pipewire``, ``jack``), "
+"``sysdefault`` and bare ``hw`` / ``plughw`` / ``dmix`` / ``dshare`` without "
+"a card are refused."
+msgstr ""
+"ALSA con ``--radio``: el nombre de reproducción debe ser una tarjeta "
+"alcanzada mediante plugins de ALSA; se rechazan ``default``, los servidores "
+"de sonido (``pulse``, ``pipewire``, ``jack``), ``sysdefault`` y los ``hw`` /"
+" ``plughw`` / ``dmix`` / ``dshare`` sin tarjeta."
+
+msgid ""
+"PulseAudio / PipeWire: streams are not moved by the server, the default-"
+"device aliases (``@DEFAULT_SINK@`` and the like) and an empty name are "
+"refused, and playback needs ``--radio``."
+msgstr ""
+"PulseAudio / PipeWire: el servidor no mueve los flujos, se rechazan los "
+"alias del dispositivo por defecto (``@DEFAULT_SINK@`` y similares) y un "
+"nombre vacío, y la reproducción necesita ``--radio``."
+
+msgid "Without ``--radio`` only the ALSA null PCM is accepted as playback."
+msgstr "Sin ``--radio`` solo se acepta como reproducción el PCM null de ALSA."
+
+msgid ""
+"Build requirements: ``libasound2-dev`` (ALSA) and ``libpulse-dev`` "
+"(PulseAudio / PipeWire, optional)."
+msgstr ""
+"Requisitos de compilación: ``libasound2-dev`` (ALSA) y ``libpulse-dev`` "
+"(PulseAudio / PipeWire, opcional)."
+
+msgid ""
+"Driver ``alsa``: ALSA capture and playback at 48 kHz mono, xrun recovery, "
+"playback queue held at ``--tx-buffer-ms``, device listing (the PCM names of "
+"the ALSA configuration plus every device of every sound card)"
+msgstr ""
+"Controlador ``alsa``: captura y reproducción ALSA a 48 kHz mono, "
+"recuperación de xrun, cola de reproducción mantenida en ``--tx-buffer-ms``, "
+"listado de dispositivos (los nombres PCM de la configuración de ALSA más "
+"todos los dispositivos de cada tarjeta de sonido)"

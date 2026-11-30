@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="opennmsmodem">
+  <title>opennmsmodem</title>
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="#0b2a4a"/>
+  <path d="M14 64 H30 L38 36 L50 92 L62 28 L74 100 L86 44 L94 64 H114" fill="none" stroke="#4fc3f7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="64" r="52" fill="none" stroke="#ffb74d" stroke-width="2" stroke-dasharray="3 7" opacity="0.8"/>
+</svg>

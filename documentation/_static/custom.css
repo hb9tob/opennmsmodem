@@ -1,0 +1,40 @@
+/* Look of the opennmsmodem manual on top of the Breeze theme. */
+
+.welcome-title {
+  text-align: center;
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin: 0.4rem 0 0.2rem;
+}
+
+.welcome-tagline {
+  text-align: center;
+  font-size: 1.25rem;
+  margin: 0 0 0.6rem;
+}
+
+.welcome-summary {
+  text-align: center;
+  color: var(--color-foreground-secondary, #51657d);
+  margin: 0 auto 1.8rem;
+  max-width: 46rem;
+}
+
+/* Screenshots of the console and diagrams: a thin frame, never wider than the column. */
+img.screenshot,
+img.diagram {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid rgba(127, 127, 127, 0.35);
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+figure.align-default {
+  margin: 1.2rem 0;
+}
+
+figure.align-default figcaption {
+  font-size: 0.92rem;
+}

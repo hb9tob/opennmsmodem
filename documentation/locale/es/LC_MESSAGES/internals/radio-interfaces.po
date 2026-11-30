@@ -1,0 +1,172 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Radio interfaces and how to write your own"
+msgstr "Interfaces de radio y cómo escribir la suya"
+
+msgid ""
+"The program drives **exactly one radio interface**, chosen with ``--iface "
+"NAME`` (config file: ``iface = NAME``). The first registered one is the "
+"default. ``opennmsmodem --help`` lists the interfaces of the binary on its "
+"``--iface`` line."
+msgstr ""
+"El programa maneja **exactamente una interfaz de radio**, elegida con "
+"``--iface NAME`` (archivo de configuración: ``iface = NAME``). La primera "
+"registrada es la predeterminada. ``opennmsmodem --help`` lista las "
+"interfaces del binario en su línea ``--iface``."
+
+msgid "Interface"
+msgstr "Interfaz"
+
+msgid "Built in"
+msgstr "Incluida"
+
+msgid "Receive"
+msgstr "Recepción"
+
+msgid "Transmit"
+msgstr "Transmisión"
+
+msgid "Keying"
+msgstr "Activación"
+
+msgid "``audio``"
+msgstr ""
+
+msgid "always (this project)"
+msgstr "siempre (este proyecto)"
+
+msgid "``--capture`` (``--audio alsa``, ``pulse`` or ``null``)"
+msgstr ""
+
+msgid "``--playback``; without ``--radio`` only the ALSA ``null`` PCM"
+msgstr "``--playback``; sin ``--radio`` solo el PCM ``null`` de ALSA"
+
+msgid "VOX: ``--radio --ptt vox``"
+msgstr "VOX: ``--radio --ptt vox``"
+
+msgid "The interface API"
+msgstr "La API de interfaz"
+
+msgid ""
+"An interface is an ``opennmsmodem_iface`` (declared in "
+"``mainmodem/iface.h``) passed to ``opennmsmodem_app_main()``. The program:"
+msgstr ""
+"Una interfaz es una ``opennmsmodem_iface`` (declarada en "
+"``mainmodem/iface.h``) que se pasa a ``opennmsmodem_app_main()``. El "
+"programa:"
+
+msgid "allocates one **state block** per interface for its parsed options;"
+msgstr ""
+"reserva un **bloque de estado** por interfaz para sus opciones analizadas;"
+
+msgid ""
+"routes the interface’s own options (listed in ``options``) to ``take()``;"
+msgstr ""
+"encamina las opciones propias de la interfaz (listadas en ``options``) a "
+"``take()``;"
+
+msgid ""
+"after the shared checks, calls ``check_idle()`` of every interface that is "
+"**not** selected (to refuse their options) and ``check()`` of the selected "
+"one;"
+msgstr ""
+"tras las comprobaciones compartidas, llama a ``check_idle()`` de cada "
+"interfaz que **no** está seleccionada (para rechazar sus opciones) y a "
+"``check()`` de la seleccionada;"
+
+msgid "calls ``open()``, which fills an ``opennmsmodem_iface_link``:"
+msgstr "llama a ``open()``, que rellena una ``opennmsmodem_iface_link``:"
+
+msgid "Field"
+msgstr "Campo"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "``src``, ``sink``"
+msgstr ""
+
+msgid ""
+"The receive source and the transmit sink "
+"(``port/audio/opennmsmodem_port_audio.h``); the program owns and frees them"
+msgstr ""
+"La fuente de recepción y el sumidero de transmisión "
+"(``port/audio/opennmsmodem_port_audio.h``); el programa los posee y los "
+"libera"
+
+msgid "``stream_keyed``"
+msgstr ""
+
+msgid ""
+"The transmitter is keyed by the sample stream: keying follows the air time "
+"of the station, and the PTT tail applies"
+msgstr ""
+"El transmisor se activa por el flujo de muestras: la activación sigue el "
+"tiempo en el aire de la estación, y se aplica la cola de PTT"
+
+msgid "``tx_latency``"
+msgstr ""
+
+msgid ""
+"A measured transmit-path latency in samples, or −1 for the model (capture "
+"lag + sink latency)"
+msgstr ""
+"Una latencia medida de la ruta de transmisión en muestras, o −1 para el "
+"modelo (retardo de captura + latencia del sumidero)"
+
+msgid "``rx_name``, ``tx_name``, ``tx_desc``"
+msgstr ""
+
+msgid ""
+"Names for the start-up line (``... null -> name``) and the radio-mode line"
+msgstr ""
+"Nombres para la línea de arranque (``... null -> name``) y la línea del modo"
+" radio"
+
+msgid ""
+"A stream-keyed sink can fill optional operations: ``set_drive`` (follow "
+"``DRIVELEVEL`` / ``TUNE`` changes) and ``timing`` (receive guard after a "
+"burst, gap before the next one). An interface may also provide:"
+msgstr ""
+"Un sumidero activado por flujo puede rellenar operaciones opcionales: "
+"``set_drive`` (sigue los cambios de ``DRIVELEVEL`` / ``TUNE``) y ``timing`` "
+"(guarda de recepción tras una ráfaga, intervalo antes de la siguiente). Una "
+"interfaz también puede proporcionar:"
+
+msgid "``action()`` — runs *instead of* the modem;"
+msgstr "``action()``: se ejecuta *en lugar del* módem;"
+
+msgid ""
+"``opennmsmodem_app_set_release()`` — names a release tool; a release helper "
+"runs it when the signal handlers ask for it and normal shutdown cannot run."
+msgstr ""
+"``opennmsmodem_app_set_release()``: nombra una herramienta de liberación; un"
+" ayudante de liberación la ejecuta cuando los manejadores de señales lo "
+"piden y el apagado normal no puede ejecutarse."
+
+msgid "A minimal program with two interfaces"
+msgstr "Un programa mínimo con dos interfaces"
+
+msgid ""
+"``mainmodem/iface_audio.c`` is the simplest complete interface — start "
+"reading there."
+msgstr ""
+"``mainmodem/iface_audio.c`` es la interfaz completa más simple: empiece a "
+"leer por ahí."

@@ -1,0 +1,77 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Legal, license and origin"
+msgstr "Aspectos legales, licencia y origen"
+
+msgid "License"
+msgstr "Licencia"
+
+msgid ""
+"opennmsmodem is released under the **MIT License**; the full text is in "
+"``LICENSE.md``. The program comes **without any warranty**, to the extent "
+"permitted by applicable law."
+msgstr ""
+"opennmsmodem se publica bajo la **licencia MIT**; el texto completo está en "
+"``LICENSE.md``. El programa se entrega **sin ninguna garantía**, en la "
+"medida permitida por la ley aplicable."
+
+msgid "Origin"
+msgstr "Origen"
+
+msgid ""
+"The code is based on **xara**, written by **x0rro** (2026). The original "
+"repository and its author no longer exist; they are credited here out of "
+"respect for the original author. xara is released under the MIT License too, "
+"and its copyright notice is kept in ``LICENSE.md``."
+msgstr ""
+"El código se basa en **xara**, escrito por **x0rro** (2026). El repositorio "
+"original y su autor ya no existen; se los acredita aquí por respeto al autor"
+" original. xara también se publica bajo la licencia MIT, y su aviso de "
+"copyright se conserva en ``LICENSE.md``."
+
+msgid "Trademarks and independence"
+msgstr "Marcas e independencia"
+
+msgid ""
+"“VARA” is the name of a protocol and software by its respective author. "
+"opennmsmodem is not affiliated with or endorsed by it and contains no code "
+"from it; the name is used only to say what opennmsmodem is compatible with."
+msgstr ""
+"«VARA» es el nombre de un protocolo y de un software de su respectivo autor."
+" opennmsmodem no está afiliado ni avalado por él y no contiene código suyo; "
+"el nombre se usa solo para indicar con qué es compatible opennmsmodem."
+
+msgid "Responsible use"
+msgstr "Uso responsable"
+
+msgid ""
+"Radio transmission is regulated. You are responsible for operating within "
+"your licence privileges, band plans, power limits, and station-"
+"identification rules. The CW identification and call-sign features of the "
+"modem are tools — they do not make a transmission legal by themselves."
+msgstr ""
+"La transmisión de radio está regulada. Usted es responsable de operar dentro"
+" de los privilegios de su licencia, los planes de banda, los límites de "
+"potencia y las reglas de identificación de estación. Las funciones de "
+"identificación CW e indicativo del módem son herramientas: por sí solas no "
+"hacen legal una transmisión."
+
+msgid "**73 and happy digital modes!** 📻"
+msgstr "**¡73 y felices modos digitales!** 📻"

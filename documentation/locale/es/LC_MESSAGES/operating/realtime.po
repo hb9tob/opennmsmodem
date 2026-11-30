@@ -1,0 +1,117 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Real-time tuning for the Raspberry Pi"
+msgstr "Ajuste de tiempo real para la Raspberry Pi"
+
+msgid ""
+"The modem’s audio loop works in 10 ms blocks. If it misses its deadline, "
+"audio underruns cause dropped frames. On a Pi:"
+msgstr ""
+"El bucle de audio del módem trabaja en bloques de 10 ms. Si no cumple su "
+"plazo, los vaciados de audio hacen perder tramas. En una Pi:"
+
+msgid "Technique"
+msgstr "Técnica"
+
+msgid "What it does"
+msgstr "Qué hace"
+
+msgid "``--rt-priority N``"
+msgstr ""
+
+msgid ""
+"Runs the audio loop as ``SCHED_FIFO`` (needs root or the right rlimits). "
+"Also activates ``mlockall()``"
+msgstr ""
+"Ejecuta el bucle de audio como ``SCHED_FIFO`` (necesita root o los rlimits "
+"adecuados). También activa ``mlockall()``"
+
+msgid "``--cpu N``"
+msgstr ""
+
+msgid "Pins the audio loop to one CPU, so the scheduler never moves it"
+msgstr ""
+"Fija el bucle de audio a una CPU, de modo que el planificador nunca lo mueva"
+
+msgid "Fixed-point turbo kernel"
+msgstr "Núcleo turbo de punto fijo"
+
+msgid ""
+"16-bit saturating lanes with NEON / SIMD32 — the heart of the decode speed"
+msgstr ""
+"Carriles saturantes de 16 bits con NEON / SIMD32: el corazón de la velocidad"
+" de decodificación"
+
+msgid "Bounded thread stacks"
+msgstr "Pilas de hilos acotadas"
+
+msgid ""
+"Because ``mlockall`` locks the whole stack of every thread, opennmsmodem "
+"creates threads with small, explicit stacks (the 8 MB default is too much on"
+" a Pi Zero or Pi 1)"
+msgstr ""
+"Como ``mlockall`` bloquea toda la pila de cada hilo, opennmsmodem crea hilos"
+" con pilas pequeñas y explícitas (los 8 MB por defecto son demasiado en una "
+"Pi Zero o Pi 1)"
+
+msgid "Asynchronous logger"
+msgstr "Registrador asíncrono"
+
+msgid ""
+"Log lines go to a queue and a logger thread; the audio loop never waits on a"
+" terminal, pipe or disk. If the queue is full, lines are dropped and the "
+"drop count is reported later"
+msgstr ""
+"Las líneas de registro van a una cola y a un hilo de registro; el bucle de "
+"audio nunca espera a un terminal, una tubería o un disco. Si la cola se "
+"llena, se descartan líneas y el recuento de descartes se informa más tarde"
+
+msgid "Worker pool"
+msgstr "Grupo de trabajadores"
+
+msgid ""
+"The DSP can use a worker pool for parallel decode (tested with and without "
+"threads)"
+msgstr ""
+"El DSP puede usar un grupo de trabajadores para la decodificación en "
+"paralelo (probado con y sin hilos)"
+
+msgid "Tips:"
+msgstr "Consejos:"
+
+msgid ""
+"Use a **USB sound card** with a good clock rather than the Pi’s analog "
+"output."
+msgstr ""
+"Use una **tarjeta de sonido USB** con buen reloj en lugar de la salida "
+"analógica de la Pi."
+
+msgid "Use **ALSA** (``plughw:``) directly on a headless Pi."
+msgstr "Use **ALSA** (``plughw:``) directamente en una Pi sin pantalla."
+
+msgid "Stop unrelated services (desktop, indexers) on a Pi Zero."
+msgstr ""
+"Detenga los servicios que no hagan falta (escritorio, indexadores) en una Pi"
+" Zero."
+
+msgid "Keep the SD card healthy and log to a size-limited file (``--log``)."
+msgstr ""
+"Mantenga sana la tarjeta SD y registre en un archivo de tamaño limitado "
+"(``--log``)."

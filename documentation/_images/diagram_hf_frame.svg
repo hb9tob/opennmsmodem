@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" role="img" aria-labelledby="t d">
+<title id="t">HF data frame layout</title><desc id="d">An HF data frame of N bytes: user data, terminator 0x14, marker byte, zero padding, optional offer byte, control byte and CRC-16. The payload room is N minus 3, or minus 4 with an offer byte.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0b2a4a"/></marker></defs>
+<rect width="1000" height="210" rx="12" fill="#f7f9fc" stroke="#d5dde8"/>
+<rect x="70" y="84" width="250" height="64" rx="4" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="195.0" y="121" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">user data</text>
+<rect x="320" y="84" width="90" height="64" rx="4" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="365.0" y="112" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">0x14</text>
+<text x="365.0" y="132" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">terminator</text>
+<rect x="410" y="84" width="90" height="64" rx="4" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="455.0" y="112" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">marker</text>
+<text x="455.0" y="132" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">byte</text>
+<rect x="500" y="84" width="130" height="64" rx="4" fill="#e3f2fd" stroke="#1e5a8e" stroke-width="1.6"/>
+<text x="565.0" y="112" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">0x00 … 0x00</text>
+<text x="565.0" y="132" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">padding</text>
+<rect x="630" y="84" width="110" height="64" rx="4" fill="#fff8e1" stroke="#d9840b" stroke-width="1.6"/>
+<text x="685.0" y="112" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">offer byte</text>
+<text x="685.0" y="132" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">optional</text>
+<rect x="740" y="84" width="90" height="64" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="785.0" y="112" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">control</text>
+<text x="785.0" y="132" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">byte</text>
+<rect x="830" y="84" width="100" height="64" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="880.0" y="112" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">CRC-16</text>
+<text x="880.0" y="132" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#51657d">2 bytes</text>
+<path d="M70 74 V62 H740 V74" fill="none" stroke="#0b2a4a" stroke-width="2"/>
+<text x="405.0" y="52" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0b2a4a">payload room: N − 3  (N − 4 with a trailing offer byte)</text>
+<path d="M70 158 V170 H930 V158" fill="none" stroke="#51657d" stroke-width="1.6"/>
+<text x="500.0" y="190" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#51657d">frame of N bytes</text>
+<text x="70" y="24" font-family="'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#51657d" font-style="italic">Without a terminator when the payload fills the whole room (the “full” flag of the control byte says so).</text>
+</svg>

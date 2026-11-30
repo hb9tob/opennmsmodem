@@ -1,0 +1,135 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 19:11-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Running"
+msgstr "Ejecución"
+
+msgid "Examples"
+msgstr "Ejemplos"
+
+msgid ""
+"``opennmsmodem --help`` prints every option; ``opennmsmodem --version`` "
+"prints the version."
+msgstr ""
+"``opennmsmodem --help`` imprime todas las opciones; ``opennmsmodem "
+"--version`` imprime la versión."
+
+msgid "Exit status"
+msgstr "Estado de salida"
+
+msgid "Code"
+msgstr "Código"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "``0``"
+msgstr ""
+
+msgid "Normal exit"
+msgstr "Salida normal"
+
+msgid "``1``"
+msgstr ""
+
+msgid "Runtime error (for example, an audio device that failed)"
+msgstr "Error de ejecución (por ejemplo, falló un dispositivo de audio)"
+
+msgid "``2``"
+msgstr ""
+
+msgid "Invalid options or configuration"
+msgstr "Opciones o configuración no válidas"
+
+msgid "``130``"
+msgstr ""
+
+msgid "Stopped by a signal"
+msgstr "Detenido por una señal"
+
+msgid "Start-up validation (exit status 2)"
+msgstr "Validación de arranque (estado de salida 2)"
+
+msgid ""
+"opennmsmodem refuses unsafe or contradictory combinations instead of "
+"guessing:"
+msgstr ""
+"opennmsmodem rechaza combinaciones inseguras o contradictorias en lugar de "
+"adivinar:"
+
+msgid "``--capture`` and ``--playback`` are required unless ``--audio null``."
+msgstr ""
+"``--capture`` y ``--playback`` son obligatorios salvo con ``--audio null``."
+
+msgid ""
+"``--audio null`` cannot transmit (``--radio`` with the null backend is "
+"refused)."
+msgstr ""
+"``--audio null`` no puede transmitir (``--radio`` con el backend null se "
+"rechaza)."
+
+msgid ""
+"Without ``--radio``, the only playback accepted is the ALSA ``null`` PCM — "
+"**a receive-only setup can never key a radio by accident**."
+msgstr ""
+"Sin ``--radio``, la única reproducción aceptada es el PCM ``null`` de ALSA: "
+"**una instalación solo de recepción nunca puede activar una radio por "
+"accidente**."
+
+msgid "``--drive-db`` below −30 is refused."
+msgstr "Se rechaza ``--drive-db`` por debajo de −30."
+
+msgid ""
+"An empty ``--addr`` is refused. A non-loopback ``--addr`` (anything other "
+"than ``127.0.0.1`` or ``::1``) is refused unless ``--allow-remote-"
+"unauthenticated`` is given."
+msgstr ""
+"Se rechaza un ``--addr`` vacío. Se rechaza un ``--addr`` que no sea de "
+"loopback (cualquiera distinto de ``127.0.0.1`` o ``::1``) salvo que se "
+"indique ``--allow-remote-unauthenticated``."
+
+msgid ""
+"``--hf`` and ``--fm`` for a modem the program was built without (see "
+":ref:`readme-53-cmake-options`)."
+msgstr ""
+"``--hf`` y ``--fm`` para un módem con el que se compiló el programa sin él "
+"(véase :ref:`readme-53-cmake-options`)."
+
+msgid ""
+"An ``--emulate-version`` that is not a version ``A.B.C`` from the earliest "
+"one of the mode on (``4.9.0`` on HF, ``4.4.0`` on FM) is refused."
+msgstr ""
+"Se rechaza un ``--emulate-version`` que no sea una versión ``A.B.C`` desde "
+"la más antigua del modo (``4.9.0`` en HF, ``4.4.0`` en FM)."
+
+msgid ""
+"An unknown ``--iface`` is refused with a message listing the interfaces "
+"built in."
+msgstr ""
+"Se rechaza un ``--iface`` desconocido con un mensaje que lista las "
+"interfaces incluidas."
+
+msgid ""
+"``--radio`` needs ``--ptt vox`` (or a PTT line driver: ``--ptt rts``, "
+"``dtr``, ``cm108``, ``gpio``, ``rigctld`` or ``mock``); ``--ptt`` needs "
+"``--radio``."
+msgstr ""
+"``--radio`` necesita ``--ptt vox`` (o un controlador de línea PTT: ``--ptt "
+"rts``, ``dtr``, ``cm108``, ``gpio``, ``rigctld`` o ``mock``); ``--ptt`` "
+"necesita ``--radio``."

@@ -1,0 +1,35 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Running as a service (systemd)"
+msgstr "Ejecución como servicio (systemd)"
+
+msgid ""
+"A starting point for a headless Raspberry Pi (adapt user, device names and "
+"paths):"
+msgstr ""
+"Un punto de partida para una Raspberry Pi sin pantalla (adapte usuario, "
+"nombres de dispositivo y rutas):"
+
+msgid ""
+"``LimitRTPRIO`` and ``LimitMEMLOCK`` let a non-root user use ``--rt-"
+"priority`` (which also uses ``mlockall``)."
+msgstr ""
+"``LimitRTPRIO`` y ``LimitMEMLOCK`` permiten a un usuario que no es root usar"
+" ``--rt-priority`` (que también usa ``mlockall``)."

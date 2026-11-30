@@ -1,0 +1,120 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Example audio port"
+msgstr "Puerto de audio de ejemplo"
+
+msgid ""
+"A complete port of the contract in ``port/audio/opennmsmodem_port_audio.h`` "
+"that needs no hardware and no operating system API beyond C11 "
+"(``<threads.h>``, ``timespec_get``). It is meant to be copied when starting "
+"a port for another architecture, hardware or operating system, and it builds"
+" and runs as it is."
+msgstr ""
+"Un puerto completo del contrato de ``port/audio/opennmsmodem_port_audio.h`` "
+"que no necesita hardware ni más API de sistema operativo que C11 "
+"(``<threads.h>``, ``timespec_get``). Está pensado para copiarlo al empezar "
+"un puerto para otra arquitectura, hardware o sistema operativo, y se compila"
+" y ejecuta tal cual."
+
+msgid ""
+"It offers one driver, ``loop``: the transmit samples are stored in a ring "
+"buffer and come back as the receive samples."
+msgstr ""
+"Ofrece un controlador, ``loop``: las muestras de transmisión se guardan en "
+"un búfer circular y vuelven como muestras de recepción."
+
+msgid ""
+"Callsigns are passed by the command line; none is stored in the sources."
+msgstr ""
+"Los indicativos se pasan por la línea de comandos; no se guarda ninguno en "
+"las fuentes."
+
+msgid "Part of ``port_audio_example.c``"
+msgstr "Parte de ``port_audio_example.c``"
+
+msgid "What it shows"
+msgstr "Qué muestra"
+
+msgid "``opennmsmodem_port_audio_init()``"
+msgstr ""
+
+msgid "Keeping the host table (log)"
+msgstr "Conservar la tabla del host (registro)"
+
+msgid "``opennmsmodem_port_audio_clock_ns()``, ``_sleep_until_ns()``"
+msgstr ""
+
+msgid ""
+"The monotonic clock and the sleep; replace with a timer or an RTOS tick"
+msgstr ""
+"El reloj monótono y la espera; sustitúyalos por un temporizador o un tick de"
+" RTOS"
+
+msgid "``ring_put()``, ``ring_get()``"
+msgstr ""
+
+msgid ""
+"Static storage and a ring buffer: where a DMA or interrupt handler moves "
+"samples"
+msgstr ""
+"Almacenamiento estático y un búfer circular: donde un manejador de DMA o de "
+"interrupción mueve las muestras"
+
+msgid "``loop_read()``"
+msgstr ""
+
+msgid ""
+"A source that paces the loop and fills a block; silence when nothing arrived"
+msgstr ""
+"Una fuente que marca el ritmo del bucle y llena un bloque; silencio cuando "
+"no llegó nada"
+
+msgid "``loop_write()``"
+msgstr ""
+
+msgid ""
+"A sink that takes a block; the ``keyed`` flag; conversion with "
+"``opennmsmodem_audio_quantize()``"
+msgstr ""
+"Un sumidero que toma un bloque; el indicador ``keyed``; conversión con "
+"``opennmsmodem_audio_quantize()``"
+
+msgid "``loop_open()``, ``loop_list()``"
+msgstr ""
+
+msgid "A driver: name checks, the ``radio`` check, one open instance, listing"
+msgstr ""
+"Un controlador: comprobaciones de nombre, la comprobación ``radio``, una "
+"única instancia abierta, listado"
+
+msgid "``opennmsmodem_recorder_*()``"
+msgstr ""
+
+msgid "The stub of a platform without a file system"
+msgstr "El sustituto de una plataforma sin sistema de archivos"
+
+msgid ""
+"Lines marked ``PORT:`` in the source are the places that talk to the "
+"hardware in a real port. See :doc:`../README.md </internals/ports/audio>` "
+"for the list of steps."
+msgstr ""
+"Las líneas marcadas con ``PORT:`` en el código fuente son los lugares que "
+"hablan con el hardware en un puerto real. Véase :doc:`../README.md "
+"</internals/ports/audio>` para la lista de pasos."

@@ -1,0 +1,279 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Linux PTT port"
+msgstr "Puerto PTT de Linux"
+
+msgid ""
+"The drivers that key a transmitter on Linux, written against the contract in"
+" ``port/ptt/opennmsmodem_port_ptt.h``. They need only the kernel headers and"
+" the C library."
+msgstr ""
+"Los controladores que activan un transmisor en Linux, escritos contra el "
+"contrato de ``port/ptt/opennmsmodem_port_ptt.h``. Solo necesitan las "
+"cabeceras del núcleo y la biblioteca C."
+
+msgid "Driver"
+msgstr "Controlador"
+
+msgid "``--ptt`` value"
+msgstr "Valor de ``--ptt``"
+
+msgid "How it keys"
+msgstr "Cómo activa"
+
+msgid "``rts``"
+msgstr "``rts``"
+
+msgid "``rts:DEVICE[:inv]``"
+msgstr "``rts:DEVICE[:inv]``"
+
+msgid "Raises the RTS line of the serial port (``TIOCMBIS``); DTR is held low"
+msgstr ""
+"Sube la línea RTS del puerto serie (``TIOCMBIS``); DTR se mantiene baja"
+
+msgid "``dtr``"
+msgstr "``dtr``"
+
+msgid "``dtr:DEVICE[:inv]``"
+msgstr "``dtr:DEVICE[:inv]``"
+
+msgid "Raises the DTR line of the serial port; RTS is held low"
+msgstr "Sube la línea DTR del puerto serie; RTS se mantiene baja"
+
+msgid "``cm108``"
+msgstr "``cm108``"
+
+msgid "``cm108:DEVICE[:GPIO]`` or ``cm108:VID:PID[:GPIO]``"
+msgstr "``cm108:DEVICE[:GPIO]`` or ``cm108:VID:PID[:GPIO]``"
+
+msgid ""
+"Writes the HID output report that drives a GPIO pin of a CM108, CM109 or "
+"CM119 USB sound chip"
+msgstr ""
+"Escribe el informe de salida HID que maneja un pin GPIO de un chip de sonido"
+" USB CM108, CM109 o CM119"
+
+msgid "``gpio``"
+msgstr "``gpio``"
+
+msgid "``gpio:CHIP:LINE[:inv]``"
+msgstr "``gpio:CHIP:LINE[:inv]``"
+
+msgid "Sets a line of a GPIO chip through the GPIO character device"
+msgstr ""
+"Fija una línea de un chip GPIO mediante el dispositivo de caracteres GPIO"
+
+msgid "``rigctld``"
+msgstr "``rigctld``"
+
+msgid "``rigctld[:HOST:PORT]``"
+msgstr "``rigctld[:HOST:PORT]``"
+
+msgid ""
+"Sends ``T 1`` and ``T 0`` to Hamlib’s ``rigctld`` over TCP (default "
+"``127.0.0.1:4532``)"
+msgstr ""
+"Envía ``T 1`` y ``T 0`` al ``rigctld`` de Hamlib por TCP (por defecto "
+"``127.0.0.1:4532``)"
+
+msgid "Serial lines (``rts``, ``dtr``)"
+msgstr "Líneas serie (``rts``, ``dtr``)"
+
+msgid ""
+"The port is opened 8N1 without flow control (``CRTSCTS`` off) so that the "
+"lines belong to the program, and with ``HUPCL``, so the kernel drops them "
+"when the program ends, also after a crash."
+msgstr ""
+"El puerto se abre 8N1 sin control de flujo (``CRTSCTS`` desactivado) para "
+"que las líneas pertenezcan al programa, y con ``HUPCL``, de modo que el "
+"núcleo las baja al terminar el programa, también tras un fallo grave."
+
+msgid ""
+"The line named by the driver is high while the transmitter is keyed; the "
+"other line is held low for the whole time. ``:inv`` inverts the keyed line "
+"(active low). Use a name under ``/dev/serial/by-id/`` so that the setting "
+"survives a change of ``ttyUSB`` numbers."
+msgstr ""
+"La línea que nombra el controlador está alta mientras el transmisor está "
+"activado; la otra línea se mantiene baja todo el tiempo. ``:inv`` invierte "
+"la línea activa (activa en bajo). Use un nombre de ``/dev/serial/by-id/`` "
+"para que el ajuste sobreviva a un cambio de los números ``ttyUSB``."
+
+msgid ""
+"Opening a serial port raises RTS and DTR for a few milliseconds before the "
+"program can lower them: on an interface that keys the radio from them, start"
+" the program before the radio is connected to the interface, or with the "
+"radio in receive."
+msgstr ""
+"Al abrir un puerto serie se suben RTS y DTR unos milisegundos antes de que "
+"el programa pueda bajarlas: en una interfaz que activa la radio con ellas, "
+"arranque el programa antes de conectar la radio a la interfaz, o con la "
+"radio en recepción."
+
+msgid ""
+"The user must be allowed to open the device (group ``dialout`` on Debian and"
+" Ubuntu, ``uucp`` on Arch)."
+msgstr ""
+"El usuario debe poder abrir el dispositivo (grupo ``dialout`` en Debian y "
+"Ubuntu, ``uucp`` en Arch)."
+
+msgid "CM108 (``cm108``)"
+msgstr "CM108 (``cm108``)"
+
+msgid ""
+"Many USB radio interfaces use a C-Media chip whose GPIO pins are driven with"
+" a five-byte HID output report (``00 00 LEVEL DIRECTION 00``). ``GPIO`` is 1"
+" to 4 (default 3); the pin is high while the transmitter is keyed."
+msgstr ""
+"Muchas interfaces de radio USB usan un chip C-Media cuyos pines GPIO se "
+"manejan con un informe de salida HID de cinco bytes (``00 00 NIVEL DIRECCIÓN"
+" 00``). ``GPIO`` es de 1 a 4 (por defecto 3); el pin está alto mientras el "
+"transmisor está activado."
+
+msgid ""
+"``VID:PID`` are the USB ids in hexadecimal (``lsusb`` shows them). The "
+"hidraw node is found in ``/sys/class/hidraw``, so the setting survives a "
+"change of the node number. When several devices have the same id the driver "
+"refuses and asks for the node."
+msgstr ""
+"``VID:PID`` son los ids USB en hexadecimal (los muestra ``lsusb``). El nodo "
+"hidraw se busca en ``/sys/class/hidraw``, así que el ajuste sobrevive a un "
+"cambio del número de nodo. Si varios dispositivos tienen el mismo id, el "
+"controlador se niega y pide el nodo."
+
+#, python-brace-format
+msgid ""
+"The node must be writable by the user, with a udev rule such as "
+"``SUBSYSTEM==\"hidraw\", ATTRS{idVendor}==\"0d8c\", "
+"ATTRS{idProduct}==\"013c\", MODE=\"0660\", GROUP=\"plugdev\"``."
+msgstr ""
+"El usuario debe poder escribir en el nodo, con una regla udev como "
+"``SUBSYSTEM==\"hidraw\", ATTRS{idVendor}==\"0d8c\", "
+"ATTRS{idProduct}==\"013c\", MODE=\"0660\", GROUP=\"plugdev\"``."
+
+msgid ""
+"The pin keeps its level when the program ends abnormally: see :doc:`PTT port"
+" <ptt>`."
+msgstr ""
+"El pin conserva su nivel cuando el programa termina de forma anómala: véase "
+":doc:`puerto PTT <ptt>`."
+
+msgid "GPIO character device (``gpio``)"
+msgstr "Dispositivo de caracteres GPIO (``gpio``)"
+
+msgid ""
+"``CHIP`` is ``gpiochip0``, ``/dev/gpiochip0`` or the number ``0``; ``LINE`` "
+"is the offset inside the chip. On a Raspberry Pi 5 the pins are on "
+"``gpiochip4``. The line is requested as an output for the life of the "
+"program and given back to the kernel when it ends."
+msgstr ""
+"``CHIP`` es ``gpiochip0``, ``/dev/gpiochip0`` o el número ``0``; ``LINE`` es"
+" el desplazamiento dentro del chip. En una Raspberry Pi 5 los pines están en"
+" ``gpiochip4``. La línea se solicita como salida mientras dure el programa y"
+" se devuelve al núcleo cuando termina."
+
+msgid ""
+"The user must be allowed to open the chip (group ``gpio`` on Raspberry Pi "
+"OS)."
+msgstr ""
+"El usuario debe poder abrir el chip (grupo ``gpio`` en Raspberry Pi OS)."
+
+msgid ""
+"The driver is built when the kernel headers provide ``<linux/gpio.h>``."
+msgstr ""
+"El controlador se compila cuando las cabeceras del núcleo ofrecen "
+"``<linux/gpio.h>``."
+
+msgid "rigctld (``rigctld``)"
+msgstr "rigctld (``rigctld``)"
+
+msgid ""
+"``rigctld`` (Hamlib) owns the CAT connection and the radio model: start it "
+"as usual (``rigctld -m MODEL -r DEVICE``), then use this driver to key the "
+"radio through it. The driver sends ``T 1`` to key and ``T 0`` to release and"
+" expects ``RPRT 0``."
+msgstr ""
+"``rigctld`` (Hamlib) posee la conexión CAT y el modelo de radio: arránquelo "
+"como de costumbre (``rigctld -m MODELO -r DISPOSITIVO``) y use este "
+"controlador para activar la radio a través de él. El controlador envía ``T "
+"1`` para activar y ``T 0`` para liberar, y espera ``RPRT 0``."
+
+msgid ""
+"The audio loop never waits long: the connection is made within 500 ms, an "
+"answer is waited for 300 ms, and after a failure the driver reconnects at "
+"most once a second, failing at once in between."
+msgstr ""
+"El bucle de audio nunca espera mucho: la conexión se hace en 500 ms, se "
+"espera una respuesta 300 ms y, tras un fallo, el controlador se reconecta "
+"como máximo una vez por segundo, fallando de inmediato entre medias."
+
+msgid ""
+"rigctld keeps the last command when this program disappears: see :doc:`PTT "
+"port <ptt>`."
+msgstr ""
+"rigctld mantiene la última orden cuando este programa desaparece: véase "
+":doc:`puerto PTT <ptt>`."
+
+msgid "File"
+msgstr "Archivo"
+
+msgid "Contents"
+msgstr "Contenido"
+
+msgid "``port_ptt_linux.c``"
+msgstr "``port_ptt_linux.c``"
+
+msgid "The table of drivers"
+msgstr "La tabla de controladores"
+
+msgid "``ptt_serial_linux.c``"
+msgstr "``ptt_serial_linux.c``"
+
+msgid "``rts`` and ``dtr``"
+msgstr "``rts`` y ``dtr``"
+
+msgid "``ptt_cm108_linux.c``"
+msgstr "``ptt_cm108_linux.c``"
+
+msgid "``ptt_gpio_linux.c``"
+msgstr "``ptt_gpio_linux.c``"
+
+msgid "``ptt_rigctld_linux.c``"
+msgstr "``ptt_rigctld_linux.c``"
+
+msgid "``ptt_linux.h``"
+msgstr "``ptt_linux.h``"
+
+msgid "The entries of the drivers, shared by the files of the port"
+msgstr ""
+"Las entradas de los controladores, compartidas por los archivos del puerto"
+
+msgid ""
+"``t_ptt_port`` checks the grammar of every driver, the bytes of the CM108 "
+"report (against a FIFO), the commands and answers of ``rigctld`` (against a "
+"server inside the test) and the refusal of a device that is not a serial "
+"port. It cannot drive a real serial line or a GPIO chip: those need the "
+"hardware."
+msgstr ""
+"``t_ptt_port`` comprueba la gramática de cada controlador, los bytes del "
+"informe CM108 (contra una FIFO), las órdenes y respuestas de ``rigctld`` "
+"(contra un servidor dentro de la prueba) y el rechazo de un dispositivo que "
+"no es un puerto serie. No puede manejar una línea serie ni un chip GPIO "
+"reales: eso requiere el hardware."

@@ -1,0 +1,523 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-24 19:11-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "The settings dialog"
+msgstr "El diálogo de ajustes"
+
+msgid ""
+"Open it with :menuselection:`Modem --> Settings…`. It is one scrolling page "
+"of fields; **Save** at the bottom checks every value and writes the settings"
+" file, **Cancel** discards the changes. If any value is invalid the dialog "
+"shows which one and **nothing** is saved. The settings of HF and FM that "
+"appear in the main window (call sign, bandwidth, switches, drive) are saved "
+"when you change them; the dialog holds the technical settings."
+msgstr ""
+"Ábralo con :menuselection:`Modem --> Settings…`. Es una página con "
+"desplazamiento y campos; **Save** al pie comprueba cada valor y escribe el "
+"archivo de ajustes, **Cancel** descarta los cambios. Si algún valor no es "
+"válido el diálogo indica cuál y **no** se guarda nada. Los ajustes de HF y "
+"FM que aparecen en la ventana principal (indicativo, ancho de banda, "
+"interruptores, excitación) se guardan al cambiarlos; el diálogo contiene los"
+" ajustes técnicos."
+
+msgid "The whole settings dialog."
+msgstr "El diálogo de ajustes completo."
+
+msgid ""
+"The whole settings dialog (default values; the paths are examples). The next"
+" sections go through it block by block."
+msgstr ""
+"El diálogo de ajustes completo (valores por defecto; las rutas son "
+"ejemplos). Las secciones siguientes lo recorren bloque por bloque."
+
+msgid "Program"
+msgstr "Programa"
+
+msgid "Program block of the settings dialog."
+msgstr "Bloque Programa del diálogo de ajustes."
+
+msgid "Field"
+msgstr "Campo"
+
+msgid "Option"
+msgstr "Opción"
+
+msgid "Meaning"
+msgstr "Significado"
+
+msgid "**opennmsmodem path**"
+msgstr "**opennmsmodem path**"
+
+msgid "—"
+msgstr ""
+
+msgid ""
+"The program to start. **Browse** opens a file chooser. Empty means \"search "
+"automatically\" (``PATH``, then ``../build``). The line *Found "
+"automatically* shows what the search finds. A path that differs from the one"
+" confirmed last time asks for confirmation when the modem starts."
+msgstr ""
+"El programa que se inicia. **Browse** abre un selector de archivos. Vacío "
+"significa «buscar automáticamente» (``PATH`` y luego ``../build``). La línea"
+" *Found automatically* muestra lo que encuentra la búsqueda. Una ruta "
+"distinta de la confirmada la última vez pide confirmación cuando el módem "
+"arranca."
+
+msgid "**Start modem with GUI**"
+msgstr "**Start modem with GUI**"
+
+msgid "Starts the modem as soon as the window opens."
+msgstr "Inicia el módem en cuanto se abre la ventana."
+
+msgid "**Quiet console**"
+msgstr "**Quiet console**"
+
+msgid "``--quiet``"
+msgstr ""
+
+msgid ""
+"The modem prints only warnings and errors (the engine log becomes much "
+"shorter)."
+msgstr ""
+"El módem imprime solo advertencias y errores (el registro del motor se "
+"acorta mucho)."
+
+msgid "**Real-time priority**"
+msgstr "**Real-time priority**"
+
+msgid "``--rt-priority N``"
+msgstr ""
+
+msgid ""
+"0 (normal scheduling) to 99: ``SCHED_FIFO`` priority of the audio loop. See "
+":doc:`/operating/realtime`."
+msgstr ""
+"De 0 (planificación normal) a 99: prioridad ``SCHED_FIFO`` del bucle de "
+"audio. Véase :doc:`/operating/realtime`."
+
+msgid "Audio and PTT"
+msgstr "Audio y PTT"
+
+msgid "Audio and PTT block of the settings dialog."
+msgstr "Bloque Audio y PTT del diálogo de ajustes."
+
+msgid "**Audio backend**"
+msgstr "**Audio backend**"
+
+msgid "``--audio``"
+msgstr ""
+
+msgid ""
+"``alsa``, ``pulse`` (PulseAudio and PipeWire) or ``null``. Only the values "
+"of the list are accepted."
+msgstr ""
+"``alsa``, ``pulse`` (PulseAudio y PipeWire) o ``null``. Solo se aceptan los "
+"valores de la lista."
+
+msgid "**Capture device**"
+msgstr "**Capture device**"
+
+msgid "``--capture``"
+msgstr ""
+
+msgid ""
+"The input device (sound-card receive audio). You can pick a scanned device "
+"or type a name."
+msgstr ""
+"El dispositivo de entrada (audio de recepción de la tarjeta de sonido). "
+"Puede elegir un dispositivo detectado o escribir un nombre."
+
+msgid "**Playback device**"
+msgstr "**Playback device**"
+
+msgid "``--playback``"
+msgstr ""
+
+msgid "The output device (transmit audio)."
+msgstr "El dispositivo de salida (audio de transmisión)."
+
+msgid "**Scan devices**"
+msgstr "**Scan devices**"
+
+msgid "``--list-devices``"
+msgstr ""
+
+msgid "**Transmit radio**"
+msgstr "**Transmit radio**"
+
+msgid "``--radio``"
+msgstr ""
+
+msgid ""
+"*Radio mode.* **Off** = receive-only: the modem is given the ``null`` "
+"playback device and cannot key a transmitter even by mistake. **On** = real "
+"transmissions through the playback device and the PTT driver. Turning it on "
+"asks for a one-time confirmation when you save."
+msgstr ""
+"*Modo radio.* **Desactivado** = solo recepción: el módem recibe el "
+"dispositivo de reproducción ``null`` y no puede activar un transmisor ni por"
+" error. **Activado** = transmisiones reales a través del dispositivo de "
+"reproducción y del controlador de PTT. Activarlo pide una confirmación única"
+" al guardar."
+
+msgid "**TX buffer (ms)**"
+msgstr "**TX buffer (ms)**"
+
+msgid "``--tx-buffer-ms``"
+msgstr ""
+
+msgid ""
+"30–500 ms of audio buffered towards the sound card. Larger values survive "
+"scheduling jitter; see :doc:`/operating/audio`."
+msgstr ""
+"De 30 a 500 ms de audio en búfer hacia la tarjeta de sonido. Valores mayores"
+" resisten mejor la fluctuación de la planificación; véase "
+":doc:`/operating/audio`."
+
+msgid "**PTT driver**"
+msgstr "**PTT driver**"
+
+msgid "``--ptt``"
+msgstr ""
+
+msgid "``--ptt mock:FILE``"
+msgstr ""
+
+msgid "**PTT lead / tail (ms)**"
+msgstr "**PTT lead / tail (ms)**"
+
+msgid "``--ptt-lead-ms``, ``--ptt-tail-ms``"
+msgstr ""
+
+msgid ""
+"Key the transmitter N ms before the audio and hold it N ms after (0–1000 ms;"
+" the VOX driver ignores the tail)."
+msgstr ""
+"Activa el transmisor N ms antes del audio y lo mantiene N ms después (0–1000"
+" ms; el controlador VOX ignora la cola)."
+
+msgid "**PTT max (s, 0 = by mode)**"
+msgstr "**PTT max (s, 0 = by mode)**"
+
+msgid "``--ptt-max-s``"
+msgstr ""
+
+msgid ""
+"Longest PTT time (1–120 s). 0 uses the program default of the mode: 90 s on "
+"HF, 30 s on FM. A transmitter that stays keyed longer is released (see "
+":doc:`/operating/ptt`)."
+msgstr ""
+"Tiempo máximo de PTT (1–120 s). 0 usa el valor por defecto del programa para"
+" el modo: 90 s en HF, 30 s en FM. Un transmisor que permanece activado más "
+"tiempo se libera (véase :doc:`/operating/ptt`)."
+
+msgid "Host ports and opennmsmodem extras"
+msgstr "Puertos de host y extras de opennmsmodem"
+
+msgid "Host ports and extras blocks of the settings dialog."
+msgstr "Bloques de puertos de host y extras del diálogo de ajustes."
+
+msgid "**Command port**"
+msgstr "**Command port**"
+
+msgid "``--port``"
+msgstr ""
+
+msgid ""
+"1–65534, default 8300. The data port is always this value + 1. The GUI "
+"refuses to start the modem when one of the ports is in use."
+msgstr ""
+"1–65534, 8300 por defecto. El puerto de datos es siempre este valor + 1. La "
+"GUI se niega a iniciar el módem cuando uno de los puertos está en uso."
+
+msgid "**KISS port**"
+msgstr "**KISS port**"
+
+msgid "``--kiss-port``"
+msgstr ""
+
+msgid ""
+"0–65535. **0 switches the KISS port off** (the GUI passes ``--kiss-port "
+"off``). Default 8100."
+msgstr ""
+"0–65535. **0 desactiva el puerto KISS** (la GUI pasa ``--kiss-port off``). "
+"8100 por defecto."
+
+msgid "**Address**"
+msgstr "**Address**"
+
+msgid "``--addr``"
+msgstr ""
+
+msgid ""
+"Read-only: ``127.0.0.1 (loopback)``. It is deliberately not a setting; see "
+":ref:`gui-remote`."
+msgstr ""
+"Solo lectura: ``127.0.0.1 (loopback)``. No es un ajuste a propósito; véase "
+":ref:`gui-remote`."
+
+msgid "**Built with**"
+msgstr "**Built with**"
+
+msgid "``--features``"
+msgstr ""
+
+msgid ""
+"What the program found was built with, for example ``HF, FM`` (see "
+":ref:`gui-build-features`)."
+msgstr ""
+"Con qué se compiló el programa encontrado, por ejemplo ``HF, FM`` (véase "
+":ref:`gui-build-features`)."
+
+msgid "**FM digipeater**"
+msgstr "**FM digipeater**"
+
+msgid "``--digi CALL``"
+msgstr ""
+
+msgid "Digipeat FM frames for the call in **Digipeater call**. FM only."
+msgstr ""
+"Retransmite tramas FM para el indicativo de **Digipeater call**. Solo FM."
+
+msgid "**Recording**"
+msgstr "**Recording**"
+
+msgid "``--record FILE``"
+msgstr ""
+
+msgid ""
+"Record receive audio, transmit audio and PTT to a WAV file (**Recording "
+"WAV**). The GUI asks before replacing an existing file and the dialog shows "
+"the size (*Recording size*)."
+msgstr ""
+"Graba el audio de recepción, el de transmisión y el PTT en un archivo WAV "
+"(**Recording WAV**). La GUI pregunta antes de reemplazar un archivo "
+"existente y el diálogo muestra el tamaño (*Recording size*)."
+
+msgid "**Log file**"
+msgstr "**Log file**"
+
+msgid "``--log FILE``"
+msgstr ""
+
+msgid ""
+"Append the modem's log to a file (**Log file path**). The file is appended "
+"to; the GUI asks before it starts when it is larger than 100 MB. *Log size* "
+"shows its size."
+msgstr ""
+"Añade el registro del módem a un archivo (**Log file path**). Se añade al "
+"final del archivo; la GUI pregunta antes de empezar cuando supera los 100 "
+"MB. *Log size* muestra su tamaño."
+
+msgid "Advanced program options"
+msgstr "Opciones avanzadas del programa"
+
+msgid "Advanced program options block of the settings dialog."
+msgstr "Bloque de opciones avanzadas del diálogo de ajustes."
+
+msgid "An empty field leaves the program's default."
+msgstr "Un campo vacío deja el valor por defecto del programa."
+
+msgid "**KISS persistence**"
+msgstr "**KISS persistence**"
+
+msgid "``--persistence``"
+msgstr ""
+
+msgid ""
+"0 to 1: probability of transmitting a KISS frame in a free slot "
+"(p-persistence)."
+msgstr ""
+"De 0 a 1: probabilidad de transmitir una trama KISS en una ranura libre "
+"(p-persistencia)."
+
+msgid "**Pin audio loop to CPU**"
+msgstr "**Pin audio loop to CPU**"
+
+msgid "``--cpu``"
+msgstr ""
+
+msgid "CPU number for the audio loop; empty means not pinned."
+msgstr "Número de CPU para el bucle de audio; vacío significa sin fijar."
+
+msgid "**Host port user**"
+msgstr "**Host port user**"
+
+msgid "``--host-uid``"
+msgstr ""
+
+msgid ""
+"A user number or ``any``; empty: the account that runs the modem. Controls "
+"which local user may connect to the host ports (:doc:`/reference/security`)."
+msgstr ""
+"Un número de usuario o ``any``; vacío: la cuenta que ejecuta el módem. "
+"Controla qué usuario local puede conectarse a los puertos de host "
+"(:doc:`/reference/security`)."
+
+msgid "**Emulated version**"
+msgstr "**Emulated version**"
+
+msgid "``--emulate-version``"
+msgstr ""
+
+msgid ""
+"``A.B.C`` answered to ``VERSION`` (HF from 4.9.0, FM from 4.4.0). Some host "
+"programs check the version."
+msgstr ""
+"``A.B.C`` que se responde a ``VERSION`` (HF desde 4.9.0, FM desde 4.4.0). "
+"Algunos programas host comprueban la versión."
+
+msgid "**PID file**"
+msgstr "**PID file**"
+
+msgid "``--pidfile``"
+msgstr ""
+
+msgid "Writes the process id to a file."
+msgstr "Escribe el id del proceso en un archivo."
+
+msgid "**Registered speeds**"
+msgstr "**Registered speeds**"
+
+msgid "``--registered``, ``--offer-level``"
+msgstr ""
+
+msgid ""
+"Shown only if the program is a *registered build*; otherwise the dialog says"
+" *This program was built without registered speeds*. ``--offer-level`` is "
+"1–17."
+msgstr ""
+"Se muestra solo si el programa es una *compilación registrada*; de lo "
+"contrario el diálogo dice *This program was built without registered "
+"speeds*. ``--offer-level`` es 1–17."
+
+msgid "Saving, validation and the settings file"
+msgstr "Guardado, validación y archivo de ajustes"
+
+msgid ""
+"Settings are stored in ``~/.config/opennmsmodem_gui/settings.json`` (JSON, "
+"``schema`` 8), written atomically (a temporary file in the same folder and a"
+" rename) with permissions ``0600``; the folder has mode ``0700``."
+msgstr ""
+"Los ajustes se almacenan en ``~/.config/opennmsmodem_gui/settings.json`` "
+"(JSON, ``schema`` 8), se escriben de forma atómica (un archivo temporal en "
+"la misma carpeta y un renombrado) con permisos ``0600``; la carpeta tiene "
+"modo ``0700``."
+
+msgid ""
+"A value is accepted only when its type matches exactly (a JSON ``true`` is "
+"not a number), enumerated fields hold an allowed value, and text has no CR, "
+"LF or NUL and at most 4096 characters."
+msgstr ""
+"Un valor se acepta solo cuando su tipo coincide exactamente (un ``true`` de "
+"JSON no es un número), los campos enumerados contienen un valor permitido y "
+"el texto no tiene CR, LF ni NUL y como máximo 4096 caracteres."
+
+msgid ""
+"Numeric fields must be in range: port 1–65534, KISS port 0–65535, retries "
+"1–255, drive −30…0 dB, TX buffer 30–500 ms, PTT lead and tail 0–1000 ms, PTT"
+" limit 1–120 s, RT priority 0–99."
+msgstr ""
+"Los campos numéricos deben estar en rango: puerto 1–65534, puerto KISS "
+"0–65535, reintentos 1–255, excitación −30…0 dB, búfer de TX 30–500 ms, "
+"antelación y cola de PTT 0–1000 ms, límite de PTT 1–120 s, prioridad RT "
+"0–99."
+
+msgid ""
+"Call-sign, digipeater, folder and file fields must not start with ``-``, "
+"because the value would be read as an option of ``opennmsmodem``."
+msgstr ""
+"Los campos de indicativo, digipeater, carpeta y archivo no deben empezar con"
+" ``-``, porque el valor se leería como una opción de ``opennmsmodem``."
+
+msgid ""
+"An invalid or unknown value in the file is ignored and the default is used; "
+"what was reset is written to the monitor at start-up."
+msgstr ""
+"Un valor no válido o desconocido en el archivo se ignora y se usa el valor "
+"por defecto; lo que se restableció se escribe en el monitor al arrancar."
+
+msgid ""
+"Older files are migrated when read (schema 4 stores the PTT timeout as 0 for"
+" the program default; 6 added the advanced options; 7 added the PTT driver; "
+"8 dropped the keys of options the program no longer has)."
+msgstr ""
+"Los archivos antiguos se migran al leerlos (el esquema 4 guarda el tiempo "
+"límite de PTT como 0 para el valor por defecto del programa; el 6 añadió las"
+" opciones avanzadas; el 7 añadió el controlador de PTT; el 8 eliminó las "
+"claves de las opciones que el programa ya no tiene)."
+
+msgid "Spanish interface"
+msgstr "Interfaz en español"
+
+msgid "The same dialog in Spanish (see :doc:`scale-language`):"
+msgstr "El mismo diálogo en español (véase :doc:`scale-language`):"
+
+msgid "Settings dialog in Spanish."
+msgstr "Diálogo de ajustes en español."
+
+msgid ""
+"``vox`` (the default: the radio keys itself from the audio), ``rts``, "
+"``dtr``, ``cm108``, ``gpio`` or ``rigctld`` (the drivers of the PTT port of "
+"the program, see :doc:`/operating/ptt`) or ``mock`` (no hardware; every "
+"keying is recorded for tests). The program refuses a driver it was not built"
+" with and the refusal appears in the monitor."
+msgstr ""
+"``vox`` (el valor por defecto: la radio se activa sola con el audio), "
+"``rts``, ``dtr``, ``cm108``, ``gpio`` o ``rigctld`` (los controladores del "
+"puerto PTT del programa, véase :doc:`/operating/ptt`) o ``mock`` (sin "
+"hardware; cada activación se registra para pruebas). El programa rechaza un "
+"controlador con el que no se compiló y el rechazo aparece en el monitor."
+
+msgid "**PTT argument**"
+msgstr "**Argumento del PTT**"
+
+msgid "``--ptt NAME:ARGUMENT``"
+msgstr "``--ptt NOMBRE:ARGUMENTO``"
+
+msgid ""
+"The text after the colon: ``rts`` / ``dtr``: ``/dev/ttyUSB0`` or ``COM3`` "
+"(add ``:inv`` if active low); ``cm108``: ``/dev/hidraw2`` or "
+"``0d8c:013c[:GPIO]``; ``gpio``: ``gpiochip0:17``; ``rigctld``: ``HOST:PORT``"
+" (empty: ``127.0.0.1:4532``); ``mock``: a record file (empty: the log). VOX "
+"takes none."
+msgstr ""
+"El texto tras los dos puntos: ``rts`` / ``dtr``: ``/dev/ttyUSB0`` o ``COM3``"
+" (añada ``:inv`` si es activo en bajo); ``cm108``: ``/dev/hidraw2`` o "
+"``0d8c:013c[:GPIO]``; ``gpio``: ``gpiochip0:17``; ``rigctld``: ``HOST:PORT``"
+" (vacío: ``127.0.0.1:4532``); ``mock``: un archivo de registro (vacío: el "
+"log). VOX no lleva ninguno."
+
+msgid ""
+"Runs ``opennmsmodem --list-devices --audio <backend>`` in the background (at"
+" most 20 s) and shows one summary of the devices found. The button is "
+"disabled while it runs. The same scan runs silently when the dialog opens "
+"and when another audio backend is chosen, so the lists always show the "
+"existing devices. With ALSA the list holds the devices named by the ALSA "
+"configuration and every device of every sound card "
+"(``plughw:CARD=...,DEV=...`` and ``hw:CARD=...,DEV=...``)."
+msgstr ""
+"Ejecuta ``opennmsmodem --list-devices --audio <backend>`` en segundo plano "
+"(20 s como máximo) y muestra un resumen de los dispositivos encontrados. El "
+"botón queda desactivado mientras se ejecuta. La misma búsqueda se ejecuta en"
+" silencio al abrir el diálogo y al elegir otro backend de audio, de modo que"
+" las listas muestran siempre los dispositivos existentes. Con ALSA la lista "
+"contiene los dispositivos que nombra la configuración de ALSA y todos los "
+"dispositivos de cada tarjeta de sonido (``plughw:CARD=...,DEV=...`` y "
+"``hw:CARD=...,DEV=...``)."

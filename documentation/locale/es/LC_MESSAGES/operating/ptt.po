@@ -1,0 +1,238 @@
+# Spanish translation of the opennmsmodem documentation.
+# Copyright (C) 2026 opennms_group
+# This file is distributed under the MIT License.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: opennmsmodem 0.1.5\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-23 10:01-0300\n"
+"PO-Revision-Date: 2026-11-23 00:00+0000\n"
+"Last-Translator: opennms_group\n"
+"Language-Team: opennms_group\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Keying the transmitter (PTT)"
+msgstr "Activación del transmisor (PTT)"
+
+msgid "Setting"
+msgstr "Ajuste"
+
+msgid "Purpose"
+msgstr "Propósito"
+
+msgid "``--drive-db``"
+msgstr ""
+
+msgid ""
+"Audio level sent to the radio. Start low (−10 dB) and raise it until the "
+"radio’s ALC just barely moves. Default −5 dB"
+msgstr ""
+"Nivel de audio enviado a la radio. Empiece bajo (−10 dB) y súbalo hasta que "
+"el ALC de la radio apenas se mueva. Por defecto −5 dB"
+
+msgid "``TUNE drive`` (host command)"
+msgstr "``TUNE drive`` (comando de host)"
+
+msgid ""
+"Send a steady tone for adjusting levels (stops by itself after **60 s**)"
+msgstr ""
+"Envía un tono constante para ajustar niveles (se detiene solo a los **60 "
+"s**)"
+
+msgid "``--ptt-lead-ms``"
+msgstr ""
+
+msgid "Key N ms early (a radio that is slow to switch needs it)"
+msgstr "Activa N ms antes (una radio lenta en conmutar lo necesita)"
+
+msgid "``--ptt-tail-ms``"
+msgstr ""
+
+msgid "Hold the transmitter N ms after the audio (ignored with VOX)"
+msgstr "Mantiene el transmisor N ms después del audio (se ignora con VOX)"
+
+msgid "``--ptt-max-s``"
+msgstr ""
+
+msgid ""
+"Hard limit on how long the transmitter may stay keyed (default 90 s on HF, "
+"30 s on FM)"
+msgstr ""
+"Límite estricto del tiempo que el transmisor puede permanecer activado (90 s"
+" por defecto en HF, 30 s en FM)"
+
+msgid "A minimum gap"
+msgstr "Un intervalo mínimo"
+
+msgid ""
+"After anything is heard, the modem waits a minimum gap (4000 samples ≈ 83 "
+"ms) before transmitting"
+msgstr ""
+"Tras oír algo, el módem espera un intervalo mínimo (4000 muestras ≈ 83 ms) "
+"antes de transmitir"
+
+msgid ""
+"**Setting the drive level.** Send ``TUNE -10`` on the command port, watch "
+"your radio’s ALC meter, adjust ``DRIVELEVEL`` until the ALC barely moves, "
+"then ``TUNE OFF``. A clean, un-clipped signal decodes better than a loud "
+"one. Overdriving also splatters over adjacent frequencies."
+msgstr ""
+"**Ajuste del nivel de excitación.** Envíe ``TUNE -10`` por el puerto de "
+"comandos, observe el medidor de ALC de su radio, ajuste ``DRIVELEVEL`` hasta"
+" que el ALC apenas se mueva y luego ``TUNE OFF``. Una señal limpia y sin "
+"recortes se decodifica mejor que una fuerte. Además, una sobreexcitación "
+"produce emisiones espurias en frecuencias adyacentes."
+
+msgid ""
+"The interface API (see :ref:`readme-22-radio-interfaces-and-how-to-write-"
+"your-own`) also supports *stream-keyed* transmitters (SDR transceivers where"
+" the sample stream itself keys the transmitter)."
+msgstr ""
+"La API de interfaz (véase :ref:`readme-22-radio-interfaces-and-how-to-write-"
+"your-own`) también admite transmisores *activados por el flujo de muestras* "
+"(transceptores SDR en los que el propio flujo de muestras activa el "
+"transmisor)."
+
+msgid ""
+"``--radio`` needs a way to key the transmitter. The stand-alone build offers"
+" these drivers, chosen with ``--ptt NAME[:ARGUMENT]``:"
+msgstr ""
+"``--radio`` necesita una forma de activar el transmisor. La compilación "
+"autónoma ofrece estos controladores, que se eligen con ``--ptt "
+"NOMBRE[:ARGUMENTO]``:"
+
+msgid "``--ptt``"
+msgstr "``--ptt``"
+
+msgid "Keys the radio by"
+msgstr "Activa la radio mediante"
+
+msgid "Built on"
+msgstr "Disponible en"
+
+msgid "``vox``"
+msgstr "``vox``"
+
+msgid "Nothing: the radio keys itself when it hears audio (sound-card radios)"
+msgstr ""
+"Nada: la radio se activa sola cuando oye audio (radios con tarjeta de "
+"sonido)"
+
+msgid "every system"
+msgstr "todos los sistemas"
+
+msgid "``rts:DEVICE[:inv]``"
+msgstr "``rts:DEVICE[:inv]``"
+
+msgid "The RTS line of a serial port; DTR is held low"
+msgstr "La línea RTS de un puerto serie; DTR se mantiene baja"
+
+msgid "Linux, Windows"
+msgstr "Linux, Windows"
+
+msgid "``dtr:DEVICE[:inv]``"
+msgstr "``dtr:DEVICE[:inv]``"
+
+msgid "The DTR line of a serial port; RTS is held low"
+msgstr "La línea DTR de un puerto serie; RTS se mantiene baja"
+
+msgid "``cm108:DEVICE[:GPIO]``, ``cm108:VID:PID[:GPIO]``"
+msgstr "``cm108:DEVICE[:GPIO]``, ``cm108:VID:PID[:GPIO]``"
+
+msgid "A GPIO pin (1–4, default 3) of a CM108 / CM119 USB sound chip"
+msgstr ""
+"Un pin GPIO (1–4, por defecto 3) de un chip de sonido USB CM108 / CM119"
+
+msgid "Linux (hidraw node or USB id), Windows (USB id)"
+msgstr "Linux (nodo hidraw o id USB), Windows (id USB)"
+
+msgid "``gpio:CHIP:LINE[:inv]``"
+msgstr "``gpio:CHIP:LINE[:inv]``"
+
+msgid "A line of a GPIO chip (a Raspberry Pi pin, for example)"
+msgstr "Una línea de un chip GPIO (un pin de Raspberry Pi, por ejemplo)"
+
+msgid "Linux"
+msgstr "Linux"
+
+msgid "``rigctld[:HOST:PORT]``"
+msgstr "``rigctld[:HOST:PORT]``"
+
+msgid "Hamlib’s ``rigctld`` over TCP, default ``127.0.0.1:4532``"
+msgstr "``rigctld`` de Hamlib por TCP, por defecto ``127.0.0.1:4532``"
+
+msgid "``mock[:FILE]``"
+msgstr "``mock[:FILE]``"
+
+msgid ""
+"Nothing: it records when the transmitter is keyed and released, in the log "
+"or in FILE"
+msgstr ""
+"Nada: registra cuándo se activa y se libera el transmisor, en el registro o "
+"en FILE"
+
+msgid ""
+"``--ptt vox`` and ``--ptt mock`` belong to the program; the other drivers "
+"come from the **PTT port** of the build (:doc:`port/ptt "
+"</internals/ports/ptt>`, selected with ``OPENNMSMODEM_PTT_PORT``) and are "
+"listed by ``--help``. The mock line records the lead, the tail and the "
+"release by the watchdog; the transmit audio still goes to the ``--playback``"
+" device."
+msgstr ""
+"``--ptt vox`` y ``--ptt mock`` pertenecen al programa; los demás "
+"controladores vienen del **puerto PTT** de la compilación (:doc:`port/ptt "
+"</internals/ports/ptt>`, que se elige con ``OPENNMSMODEM_PTT_PORT``) y los "
+"lista ``--help``. La línea simulada registra el adelanto, la cola y la "
+"liberación por el vigilante; el audio de transmisión sigue yendo al "
+"dispositivo de ``--playback``."
+
+msgid "Examples:"
+msgstr "Ejemplos:"
+
+msgid ""
+"The PTT lines are drivers behind one interface (``mainmodem/ptt.h``): the "
+"audio loop gives the module the wanted state of the transmitter, and the "
+"module calls the driver only when that state changes. A driver is a table "
+"with an ``open``, a ``set`` and a ``close`` function (the contract is "
+"``port/ptt/opennmsmodem_port_ptt.h``); a new kind of hardware, or a new "
+"platform, is one more entry in the table of a PTT port and needs no change "
+"in the audio loop. ``port/ptt/example`` is a commented template. The same "
+"protections apply to every driver:"
+msgstr ""
+"Las líneas PTT son controladores detrás de una sola interfaz "
+"(``mainmodem/ptt.h``): el bucle de audio da al módulo el estado deseado del "
+"transmisor y el módulo llama al controlador solo cuando ese estado cambia. "
+"Un controlador es una tabla con una función ``open``, una ``set`` y una "
+"``close`` (el contrato es ``port/ptt/opennmsmodem_port_ptt.h``); un nuevo "
+"tipo de hardware, o una plataforma nueva, es una entrada más en la tabla de "
+"un puerto PTT y no requiere ningún cambio en el bucle de audio. "
+"``port/ptt/example`` es una plantilla comentada. Las mismas protecciones "
+"valen para todos los controladores:"
+
+msgid ""
+"**If the program is killed.** The program releases the transmitter when it "
+"stops, also on a signal. A crash cannot run any driver code: with ``rts`` "
+"and ``dtr`` the operating system drops the control lines when the port "
+"closes, and with ``gpio`` the kernel gives the line back (use a pull "
+"resistor that holds the transmitter released). With ``cm108`` the chip keeps"
+" the last pin level and with ``rigctld`` the radio keeps the last command, "
+"so **the transmitter can stay keyed**: name a release tool in the radio "
+"interface (see :ref:`readme-22-radio-interfaces-and-how-to-write-your-own`) "
+"or use a radio with a transmit time-out."
+msgstr ""
+"**Si el programa se mata.** El programa libera el transmisor al detenerse, "
+"también con una señal. Un fallo grave no puede ejecutar código de ningún "
+"controlador: con ``rts`` y ``dtr`` el sistema operativo baja las líneas de "
+"control al cerrarse el puerto, y con ``gpio`` el núcleo devuelve la línea "
+"(use una resistencia que mantenga el transmisor liberado). Con ``cm108`` el "
+"chip conserva el último nivel del pin y con ``rigctld`` la radio conserva la"
+" última orden, así que **el transmisor puede quedar activado**: indique una "
+"herramienta de liberación en la interfaz de radio (véase "
+":ref:`readme-22-radio-interfaces-and-how-to-write-your-own`) o use una radio"
+" con límite de tiempo de transmisión."
